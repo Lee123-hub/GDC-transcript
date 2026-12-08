@@ -1,228 +1,94 @@
-# GDC-transcript
+# GDC-transcript 中文版
 
-> An attempt to transcribe all GDC YouTube public videos
+> GDC（游戏开发者大会）YouTube 公开演讲字幕与逐字稿项目 — 中文汉化与精选精译版
 
-GDC-transcript is a pet project of [PeDev](https://twitter.com/PeDev_) and [DK Liao](https://twitter.com/RandomDevDK) in an attempt to transcribe publicly available videos in [Game Developers Conference's YouTube channel](https://www.youtube.com/@Gdconf).
+本项目 Fork 自 [dklassic/GDC-transcript](https://github.com/dklassic/GDC-transcript)（由 [PeDev](https://twitter.com/PeDev_) 与 [DK Liao](https://twitter.com/RandomDevDK) 发起），对前端阅读器界面进行了完整中文化，并精选游戏设计、核心玩法、动作镜头手感、关卡设计与画面表现主题的经典演讲提供了完整的**简体中文字幕（`.srt`）与逐字稿（`.txt`）**。
 
-The live tool is hosted at **https://dklassic.github.io/GDC-transcript**.
-
-## Table of Contents
-
-- [How to Use](#how-to-use)
-- [Why](#why)
-- [How It Works](#how-it-works)
-- [Why Not Just YouTube Transcription?](#why-not-just-youtube-transcription)
-- [Project Structure](#project-structure)
-- [Tools & Automation](#tools--automation)
-- [API](#api)
-- [Contributing](#contributing)
-- [Limitations](#limitations)
-- [Dependencies](#dependencies)
-- [Future Work](#future-work)
+在线访问地址：**https://lee123-hub.github.io/GDC-transcript/**
 
 ---
 
-## How to Use
+## 已翻译中文精选演讲目录
 
-The tool can be accessed at [GDC-transcript](https://dklassic.github.io/GDC-transcript). Enter a YouTube video ID to load the embedded video with synchronized subtitles from this repository.
+| 序号 | 中文标题 | 英文原标题 | 分类 | 在线观看 / 中文逐字稿 |
+|---:|---|---|---|---|
+| 17 | 50 个常见的游戏镜头设计错误 | 50 Game Camera Mistakes | 镜头与交互 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=C7307qRmlMI&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=C7307qRmlMI&l=zh_cn) |
+| 23 | 优秀关卡设计的十大原则 | Ten Principles for Good Level Design | 关卡设计 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=iNEe3KhMvXM&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=iNEe3KhMvXM&l=zh_cn) |
+| 70 | 低复杂度、高保真度：《INSIDE》的渲染技术 | Low Complexity, High Fidelity: The Rendering of INSIDE | 画面渲染与光影 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=RdN06E6Xn9E&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=RdN06E6Xn9E&l=zh_cn) |
+| 100 | 游戏程序员数学课：用数学为镜头注入爽感（Juiciness） | Math for Game Programmers: Juicing Your Cameras With Math | 镜头与打击感 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=tu-Qe66AvtY&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=tu-Qe66AvtY&l=zh_cn) |
+| 110 | 快、省、炫：独立游戏美术指导实战之旅 | Fast, Cheap and Flashy An Indie Art Direction Adventure | 美术风格指导 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=rSk8adHotDA&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=rSk8adHotDA&l=zh_cn) |
+| 175 | 《杀戮尖塔》：数据驱动的设计与平衡 | Slay the Spire: Metrics Driven Design and Balance | 核心玩法与平衡 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=7rqfbvnO_H0&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=7rqfbvnO_H0&l=zh_cn) |
+| 235 | 席德·梅尔：游戏中的“有趣决策” | Sid Meier's Interesting Decisions | 核心玩法与决策 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=WggIdtrqgKg&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=WggIdtrqgKg&l=zh_cn) |
+| 237 | 美学驱动开发：在做游戏之前先选定美术风格 | Aesthetic Driven Development: Choosing Your Art Before Making a Game | 美术与开发方法 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=4m-_WTKd8rE&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=4m-_WTKd8rE&l=zh_cn) |
+| 411 | 宽容机制：读懂玩家意图以打造高响应手感 | Forgiveness Mechanics: Reading Minds for Responsive Gameplay | 动作手感与操控 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=HCnZhs-92j0&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=HCnZhs-92j0&l=zh_cn) |
 
-You can also link directly to a specific video using a GET parameter:
-
-```
-https://dklassic.github.io/GDC-transcript/?v=<video_id>
-```
-
-For example: https://dklassic.github.io/GDC-transcript/?v=c2YRVWZupwo
-
-For speakers who want to provide explicit permission or disallowance, or to add additional information about transcription of their talk, please submit an [Issue](https://github.com/dklassic/GDC-transcript/issues/new?assignees=&labels=feedback&template=speaker-feedback.md&title=%5Bfeat%5D+%5BInsert_Video_ID%5D+speaker+feedback) or contact us via [Google Form](https://forms.gle/D68jU5FmAKoXMwhc6).
-
----
-
-## Why
-
-The goal is to help those who need assistance enjoying GDC content — not only non-English speakers, but also anyone dealing with poor audio quality, or anyone who wants to skim or search talk content without watching the full video.
-
-For example, [Integrating Narrative into Game Design: A Portal Post-Mortem](https://www.youtube.com/watch?v=c2YRVWZupwo) is a great talk but the audio quality really suffers. A full transcript makes this content accessible to a much wider audience.
-
-With full transcripts, text search becomes a powerful way to find relevant talks or quickly gauge whether a video is relevant. Since YouTube has removed community translation support, this project also aims to provide a foundation for community-driven subtitle translations.
+> 仓库内同时保留了全部 **1,759 篇**英文转写字幕与逐字稿，完整英文标题索引见 [ENGLISH_TITLES_CATALOG.md](./ENGLISH_TITLES_CATALOG.md)。
 
 ---
 
-## How It Works
+## 如何使用
 
-Transcription is performed using [OpenAI Whisper](https://github.com/openai/whisper), a capable multilingual transcription model that handles accents and poor audio quality well. For more precise subtitle timing, we use the [WhisperX](https://github.com/m-bain/whisperX) fork by m-bain.
-
-The pipeline:
-1. Audio is downloaded from YouTube using `yt-dlp` or `pytube`.
-2. Large audio files (>24 MB) are resampled to a lower bitrate using `ffmpeg`.
-3. Audio is sent to the Whisper API or processed locally via WhisperX.
-4. The resulting `.srt` subtitle file is saved to `static/src/subtitle/<video_id>.srt`.
-5. Plain-text transcripts are generated from the `.srt` files and saved to `static/src/transcript/`.
-6. During deployment, `build_metadata_json.py` builds JSON data files consumed by the frontend.
-
-The frontend is a static site that embeds the YouTube player and overlays subtitles using `youtube.external.subtitle`. Its Tailwind stylesheet is compiled with `npm run build:css` and rebuilt during deployment.
+1. 打开 **[https://lee123-hub.github.io/GDC-transcript/](https://lee123-hub.github.io/GDC-transcript/)**。
+2. 直接点击首页下方的**已翻译中文精选演讲卡片**，或在顶部输入框粘贴任意 GDC YouTube 视频链接 / 11 位视频 ID（例如 `7rqfbvnO_H0`）并点击 **跳转播放**。
+3. 若视频包含多语言翻译，页面会自动优先加载**简体中文**外挂字幕，也可通过 **切换字幕 / 逐字稿语言** 下拉框随时切换中英版本。
+4. 点击 **阅读完整逐字稿** 按钮可打开带段落排版的全文阅读页；点击文中任意粉色时间戳（如 `[05:12]`）即可跳转到视频对应时刻观看。
 
 ---
 
-## Why Not Just YouTube Transcription?
+## 目录结构
 
-- **Better accuracy:** Whisper outperformed YouTube auto-captions in our testing, especially with accents and poor audio.
-- **Better sentence structure:** Whisper produces more readable, well-segmented transcripts.
-- **Plain-text access:** Transcripts allow previewing or searching talk content without watching the full video.
-- **Translation support:** Since YouTube removed community subtitles, this project provides an alternative path for community translations.
-
----
-
-## Project Structure
-
-```
+```text
 GDC-transcript/
-├── index.html                    # Main web app (embedded player + subtitle viewer)
-├── transcript.html               # Transcript-only reader page
-├── package.json                  # Node.js dependencies
-├── API.md                        # JSON API documentation
-│
+├── index.html                  # 主页面：YouTube 嵌入播放器 + 外挂中英字幕 + 中文精选目录
+├── transcript.html             # 逐字稿阅读页：带时间戳跳转与中英一键切换
+├── ENGLISH_TITLES_CATALOG.md   # 全库 1,759 篇 GDC 演讲英文标题索引
+├── API.md                      # 部署时生成的静态 JSON 接口文档
 ├── static/
-│   └── src/
-│       ├── subtitle/             # .srt subtitle files (named by YouTube video ID)
-│       ├── metadata/             # .meta JSON sidecar files (speaker permissions)
-│       ├── transcript/           # Plain-text transcripts generated from SRTs
-│       └── translation/          # Translated subtitles (subdirectories by language code)
-│
-├── tools/                        # Python scripts and Jupyter notebooks
-│   ├── auto_whisper.py           # Main transcription pipeline
-│   ├── build_metadata_json.py    # Builds JSON API files for the frontend
-│   ├── subtitle_to_transcript.py # Converts SRT to plain text
-│   ├── download_audio.py         # Batch audio downloader
-│   ├── metadata_setup.py         # Manages per-video .meta sidecar files
-│   ├── update_srt_index.py       # Re-numbers SRT index lines
-│   ├── WhisperX_Youtube.ipynb    # Jupyter notebook for local WhisperX transcription
-│   ├── YouTube_Fetch.ipynb       # Jupyter notebook for YouTube data fetching
-│   └── gdc_video_list.txt        # Master list of tracked GDC video IDs
-│
-└── .github/
-    ├── CONTRIBUTING.md
-    ├── workflows/                # GitHub Actions automation
-    └── ISSUE_TEMPLATE/           # Issue templates for requests and feedback
+│   ├── dist/tailwind.css       # 编译后的 Tailwind CSS 样式表
+│   ├── src/
+│   │   ├── js/                 # 前端核心逻辑 (main.js, transcript.js)
+│   │   ├── subtitle/           # 1,759 份英文原版 .srt 字幕
+│   │   ├── transcript/         # 1,759 份英文纯文本 .txt 逐字稿
+│   │   ├── metadata/           # 校对者与讲者授权信息 (.meta)
+│   │   └── translation/
+│   │       ├── language.json   # 语言代码映射（含 zh_cn 简体中文）
+│   │       └── zh_cn/          # 简体中文翻译目录
+│   │           ├── titles.json # 中文标题与分类元数据
+│   │           ├── subtitle/   # 中文 .srt 字幕文件
+│   │           └── transcript/ # 中文 .txt 逐字稿文件
+│   └── vendor/                 # 第三方依赖（subtitles-parser、youtube.external.subtitle）
+└── tools/                      # 构建静态 JSON 与字幕转换脚本
 ```
-
-**Current scale:** ~1,759 subtitle files covering ~1,736 tracked GDC videos.
 
 ---
 
-## Tools & Automation
+## 本地构建与开发
 
-### Python Scripts (`tools/`)
-
-| Script | Purpose |
-|---|---|
-| `auto_whisper.py` | Downloads audio from YouTube and sends it to the Whisper API to produce an `.srt` file. Handles files >24 MB by reducing bitrate with ffmpeg. |
-| `build_metadata_json.py` | Builds per-video JSON files consumed by the frontend. Reads `.srt` files, fetches YouTube metadata, reads `.meta` sidecars, and outputs `json/` data files. |
-| `subtitle_to_transcript.py` | Converts a single `.srt` file to a plain `.txt` transcript. Supports `en`, `zh_tw`, and `ja`. |
-| `subtitle_to_transcript_all.py` | Batch version of the above for all subtitles. |
-| `metadata_setup.py` | Creates or updates `.meta` JSON sidecar files, recording reviewer info and explicit speaker permissions. |
-| `update_srt_index.py` | Re-numbers sequential indices in an SRT file after manual edits. |
-| `download_audio.py` | Batch-downloads audio from a list of video IDs using concurrent threads. |
-| `fetch_id_and_name_from_playlist.py` | Fetches video IDs and titles from a YouTube playlist. |
-| `fetch_id_and_view_from_list.py` | Fetches view counts for a list of video IDs. |
-
-### GitHub Actions Workflows
-
-| Workflow | Trigger | Purpose |
-|---|---|---|
-| `deploy.yml` | Push to `gh-pages` | Builds JSON data files and deploys the site to GitHub Pages. |
-| `auto_whisper.yml` | Manual | Transcribes a video by ID and opens a PR with the new `.srt` file. |
-| `transcript.yml` | Manual | Converts a subtitle to plain-text transcript and opens a PR. |
-| `reviewed_metadata.yml` | Manual | Marks a video as reviewed in its `.meta` file and opens a PR. |
-| `allowance_metadata.yml` | Manual | Records explicit speaker permission for a video. |
-| `disallowance_metadata.yml` | Manual | Records explicit speaker disallowance for a video. |
-| `update_srt_index.yml` | Manual | Re-numbers SRT indices and opens a PR. |
-| `all_transcript.yml` | Manual/Scheduled | Batch-generates transcripts for all subtitles. |
-| `issue_check.yml` | Issue opened/edited | Warns if a transcript-request issue has unchecked checkboxes. |
-
-### Running the Tools Locally
-
-Install the frontend dependencies and build the stylesheet:
+安装前端依赖并重新编译 Tailwind 样式：
 
 ```bash
 npm ci
 npm run build:css
 ```
 
-Use `npm run watch:css` while editing the HTML or styles.
-
-For the transcription tools, install the Python dependencies:
+生成前端查询所需的 `json/` 静态元数据文件：
 
 ```bash
-pip install pytube yt-dlp openai requests
-# ffmpeg must also be installed on your system
+python3 ./tools/build_metadata_json.py
 ```
 
-Transcribe a single video:
+启动任意本地静态服务器即可预览：
 
 ```bash
-python tools/auto_whisper.py <video_id>
-```
-
-Convert a subtitle to a plain-text transcript:
-
-```bash
-python tools/subtitle_to_transcript.py <video_id>
+python3 -m http.server 8000
+# 浏览器访问 http://localhost:8000/
 ```
 
 ---
 
-## API
+## 致谢与依赖
 
-The frontend consumes a set of JSON files generated at deploy time. See [API.md](./API.md) for full documentation.
-
-| Endpoint | Description |
-|---|---|
-| `GET /json/subtitles.json` | Array of all transcribed video IDs |
-| `GET /json/reviewed.json` | Array of all reviewed video IDs |
-| `GET /json/titles.json` | Dictionary mapping video IDs to titles |
-| `GET /json/<video_id>.json` | Full metadata for a specific video |
-
----
-
-## Contributing
-
-Please create a Pull Request following the [Contributing Guide](./.github/CONTRIBUTING.md). Feel free to open an Issue if a video you need has not been transcribed yet.
-
-Key guidelines:
-- **Review subtitles, not transcripts.** Transcripts are generated from subtitles, not the other way around.
-- Before working on a new feature, open an issue first to discuss whether it's desirable.
-- PR titles should follow the format: `review: <YouTube_Video_ID>` or `review: <Talk Title> (<video_id>)`.
-
-GDC-transcript uses Whisper's large model for best accuracy, which costs money to run. If you'd like to support the project financially, you can do so via [Ko-Fi](https://ko-fi.com/dkliao).
-
-Thank you to everyone contributing to GDC-transcript!
-
----
-
-## Limitations
-
-- **Hallucinations:** Whisper occasionally makes things up. A filler phrase like "This initial prompt states that this is a game development transcript" may appear during music-only segments.
-- **Fast speakers:** When a speaker talks very quickly, subtitle alignment can become unreliable.
-- **Forced English:** Language detection is forced to English to ensure English segments are correctly transcribed. This can cause Whisper to mistranslate or misalign non-English segments. A future improvement would process these segments in their original language.
-
----
-
-## Dependencies
-
-- [subtitles-parser](https://github.com/bazh/subtitles-parser) — SRT parsing ([Neos3452's fork](https://github.com/Neos3452/subtitles-parser) for dot-separator support)
-- [youtube.external.subtitle](https://github.com/siloor/youtube.external.subtitle) — External subtitle overlay for YouTube embeds
-- [OpenAI Whisper](https://github.com/openai/whisper) — AI transcription model
-- [WhisperX](https://github.com/m-bain/whisperX) — Whisper fork with improved subtitle timing
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) / [pytube](https://github.com/pytube/pytube) — YouTube audio download
-
----
-
-## Future Work
-
-- [x] Allow video resize
-- [x] Show reviewer information
-- [x] Action to generate transcript for reviewed subtitles
-- [ ] Action to generate summary for reviewed subtitles
-- [ ] Action to generate translations for reviewed subtitles
-- [ ] Action to generate summary for reviewed translations
+- 上游原项目：[dklassic/GDC-transcript](https://github.com/dklassic/GDC-transcript)（作者：[PeDev](https://twitter.com/PeDev_)、[DK Liao](https://twitter.com/RandomDevDK)）
+- [subtitles-parser](https://github.com/bazh/subtitles-parser) — SRT 字幕解析
+- [youtube.external.subtitle](https://github.com/siloor/youtube.external.subtitle) — YouTube 嵌入播放器外挂字幕渲染
+- [OpenAI Whisper](https://github.com/openai/whisper) / [WhisperX](https://github.com/m-bain/whisperX) — 原始英文语音转写

@@ -1,17 +1,16 @@
-// transcript.js — logic for transcript.html
+// transcript.js — logic for transcript.html (支持中英文标点分段与语言切换)
 
+const REPO_URL = 'https://github.com/Lee123-hub/GDC-transcript';
 const ParamVideoId = 'v';
 const ParamLanguage = 'l';
 const queryString = window.location.search;
 const urlParams = new URLSearchParams(queryString);
 const videoId = urlParams.get(ParamVideoId);
-const language = urlParams.get(ParamLanguage);
+const language = urlParams.get(ParamLanguage) || 'zh_cn';
 
 let elementTranscript = document.getElementById('transcript');
+let elementTranscriptBox = document.getElementById('transcript-box');
 
-/**
- * Format milliseconds as MM:SS (or H:MM:SS if >= 1 hour).
- */
 function formatTimecode(ms) {
     const totalSeconds = Math.floor(ms / 1000);
     const hours = Math.floor(totalSeconds / 3600);
@@ -27,28 +26,14 @@ function formatTimecode(ms) {
     return `${mm}:${ss}`;
 }
 
-/**
- * Build the video player URL with a seek timestamp.
- */
 function videoUrlAtTime(seconds) {
-    return `/GDC-transcript/?v=${videoId}&t=${seconds}`;
+    return `./?v=${encodeURIComponent(videoId)}&t=${seconds}&l=${encodeURIComponent(language)}`;
 }
 
-/**
- * Parse SRT text into cue objects using the vendored subtitles-parser library.
- * Returns an array of { startTime (ms), text } objects.
- */
 function parseSRT(srtText) {
-    // parser is provided by subtitles.parser.min.js (loaded before this script)
     return parser.fromSrt(srtText, true);
 }
 
-/**
- * Render an array of SRT cues into the transcript container.
- * Groups cues into paragraph-style blocks the same way subtitle_to_transcript.py does
- * (start a new paragraph after a cue whose text ends with . ! ?).
- * Each cue gets a [MM:SS] timecode badge that links to the video at that time.
- */
 function renderCuesWithTimecodes(cues) {
     const container = elementTranscript;
     container.innerHTML = '';
@@ -60,44 +45,38 @@ function renderCuesWithTimecodes(cues) {
         const startSeconds = Math.floor(cue.startTime / 1000);
         const timecodeText = formatTimecode(cue.startTime);
 
-        // Timecode anchor
         const timecodeLink = document.createElement('a');
         timecodeLink.href = videoUrlAtTime(startSeconds);
         timecodeLink.target = '_blank';
         timecodeLink.className = 'timecode-link';
         timecodeLink.textContent = `[${timecodeText}]`;
-        timecodeLink.title = 'Watch this moment in the video';
+        timecodeLink.title = '点击跳转到该视频对应时间点观看';
 
-        // Cue text node (strip any HTML tags that whisper sometimes adds)
         const cueText = cue.text.replace(/<[^>]*>/g, '').replace(/\n/g, ' ').trim();
 
         currentParagraph.appendChild(timecodeLink);
         currentParagraph.appendChild(document.createTextNode(' ' + cueText + ' '));
 
-        // Start a new paragraph after a cue that ends a sentence (. ! ?)
-        // matching the same logic as subtitle_to_transcript.py
-        if (/[.!?]$/.test(cueText) && index < cues.length - 1) {
+        // Start a new paragraph after English (. ! ?) or Chinese (。 ！ ？) sentence endings
+        if (/[.!?。！？]["'”’)]*$/.test(cueText) && index < cues.length - 1) {
             currentParagraph = document.createElement('p');
             container.appendChild(currentParagraph);
         }
     });
 
-    // Remove any trailing empty paragraphs
     container.querySelectorAll('p:empty').forEach(el => el.remove());
 }
 
-/**
- * Load and display an SRT file with timecoded transcript.
- */
 var LoadSRTAsTranscript = function (srtUrl, txtUrl) {
     const httpRequest = new XMLHttpRequest();
 
     httpRequest.onreadystatechange = function () {
         if (httpRequest.readyState === XMLHttpRequest.DONE) {
             if (httpRequest.status === 200) {
+                elementTranscriptBox.style.display = 'block';
                 elementTranscript.style.display = 'inherit';
-                document.getElementById("transcript-exists").style.display = 'inherit';
-                document.getElementById("video-link").href = "/GDC-transcript/?v=" + videoId;
+                document.getElementById("transcript-exists").style.display = 'flex';
+                document.getElementById("video-link").href = `./?v=${encodeURIComponent(videoId)}&l=${encodeURIComponent(language)}`;
                 document.getElementById("transcript-link").href = txtUrl;
 
                 const cues = parseSRT(httpRequest.responseText);
@@ -113,16 +92,42 @@ var LoadSRTAsTranscript = function (srtUrl, txtUrl) {
     httpRequest.send(null);
 };
 
-if (videoId != null && videoId != "" && language != null && language != "") {
+if (videoId != null && videoId !== "") {
+    fetch(`./json/${videoId}.json`)
+        .then(r => r.ok ? r.json() : null)
+        .then(meta => {
+            if (meta) {
+                const titleZh = meta.title_zh || meta.title || videoId;
+                document.getElementById('talk-title-zh').textContent = titleZh;
+                if (meta.title_zh && meta.title) {
+                    document.getElementById('talk-title-en').textContent = `${meta.title} (${videoId}) · 点击段落中的粉色时间戳 [MM:SS] 可直接跳转到对应视频时刻`;
+                }
+                document.title = `${titleZh} — GDC 演讲逐字稿`;
+
+                const switchLink = document.getElementById('switch-lang-link');
+                const switchBtn = document.getElementById('switch-lang-btn');
+                if (language === 'zh_cn') {
+                    switchLink.style.display = 'inline-block';
+                    switchLink.href = `./transcript.html?v=${encodeURIComponent(videoId)}&l=en`;
+                    switchBtn.textContent = '切换为英文原版逐字稿';
+                } else if (meta.translation && meta.translation.zh_cn) {
+                    switchLink.style.display = 'inline-block';
+                    switchLink.href = `./transcript.html?v=${encodeURIComponent(videoId)}&l=zh_cn`;
+                    switchBtn.textContent = '切换为简体中文逐字稿';
+                }
+            }
+        })
+        .catch(() => {});
+
     let srtPath = "";
     let txtUrl = "";
 
-    if (language == "en") {
-        srtPath = "static/src/subtitle/" + videoId + ".srt";
-        txtUrl = "https://github.com/dklassic/gdc-transcript/blob/main/static/src/transcript/" + videoId + ".txt";
+    if (language === "en") {
+        srtPath = `static/src/subtitle/${videoId}.srt`;
+        txtUrl = `${REPO_URL}/blob/main/static/src/transcript/${videoId}.txt`;
     } else {
-        srtPath = "static/src/translation/" + language + "/subtitle/" + videoId + ".srt";
-        txtUrl = "https://github.com/dklassic/gdc-transcript/blob/main/static/src/translation/" + language + "/transcript/" + videoId + ".txt";
+        srtPath = `static/src/translation/${language}/subtitle/${videoId}.srt`;
+        txtUrl = `${REPO_URL}/blob/main/static/src/translation/${language}/transcript/${videoId}.txt`;
     }
 
     LoadSRTAsTranscript(srtPath, txtUrl);

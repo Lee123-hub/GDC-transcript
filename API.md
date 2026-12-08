@@ -1,61 +1,72 @@
-# API Documentation
-The front-end can access JSON APIs, which are generated using [`tools/build_metadata_json.py`](tools/build_metadata_json.py) during the deployment workflow.
+# 静态 JSON 接口文档（API）
 
-## Retrieve all subtitles
+前端页面通过读取部署时由 [`tools/build_metadata_json.py`](tools/build_metadata_json.py) 自动生成的静态 JSON 文件获取视频、标题与多语言翻译信息。
 
-```
+## 获取全部已收录视频 ID
+
+```http
 GET /json/subtitles.json
 ```
 
-### Responses
-The array of video IDs.
-```javascript
-[<video_id>, ...]
+### 返回示例
+```json
+["7rqfbvnO_H0", "WggIdtrqgKg", "..."]
 ```
 
-## Retrieve all reviewed subtitles
-```
-GET /json/reviewed.json
+## 获取已翻译中文精选演讲列表
+
+```http
+GET /json/translated_zh.json
 ```
 
-### Responses
-The array of video IDs.
-```javascript
-[<video_id>, ...]
+### 返回示例
+```json
+[
+  {
+    "id": "7rqfbvnO_H0",
+    "zh": "《杀戮尖塔》：数据驱动的设计与平衡",
+    "en": "Slay the Spire: Metrics Driven Design and Balance",
+    "category": "核心玩法与平衡"
+  }
+]
 ```
 
-## Get video data by ID
-```
+## 按视频 ID 获取单场演讲元数据
+
+```http
 GET /json/<video_id>.json
 ```
 
-| Parameter | Type | Description |
+| 参数 | 类型 | 说明 |
 | :--- | :--- | :--- |
-| `video_id` | `string` | **Required**. Youtube video id |
+| `video_id` | `string` | **必填**，11 位 YouTube 视频 ID |
 
-### Responses
-```
+### 返回示例
+```json
 {
-    "id": string <Youtube video id>,
-    "title": string <Youtube video title>,
-    "length": number <The length of video in minutes>,
-    "subtitle": string <The file path of video subtitle>,
-    "reviewed": boolean <The subtitle is reviewed or not>,
-    "translation": {
-        "<language>": string,
-        ...
-    },
+  "id": "7rqfbvnO_H0",
+  "title": "Slay the Spire: Metrics Driven Design and Balance",
+  "title_zh": "《杀戮尖塔》：数据驱动的设计与平衡",
+  "subtitle": "./static/src/subtitle/7rqfbvnO_H0.srt",
+  "reviewer": "",
+  "explicit_permission": false,
+  "explicit_disallowance": false,
+  "additional_description": "",
+  "translation": {
+    "zh_cn": "./static/src/translation/zh_cn/subtitle/7rqfbvnO_H0.srt"
+  }
 }
 ```
 
-## Get a dictionary of IDs to titles
-```
+## 获取视频 ID 到英文标题的字典映射
+
+```http
 GET /json/titles.json
 ```
-### Responses
-```
+
+### 返回示例
+```json
 {
-    "<video_id>" : <video_title>,
-    ...
+  "7rqfbvnO_H0": "Slay the Spire: Metrics Driven Design and Balance"
 }
 ```

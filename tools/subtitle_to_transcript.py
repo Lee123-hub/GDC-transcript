@@ -16,8 +16,9 @@ def convert_srt_to_transcript(srt_content):
     subtitle_lines = re.split(r'\r?\n\r?\n', srt_content)
     transcript = ''
     line_changed = False
+    sentence_endings = '.!?。！？'
     for line in subtitle_lines:
-        if len(transcript) > 2 and transcript and transcript[-1] in '.!?':
+        if len(transcript) > 2 and transcript and transcript[-1] in sentence_endings:
             transcript += '\n'
             line_changed = True
         text = re.sub(r'\d+\r?\n\d\d:\d\d:\d\d,\d\d\d --> \d\d:\d\d:\d\d,\d\d\d\r?\n', '', line)
@@ -25,8 +26,9 @@ def convert_srt_to_transcript(srt_content):
         text = re.sub(r'\r?\n', ' ', text).strip()
         if not text:
             continue
-        if transcript and transcript[-1] not in '.!?' and not line_changed:
-            transcript += ' '
+        if transcript and transcript[-1] not in sentence_endings and not line_changed:
+            if not (re.search(r'[\u4e00-\u9fff，。！？；：、）】》”’]$', transcript) and re.match(r'^[\u4e00-\u9fff（【《“‘]', text)):
+                transcript += ' '
         else:
             line_changed = False
         transcript += text
