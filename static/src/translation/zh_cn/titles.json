@@ -318,5 +318,15 @@
         "zh": "从交互小说汲取叙事技巧",
         "en": "Harvesting Interactive Fiction",
         "category": "交互叙事与写作"
+    },
+    "EUTE1SoOGrk": {
+        "zh": "运动的幻象：顶点着色器的纹理魔法",
+        "en": "The Illusion of Motion: Making Magic with Textures in the Vertex Shader",
+        "category": "图形编程与动画技术"
+    },
+    "rOkq7fUdgYQ": {
+        "zh": "《猫头鹰男孩》：十年开发中的美术演变",
+        "en": "Owlboy: The Evolving Art of a 10 Year Project",
+        "category": "独立游戏美术与开发历程"
     }
 }
