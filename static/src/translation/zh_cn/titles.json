@@ -348,5 +348,10 @@
         "zh": "关卡设计工作坊：选择的错觉",
         "en": "Level Design Workshop: The Illusion of Choice",
         "category": "关卡设计与决策"
+    },
+    "4D5uX8wL1V8": {
+        "zh": "《Below》的渲染：低复杂度，高细节密度",
+        "en": "The Rendering of Below",
+        "category": "图形渲染与优化"
     }
 }
