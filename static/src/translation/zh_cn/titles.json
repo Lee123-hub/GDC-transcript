@@ -83,5 +83,20 @@
         "zh": "为中国乐器作曲",
         "en": "Composing for Chinese Instruments",
         "category": "音乐与配乐"
+    },
+    "3xcyUaJ3IVs": {
+        "zh": "《Gone Home》的众包本地化",
+        "en": "Crowdsourcing the Localization of Gone Home",
+        "category": "游戏本地化与叙事"
+    },
+    "HLikRVSxUWk": {
+        "zh": "《瘟疫传说：无罪》的音频设计：不只是吱吱声",
+        "en": "A Plague Tale Audio Design: Not Only Squeaks",
+        "category": "游戏音频与配乐"
+    },
+    "A4ecWsYY2KI": {
+        "zh": "集群式组织结构：管理多元产品组合的开发",
+        "en": "Cluster Structure: Succeeding at Production With a Wide Portfolio",
+        "category": "游戏开发与团队管理"
     }
 }
