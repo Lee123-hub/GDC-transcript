@@ -563,5 +563,15 @@
         "zh": "游戏画面评析：常见问题与解决办法",
         "en": "Critiquing Game Visuals: Common Problems and How to Solve Them",
         "category": "游戏美术与视觉构图"
+    },
+    "GtRo-eF8-TE": {
+        "zh": "用 Rust 开发游戏工具",
+        "en": "The Rust Programming Language for Game Tooling",
+        "category": "游戏工具与 Rust 开发"
+    },
+    "Vjm--AqG04Y": {
+        "zh": "十年音频编程的经验教训",
+        "en": "Lessons Learned from a Decade of Audio Programming",
+        "category": "游戏音频编程与架构"
     }
 }
