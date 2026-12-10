@@ -273,5 +273,20 @@
         "zh": "游戏 AI 灾难实录：来自开发一线的故事",
         "en": "Tales from the Trenches: AI Disaster Stories",
         "category": "游戏 AI 与开发经验"
+    },
+    "FLtATD6CF0E": {
+        "zh": "放下主角：从《80 Days》谈如何让 NPC 拥有能动性",
+        "en": "Forget Protagonists: Writing NPCs with Agency for 80 Days and Beyond",
+        "category": "叙事设计与角色塑造"
+    },
+    "prXuyMCgbTc": {
+        "zh": "《Noita》的技术与设计探析",
+        "en": "Exploring the Tech and Design of Noita",
+        "category": "程序生成与游戏设计"
+    },
+    "I2rmPPdrKfQ": {
+        "zh": "《Kenshi》的世界如何打破配乐惯例",
+        "en": "Unscoring the World of Kenshi",
+        "category": "游戏音频与配乐"
     }
 }
