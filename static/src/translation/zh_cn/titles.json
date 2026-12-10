@@ -553,5 +553,15 @@
         "zh": "游戏设计工具：当电子表格和流程图不够用时",
         "en": "Game Design Tools: For When Spreadsheets and Flowcharts Aren't Enough",
         "category": "游戏设计工具与工作流"
+    },
+    "hG9SzQxaCm8": {
+        "zh": "游戏程序员的数学：设计更好的跳跃",
+        "en": "Math for Game Programmers: Building a Better Jump",
+        "category": "游戏物理与跳跃设计"
+    },
+    "Dm24XyRPMwg": {
+        "zh": "游戏画面评析：常见问题与解决办法",
+        "en": "Critiquing Game Visuals: Common Problems and How to Solve Them",
+        "category": "游戏美术与视觉构图"
     }
 }
