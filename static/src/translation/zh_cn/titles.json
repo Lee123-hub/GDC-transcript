@@ -613,5 +613,15 @@
         "zh": "《INSIDE》的时域重投影抗锯齿",
         "en": "Temporal Reprojection Anti-Aliasing in INSIDE",
         "category": "实时渲染与抗锯齿"
+    },
+    "mHWFzo2no94": {
+        "zh": "《边缘战士》的 SMART 系统：翻越、滑铲与攀爬",
+        "en": "Vault, Slide, Mantle: Building Brink's SMART System",
+        "category": "游戏玩法与移动系统"
+    },
+    "sy8TOPGplUM": {
+        "zh": "视觉特效训练营：将电影长片特效带入实时 VR（上）",
+        "en": "Visual Effects Bootcamp: Bringing Feature Film Effects to Real-Time VR: Part 1",
+        "category": "实时视觉特效与 VR"
     }
 }
