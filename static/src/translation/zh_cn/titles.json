@@ -693,5 +693,15 @@
         "zh": "《Blackhaven》开发复盘：用一款免费游戏呈现两百年的沉重历史",
         "en": "'Blackhaven' Postmortem: Designing Two Centuries of Difficult History in One Free Game",
         "category": "游戏叙事与历史呈现"
+    },
+    "8dinUbg2h70": {
+        "zh": "《时空幻境》的时间倒流机制实现",
+        "en": "The Implementation of Rewind in Braid",
+        "category": "游戏机制与技术实现"
+    },
+    "K4xfduXlM6s": {
+        "zh": "情境式游戏设计入门",
+        "en": "An Introduction to Situational Game Design",
+        "category": "情境设计与游戏理论"
     }
 }
