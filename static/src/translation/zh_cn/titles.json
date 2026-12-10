@@ -703,5 +703,10 @@
         "zh": "情境式游戏设计入门",
         "en": "An Introduction to Situational Game Design",
         "category": "情境设计与游戏理论"
+    },
+    "bEjUIHEeKQU": {
+        "zh": "《最后生还者 第二部》的互动吉他设计",
+        "en": "\"Swiping on the Six Strings\": Crafting an Interactive Guitar in 'The Last of Us: Part II'",
+        "category": "音乐交互与游戏叙事"
     }
 }
