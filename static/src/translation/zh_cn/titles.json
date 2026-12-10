@@ -518,5 +518,10 @@
         "zh": "关卡设计工作坊：建筑学与空间氛围",
         "en": "Level Design Workshop: Architecture in Level Design",
         "category": "关卡设计与空间叙事"
+    },
+    "Q1Tczf8vxCM": {
+        "zh": "别再迷路：设计认知地图，而不只是关卡",
+        "en": "Stop Getting Lost: Make Cognitive Maps, Not Levels",
+        "category": "关卡设计与玩家导航"
     }
 }
