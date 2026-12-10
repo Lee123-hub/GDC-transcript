@@ -488,5 +488,20 @@
         "zh": "游戏对白导演的实用绝招",
         "en": "Mad Skillz for Directing Dialogue",
         "category": "游戏对白与配音表演"
+    },
+    "82z_sZRl93M": {
+        "zh": "电影式游戏已死！电影式游戏万岁！",
+        "en": "Cinematic Games Are Dead! Long Live Cinematic Games!",
+        "category": "电影叙事与游戏设计"
+    },
+    "kGlhtQzi-HA": {
+        "zh": "《命运 2》：开放世界中的线性音乐",
+        "en": "Destiny 2: Linear Music in an Open World",
+        "category": "游戏音乐与配乐设计"
+    },
+    "4h8EDGWCYks": {
+        "zh": "按需启动、用完即弃：统一开发与线上运维的工作流",
+        "en": "Start-And-Discard: A Unified Workflow for Development and Live",
+        "category": "开发运维与在线服务"
     }
 }
