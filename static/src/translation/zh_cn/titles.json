@@ -663,5 +663,20 @@
         "zh": "《Moss》：先设计，再做声音",
         "en": "'Moss': Design Before Sound",
         "category": "游戏音频与声音设计"
+    },
+    "ZW8gWgpptI8": {
+        "zh": "打造小小的开放世界：《短途远足》开发复盘",
+        "en": "Crafting A Tiny Open World: A Short Hike Postmortem",
+        "category": "独立游戏美术与开放世界设计"
+    },
+    "x4G8UNiE560": {
+        "zh": "让阅读更轻松：文本用户体验设计",
+        "en": "Designing Text UX for Effortless Reading",
+        "category": "叙事设计与文本用户体验"
+    },
+    "kODJsQGXanU": {
+        "zh": "《控制》的可破坏环境：程序化破坏开发经验",
+        "en": "Destructible Environments in Control: Lessons in Procedural Destruction",
+        "category": "程序化破坏与环境设计"
     }
 }
