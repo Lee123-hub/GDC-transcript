@@ -638,5 +638,10 @@
         "zh": "动画训练营：为 NPC 构建生态",
         "en": "Animation Bootcamp: Establishing an Ecology for NPCs",
         "category": "角色动画与 NPC 设计"
+    },
+    "VM1pV_6IE34": {
+        "zh": "《这是一场关于教程的演讲，按 A 跳过》",
+        "en": "This is a Talk About Tutorials, Press A to Skip",
+        "category": "教程设计与交互引导"
     }
 }
