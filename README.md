@@ -13,6 +13,7 @@
 | 序号 | 中文标题 | 英文原标题 | 分类 | 在线观看 / 中文逐字稿 |
 |---:|---|---|---|---|
 | 2 | 做游戏提案时，最让我反感的 30 件事 | 30 Things I Hate About Your Game Pitch | 游戏提案与独立开发 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=4LTtr45y7P0&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=4LTtr45y7P0&l=zh_cn) |
+| 3 | 没有爆款，如何靠做独立游戏撑过十一年 | How to Survive in Gamedev for Eleven Years Without a Hit | 独立游戏开发与职业发展 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=JmwbYl6f11c&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=JmwbYl6f11c&l=zh_cn) |
 | 7 | 为《骷髅女孩》制作流畅而有力的动画 | Making Fluid and Powerful Animations For 'Skullgirls' | 游戏动画与格斗设计 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=Mw0h9WmBlsw&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=Mw0h9WmBlsw&l=zh_cn) |
 | 17 | 50 个常见的游戏镜头设计错误 | 50 Game Camera Mistakes | 镜头与交互 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=C7307qRmlMI&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=C7307qRmlMI&l=zh_cn) |
 | 23 | 优秀关卡设计的十大原则 | Ten Principles for Good Level Design | 关卡设计 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=iNEe3KhMvXM&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=iNEe3KhMvXM&l=zh_cn) |
