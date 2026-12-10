@@ -678,5 +678,20 @@
         "zh": "《控制》的可破坏环境：程序化破坏开发经验",
         "en": "Destructible Environments in Control: Lessons in Procedural Destruction",
         "category": "程序化破坏与环境设计"
+    },
+    "73Pqsk74Jc0": {
+        "zh": "把 UX 原则融入游戏设计",
+        "en": "Bridging the Gap Between UX Principles and Game Design",
+        "category": "游戏 UX 与设计原则"
+    },
+    "WFnCTxHcB5s": {
+        "zh": "用设计师易用的流程驱动富有情感表现力的 NPC 动画与行为",
+        "en": "Driving Emotionally Expressive NPC Animations and Behaviors with a Designer-Friendly Pipeline",
+        "category": "NPC 动画与情感行为系统"
+    },
+    "PZo5XzF-3xQ": {
+        "zh": "《Blackhaven》开发复盘：用一款免费游戏呈现两百年的沉重历史",
+        "en": "'Blackhaven' Postmortem: Designing Two Centuries of Difficult History in One Free Game",
+        "category": "游戏叙事与历史呈现"
     }
 }
