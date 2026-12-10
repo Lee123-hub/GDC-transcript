@@ -573,5 +573,45 @@
         "zh": "十年音频编程的经验教训",
         "en": "Lessons Learned from a Decade of Audio Programming",
         "category": "游戏音频编程与架构"
+    },
+    "SdxQ3HlhTE8": {
+        "zh": "《看火人》的美术设计",
+        "en": "The Art of Firewatch",
+        "category": "游戏美术与环境渲染"
+    },
+    "Ih65Kg4DTw8": {
+        "zh": "高分辨率像素美术与动画",
+        "en": "High Resolution Pixel Art and Animation",
+        "category": "像素美术与动画"
+    },
+    "fl9V0U2SGeI": {
+        "zh": "《每位游戏开发者都该掌握的三种统计检验》",
+        "en": "Three Statistical Tests Every Game Developer Should Know",
+        "category": "游戏数据分析与统计检验"
+    },
+    "NwPIoVW65pE": {
+        "zh": "用物理做设计：让物理引擎按你的意图运作",
+        "en": "Designing with Physics: Bend the Physics Engine to Your Will",
+        "category": "物理与游戏设计"
+    },
+    "FhKjv7CPUqw": {
+        "zh": "关卡设计工作坊：从叙事出发做关卡设计",
+        "en": "Level Design Workshop: A Narrative Approach to Level Design",
+        "category": "关卡设计与叙事设计"
+    },
+    "Qsiu-zzDYww": {
+        "zh": "用开源让《林中之夜》变得更好",
+        "en": "Making Night in the Woods Better with Open Source",
+        "category": "开源开发与游戏叙事"
+    },
+    "0HeDjOeYqxI": {
+        "zh": "Remedy 的 Northlight 引擎：最新图形技术",
+        "en": "The Latest Graphics Technology in Remedy's Northlight Engine",
+        "category": "游戏图形与渲染技术"
+    },
+    "2XXS5UyNjjU": {
+        "zh": "《INSIDE》的时域重投影抗锯齿",
+        "en": "Temporal Reprojection Anti-Aliasing in INSIDE",
+        "category": "实时渲染与抗锯齿"
     }
 }
