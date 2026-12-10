@@ -53,5 +53,20 @@
         "zh": "让独立游戏开发者也能用上实时影视制作技术",
         "en": "Democratizing Real-Time Filmmaking Technologies for Indie Game Developers",
         "category": "实时影视制作与游戏开发"
+    },
+    "XTu1_EDwWYs": {
+        "zh": "经典 UNO 移植到移动端的用户体验挑战",
+        "en": "The UX Challenges of Adapting Classic UNO to Mobile",
+        "category": "游戏设计与用户体验"
+    },
+    "OhV_DNji_0U": {
+        "zh": "通过神经网络渲染器实现人脸到参数的转换",
+        "en": "Face-to-Parameter Translation via Neural Network Renderer",
+        "category": "AI 与角色创建"
+    },
+    "nPaEUYZsFak": {
+        "zh": "多人在线游戏的实时数据处理",
+        "en": "Real-Time Data Processing for Multiplayer Online Games",
+        "category": "在线游戏与网络技术"
     }
 }
