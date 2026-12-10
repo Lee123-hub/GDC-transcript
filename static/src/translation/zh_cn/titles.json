@@ -623,5 +623,20 @@
         "zh": "视觉特效训练营：将电影长片特效带入实时 VR（上）",
         "en": "Visual Effects Bootcamp: Bringing Feature Film Effects to Real-Time VR: Part 1",
         "category": "实时视觉特效与 VR"
+    },
+    "AdCgi9E90jw": {
+        "zh": "《库德洞窟》：用波函数坍缩生成瓦片地图",
+        "en": "Tile-Based Map Generation using Wave Function Collapse in 'Caves of Qud'",
+        "category": "程序化地图生成与波函数坍缩"
+    },
+    "VSYExV7Uz-k": {
+        "zh": "构建统一的跨项目 UI 框架",
+        "en": "Building a Unified Cross-Project UI Framework",
+        "category": "游戏 UI 架构与跨项目开发"
+    },
+    "-Ytyd_3Jrts": {
+        "zh": "动画训练营：为 NPC 构建生态",
+        "en": "Animation Bootcamp: Establishing an Ecology for NPCs",
+        "category": "角色动画与 NPC 设计"
     }
 }
