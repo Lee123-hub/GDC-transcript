@@ -363,5 +363,15 @@
         "zh": "没有爆款，如何靠做独立游戏撑过十一年",
         "en": "How to Survive in Gamedev for Eleven Years Without a Hit",
         "category": "独立游戏开发与职业发展"
+    },
+    "VscdPA6sUkc": {
+        "zh": "《暗黑破坏神》：经典游戏开发复盘",
+        "en": "'Diablo':  A Classic Game Postmortem",
+        "category": "经典游戏开发复盘"
+    },
+    "4tbPbMRcMFQ": {
+        "zh": "如何在 12 个月内开发并自行发行一款游戏",
+        "en": "How to Make and Self-Publish a Game in 12 Months",
+        "category": "独立游戏开发与发行"
     }
 }
