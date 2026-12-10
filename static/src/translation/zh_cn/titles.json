@@ -648,5 +648,10 @@
         "zh": "用关卡设计工具增强表现力",
         "en": "Using Level Design Tools Expressively",
         "category": "关卡设计工具与叙事表现"
+    },
+    "DBVFAVHLSqA": {
+        "zh": "GoNNER 的声音：声音与游戏设计如何相互塑造",
+        "en": "The Sound of GoNNER: Exploring the Intertwined Relationship Between Sound and Game Design",
+        "category": "游戏音频与游戏设计"
     }
 }
