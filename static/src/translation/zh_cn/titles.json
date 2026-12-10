@@ -523,5 +523,15 @@
         "zh": "别再迷路：设计认知地图，而不只是关卡",
         "en": "Stop Getting Lost: Make Cognitive Maps, Not Levels",
         "category": "关卡设计与玩家导航"
+    },
+    "iVBCBcEANBc": {
+        "zh": "最简单的 AI 妙招",
+        "en": "The Simplest AI Trick in the Book",
+        "category": "游戏 AI 与角色导航"
+    },
+    "RJN83kSzh2k": {
+        "zh": "一周一款游戏：教学生制作原型",
+        "en": "Game a Week: Teaching Students to Prototype",
+        "category": "快速原型与游戏开发"
     }
 }
