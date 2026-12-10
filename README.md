@@ -21,6 +21,7 @@
 | 235 | 席德·梅尔：游戏中的“有趣决策” | Sid Meier's Interesting Decisions | 核心玩法与决策 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=WggIdtrqgKg&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=WggIdtrqgKg&l=zh_cn) |
 | 237 | 美学驱动开发：在做游戏之前先选定美术风格 | Aesthetic Driven Development: Choosing Your Art Before Making a Game | 美术与开发方法 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=4m-_WTKd8rE&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=4m-_WTKd8rE&l=zh_cn) |
 | 411 | 宽容机制：读懂玩家意图以打造高响应手感 | Forgiveness Mechanics: Reading Minds for Responsive Gameplay | 动作手感与操控 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=HCnZhs-92j0&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=HCnZhs-92j0&l=zh_cn) |
+| 980 | 让独立游戏开发者也能用上实时影视制作技术 | Democratizing Real-Time Filmmaking Technologies for Indie Game Developers | 实时影视制作与游戏开发 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=_pJTePIv2RY&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=_pJTePIv2RY&l=zh_cn) |
 | 1054 | 《Dreams》：释放每个人的创造力 | Dreams: Unlocking Creativity in Everyone | 创作工具与游戏开发 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=fZRyaA1agq4&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=fZRyaA1agq4&l=zh_cn) |
 
 > 仓库内同时保留了全部 **1,759 篇**英文转写字幕与逐字稿，完整英文标题索引见 [ENGLISH_TITLES_CATALOG.md](./ENGLISH_TITLES_CATALOG.md)。
