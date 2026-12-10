@@ -533,5 +533,15 @@
         "zh": "一周一款游戏：教学生制作原型",
         "en": "Game a Week: Teaching Students to Prototype",
         "category": "快速原型与游戏开发"
+    },
+    "qbkb8ap7vts": {
+        "zh": "能用粒子做出来吗？《死亡回归》视觉特效制作经验",
+        "en": "Can We Do It with Particles?: VFX Learnings from 'Returnal'",
+        "category": "粒子特效与视觉效果"
+    },
+    "z-5djm1pRpU": {
+        "zh": "GDC 2015：2D 动画现场演示",
+        "en": "The GDC 2015 Live 2D Animation Demo",
+        "category": "2D 动画与游戏动作"
     }
 }
