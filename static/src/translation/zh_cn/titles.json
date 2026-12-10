@@ -193,5 +193,35 @@
         "zh": "《堡垒之夜》着色器驱动的程序化动画解析",
         "en": "The Inner Workings of Fortnite's Shader-Based Procedural Animations",
         "category": "游戏动画与图形技术"
+    },
+    "fzkOnJDMBd0": {
+        "zh": "游戏设计岗位面试",
+        "en": "GDC 2017 Flash Forward: Interviewing for Game Design",
+        "category": "游戏设计与招聘"
+    },
+    "VoizopwJq7Q": {
+        "zh": "网络喷子：放任不管的代价",
+        "en": "GDC 2017 Flash Forward: Trolls: The Cost of Doing Nothing",
+        "category": "玩家社交与社区安全"
+    },
+    "kkLvyBC5_ys": {
+        "zh": "游戏设计与冥想：打造出神体验",
+        "en": "GDC 2017 Flash Forward: Designing a Trance Game: Game Design and Meditation",
+        "category": "游戏设计与体验"
+    },
+    "FEnZ0Z_rUhk": {
+        "zh": "游戏中的视觉疲劳研究",
+        "en": "Research on Visual Fatigue When Playing Games",
+        "category": "玩家体验与健康"
+    },
+    "oT0Pz4fJ3WM": {
+        "zh": "《杀死英雄，拯救（叙事）世界》",
+        "en": "Kill the Hero, Save the (Narrative) World",
+        "category": "叙事设计与游戏写作"
+    },
+    "4OQDLTdhTX8": {
+        "zh": "把无障碍融入开发：《无主之地3》的功能设计",
+        "en": "Baked in Accessibility: How Features Were Approached in Borderlands 3",
+        "category": "游戏无障碍与包容性设计"
     }
 }
