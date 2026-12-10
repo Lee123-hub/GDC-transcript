@@ -29,9 +29,12 @@
 | 1031 | 《瘟疫传说：无罪》的音频设计：不只是吱吱声 | A Plague Tale Audio Design: Not Only Squeaks | 游戏音频与配乐 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=HLikRVSxUWk&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=HLikRVSxUWk&l=zh_cn) |
 | 1054 | 《Dreams》：释放每个人的创造力 | Dreams: Unlocking Creativity in Everyone | 创作工具与游戏开发 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=fZRyaA1agq4&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=fZRyaA1agq4&l=zh_cn) |
 | 1329 | 语音聊天对游戏的影响与日俱增 | The Ever Increasing Impact of Voice Chat in Games | 玩家社交与社区安全 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=McJBdTOzOSY&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=McJBdTOzOSY&l=zh_cn) |
+| 1332 | 从《Spyder》到《麻布仔大冒险》：互动音乐设计 | From 'Spyder' to 'Sackboy: A Big Adventure' in Interactive Music | 游戏音乐与配乐 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=XPV258XyNy8&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=XPV258XyNy8&l=zh_cn) |
+| 1384 | 叙事面包屑：用运营活动引导玩家体验 | Narrative Breadcrumbs: Guiding the Player Experience with Live Events | 叙事设计与游戏本地化 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=AY9igWPHZ4w&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=AY9igWPHZ4w&l=zh_cn) |
 | 1441 | 为中国乐器作曲 | Composing for Chinese Instruments | 音乐与配乐 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=2xPQNF5NMH4&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=2xPQNF5NMH4&l=zh_cn) |
 | 1449 | 集群式组织结构：管理多元产品组合的开发 | Cluster Structure: Succeeding at Production With a Wide Portfolio | 游戏开发与团队管理 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=A4ecWsYY2KI&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=A4ecWsYY2KI&l=zh_cn) |
 | 1456 | 经典 UNO 移植到移动端的用户体验挑战 | The UX Challenges of Adapting Classic UNO to Mobile | 游戏设计与用户体验 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=XTu1_EDwWYs&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=XTu1_EDwWYs&l=zh_cn) |
+| 1517 | 《起义 1944》：为博物馆观众带来互动叙事 | 'Insurrection 1944': Bringing Interactive Storytelling to a Museum's Audience | 博物馆与互动叙事 | [带中文字幕观看](https://lee123-hub.github.io/GDC-transcript/?v=5NEqqz5eq_w&l=zh_cn) · [中文逐字稿](https://lee123-hub.github.io/GDC-transcript/transcript.html?v=5NEqqz5eq_w&l=zh_cn) |
 
 > 仓库内同时保留了全部 **1,759 篇**英文转写字幕与逐字稿，完整英文标题索引见 [ENGLISH_TITLES_CATALOG.md](./ENGLISH_TITLES_CATALOG.md)。
 
