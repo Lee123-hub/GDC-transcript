@@ -248,5 +248,20 @@
         "zh": "基于 AI 的游戏设计教学",
         "en": "Teaching AI-Based Game Design",
         "category": "AI 与游戏设计教育"
+    },
+    "zMB3It1zHWQ": {
+        "zh": "独立游戏的包容性营销",
+        "en": "Inclusive Marketing for Indies",
+        "category": "独立游戏营销与包容性设计"
+    },
+    "NRnrpzE7u9c": {
+        "zh": "为商店外观道具构建叙事背景",
+        "en": "Creating Narrative Context for Store Cosmetics",
+        "category": "游戏叙事与商业化设计"
+    },
+    "UNtwzCDuYdk": {
+        "zh": "帮助游戏设计师分析数据——如何开发在线数据透视表工具",
+        "en": "Help Game Designers Analyze Data: How to Develop an Online Pivot Table Tool",
+        "category": "数据分析与游戏设计工具"
     }
 }
