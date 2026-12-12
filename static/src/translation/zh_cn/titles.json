@@ -1813,5 +1813,45 @@
         "zh": "《漫威蜘蛛侠》的程序化光照工具",
         "en": "Marvel's Spider-Man: Procedural Lighting Tools",
         "category": "技术美术与光照"
+    },
+    "VjiLwjiqN2k": {
+        "zh": "如何让动漫风格与基于物理的渲染和谐共存",
+        "en": "Finding Harmony in Anime Style and Physically Based Rendering",
+        "category": "图形渲染与技术美术"
+    },
+    "mdaHTa_zE8I": {
+        "zh": "如何为面向全球的游戏选择合适的字体与排版体系",
+        "en": "How to Choose the Best Typographic System for Your Global Game",
+        "category": "界面设计与本地化"
+    },
+    "a9DlhDRZ0yA": {
+        "zh": "宫本茂 1999 年 GDC 主题演讲：游戏设计的过去、现在与未来",
+        "en": "Shigeru Miyamoto's 1999 GDC Keynote",
+        "category": "游戏设计与行业历史"
+    },
+    "fkjY_R7zQsM": {
+        "zh": "《深海迷航》开发复盘",
+        "en": "Subnautica Postmortem",
+        "category": "独立游戏开发与抢先体验"
+    },
+    "pyjDMPTgxxk": {
+        "zh": "《炉石传说》的十条设计心得",
+        "en": "Hearthstone: 10 Bits Of Design Wisdom",
+        "category": "卡牌游戏设计"
+    },
+    "bSRfeJDEjRs": {
+        "zh": "如何高效完成游戏本地化",
+        "en": "Steps for Effective Localization",
+        "category": "游戏本地化与质量保证"
+    },
+    "1xWg54mdQos": {
+        "zh": "少即是多：怎样为游戏设计出色的 AI",
+        "en": "Less is More: Designing Awesome AI for Games",
+        "category": "游戏人工智能"
+    },
+    "pdvCO97jOQk": {
+        "zh": "横版卷轴游戏的镜头如何运作",
+        "en": "How Cameras in Side-Scrollers Work",
+        "category": "游戏镜头与关卡设计"
     }
 }
