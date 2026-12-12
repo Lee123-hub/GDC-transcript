@@ -1638,5 +1638,30 @@
         "zh": "id Software 的早期岁月",
         "en": "The Early Days of id Software",
         "category": "游戏开发史"
+    },
+    "zQ94UczEEy0": {
+        "zh": "《铲子骑士》开发者答观众问：对谈 Yacht Club Games 的大卫·丹杰洛",
+        "en": "Ask Me Anything: Q&A with Yacht Club Games' David D'Angelo",
+        "category": "独立游戏开发与访谈"
+    },
+    "wavnKZNSYqU": {
+        "zh": "技术与美术之间：《地平线：零之曙光》的植被制作",
+        "en": "Between Tech and Art: The Vegetation of Horizon Zero Dawn",
+        "category": "技术美术与渲染"
+    },
+    "JGZQSFvcQzo": {
+        "zh": "让编剧也能编程：用故事脚本语言搭建叙事灰盒",
+        "en": "Turn Your Writers Into Programmers: Greyboxing Narrative with Story Languages",
+        "category": "游戏叙事与开发工具"
+    },
+    "7S-_vuoKgR4": {
+        "zh": "《神秘海域 4：盗贼末路》中的物理动画",
+        "en": "Physics Animation in Uncharted 4: A Thief's End",
+        "category": "动画与物理模拟"
+    },
+    "EVGonAUUQ8c": {
+        "zh": "地理学家的游戏世界构建指南",
+        "en": "A Geographer's Guide to Building Game Worlds",
+        "category": "世界构建与游戏设计"
     }
 }
