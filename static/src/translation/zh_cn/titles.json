@@ -280,9 +280,9 @@
         "category": "叙事设计与角色塑造"
     },
     "prXuyMCgbTc": {
-        "zh": "《Noita》的技术与设计探析",
+        "zh": "探索《Noita》的技术与设计",
         "en": "Exploring the Tech and Design of Noita",
-        "category": "程序生成与游戏设计"
+        "category": "游戏技术与设计"
     },
     "I2rmPPdrKfQ": {
         "zh": "《Kenshi》的世界如何打破配乐惯例",
@@ -1378,5 +1378,30 @@
         "zh": "我以前说的都错了：为什么今天的独立游戏不一样了",
         "en": "Everything I Said Was Wrong: Why Indie Is Different Now",
         "category": "独立游戏开发与职业发展"
+    },
+    "VmMFkoO_IUs": {
+        "zh": "视觉特效训练营：把电影长片的特效带入实时 VR（下）",
+        "en": "Visual Effects Bootcamp: Bringing Feature Film Effects to Real Time VR: Part 2",
+        "category": "实时视觉特效与虚拟现实"
+    },
+    "amlwcI8dh_g": {
+        "zh": "让你的美术水平立刻提升的三个步骤",
+        "en": "Three Steps to Becoming a Better Artist Immediately",
+        "category": "游戏美术与视觉设计"
+    },
+    "6nL8rEjhqIk": {
+        "zh": "《神奇小子：龙之陷阱》的手绘美术",
+        "en": "The Art of Wonder Boy: The Dragon's Trap",
+        "category": "游戏美术与二维动画"
+    },
+    "gk2qdZNdpdo": {
+        "zh": "如何通过质量保证改善儿童游戏的无障碍体验",
+        "en": "Improving Games Accessibility in Children's Games Through QA",
+        "category": "游戏无障碍与质量保证"
+    },
+    "uy0Dfr-mnUY": {
+        "zh": "了解你的市场：做出卖得动的独立游戏",
+        "en": "Know Your Market: Making Indie Games That Sell",
+        "category": "独立游戏市场与商业分析"
     }
 }
