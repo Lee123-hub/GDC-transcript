@@ -1553,5 +1553,25 @@
         "zh": "GDC 2000 对谈《莎木》创作者铃木裕",
         "en": "A GDC 2000 conversation with Shenmue creator Yu Suzuki",
         "category": "游戏开发访谈与制作回顾"
+    },
+    "K_haRMbKZ1M": {
+        "zh": "《光明旅者》的声音",
+        "en": "The Sound of Hyper Light Drifter",
+        "category": "声音设计"
+    },
+    "VhTFrp6pfJ0": {
+        "zh": "特效动画之道",
+        "en": "The Dao of VFX Animation",
+        "category": "游戏视觉特效与动画"
+    },
+    "oG83i_ZvDYE": {
+        "zh": "《行尸走肉》：为成人向系列打造风格化世界",
+        "en": "The Walking Dead: Crafting a Stylized World for the Mature Franchise",
+        "category": "环境美术与视觉风格"
+    },
+    "kAfb0yx07Po": {
+        "zh": "由工作流程驱动的工具设计",
+        "en": "Workflow Driven Tools Design",
+        "category": "开发工具与工作流程"
     }
 }
