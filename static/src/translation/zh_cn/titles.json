@@ -808,5 +808,295 @@
         "zh": "《毁灭战士》的音乐是怎样做出来的",
         "en": "DOOM: Behind the Music",
         "category": "游戏配乐与声音设计"
+    },
+    "EmGx4u0pbRk": {
+        "zh": "演讲预告：手游开发故事，为日本市场改编《寻觅者笔记》",
+        "en": "GDC 2018 Flash Forward: Mobile Game Dev Stories",
+        "category": "游戏本地化与发行"
+    },
+    "yI3Z7lCMgX0": {
+        "zh": "演讲预告：关卡设计中如何让旧素材派上新用场",
+        "en": "GDC19 Flash Forward: Level Design Workshop: Nothing is Original: Leveraging Existing Assets",
+        "category": "关卡设计与美术资产"
+    },
+    "tdLxBRUICsM": {
+        "zh": "演讲预告：《荣耀战魂》中由数据驱动的动态玩法效果",
+        "en": "GDC 2017 Flash Forward: Data-Driven Dynamic Gameplay Effects on 'For Honor'",
+        "category": "玩法系统与设计工具"
+    },
+    "qlBg6NuXuq4": {
+        "zh": "演讲预告：《群星》如何通过数据驱动设计实现复杂 AI 行为",
+        "en": "GDC 2017 Flash Forward: Creating Complex AI Behavior in Stellaris Through Data Driven Design",
+        "category": "策略游戏与 AI"
+    },
+    "4c2gPwI6-w0": {
+        "zh": "演讲预告：《Bound》如何通过芭蕾与现代艺术表达情感",
+        "en": "GDC 2017 Flash Forward: Bound: Emotions Through Ballet and Modern Art",
+        "category": "游戏舞蹈与角色表演"
+    },
+    "xn_a9_mUqaM": {
+        "zh": "演讲预告：开源如何让《林中之夜》的开发更顺利",
+        "en": "GDC 2017 Flash Forward: Making Night In The Woods Better with Open Source",
+        "category": "开源工具与独立开发"
+    },
+    "RjsyaTCJAt8": {
+        "zh": "演讲预告：《密教模拟器》如何把实验玩法做成畅销游戏",
+        "en": "GDC19 Flash Forward: Cultist Simulator: Designing an Experimental Game for Commercial Success",
+        "category": "独立游戏与商业设计"
+    },
+    "3ALsz-qnoZI": {
+        "zh": "展台预告：跟 Shut Up & Sit Down 一起玩桌游",
+        "en": "GDC 2017 Flash Forward: Shut Up and Sit Down",
+        "category": "桌游与活动"
+    },
+    "UCQgVpmFoIc": {
+        "zh": "演讲预告：从 HoloLens 谈增强现实游戏设计的难题",
+        "en": "GDC 2018 Flash Forward: HoloLens and Beyond: AR Game Design Challenges and Open Problems",
+        "category": "增强现实与交互设计"
+    },
+    "QP2zYjN44N4": {
+        "zh": "演讲预告：快、省、炫，独立游戏的美术指导实践",
+        "en": "GDC 2017 Flash Forward: Fast, Cheap and Flashy: An Indie Art Direction Adventure",
+        "category": "游戏美术指导"
+    },
+    "sQQyL02ssF8": {
+        "zh": "演讲预告：《Kenshi》的世界为什么常常沉默",
+        "en": "GDC 2017 Flash Forward: Unscoring the World of 'Kenshi'",
+        "category": "游戏配乐与声音设计"
+    },
+    "wFhl45x869A": {
+        "zh": "演讲预告：《Move or Die》发售两年后为什么还有人买",
+        "en": "GDC 2018 Flash Forward: 'Move or Die': Why It's Worth It to Chase Your Tail",
+        "category": "独立游戏与发行"
+    },
+    "y9re94RrJXk": {
+        "zh": "演讲预告：收到请回答，《看火人》的对白系统与工具",
+        "en": "GDC 2017 Digital Flash Forward — Do You Copy — Dialog System and Tools in Firewatch",
+        "category": "对白系统与叙事工具"
+    },
+    "FKnuezghUYA": {
+        "zh": "演讲预告：《彩虹六号：围攻》如何为云端优化服务器",
+        "en": "GDC 2017 Flash Forward: Rainbow Six Siege: Optimizing Servers for the Cloud",
+        "category": "多人游戏与服务器性能"
+    },
+    "rbTir1r3nA4": {
+        "zh": "演讲预告：好谜题背后的设计诀窍",
+        "en": "GDC19 Flash Forward: Puzzle Game Magic Secrets",
+        "category": "解谜游戏设计"
+    },
+    "f0B2lrDYXb0": {
+        "zh": "演讲预告：为什么《黑暗之魂》是游戏界的宜家",
+        "en": "GDC 2017 Flash Forward: Strategic Design Or Why Dark Souls Is The Ikea of Video Games",
+        "category": "游戏策略与商业设计"
+    },
+    "XZ7d3aVazX8": {
+        "zh": "演讲预告：《银河竞逐》怎样把神经网络 AI 用进桌游",
+        "en": "GDC 2018 Flash Forward: 'Race for the Galaxy': A Neural Network in Production",
+        "category": "游戏 AI 与机器学习"
+    },
+    "XQpMY5OA98s": {
+        "zh": "演讲预告：经典街机《送报童》开发复盘",
+        "en": "GDC19 Flash Forward: Classic Game Postmortem: Paperboy",
+        "category": "经典游戏开发复盘"
+    },
+    "u2jP0vTpAow": {
+        "zh": "演讲预告：为增强现实与虚拟现实环境设计康复训练游戏",
+        "en": "GDC20 Flash Forward: Designing Serious Games for Rehabilitation in AR and VR Environments",
+        "category": "严肃游戏与康复"
+    },
+    "lmHw7tYU-Xs": {
+        "zh": "演讲预告：《The Choice VR》的立体纪录片拍摄",
+        "en": "GDC19 Flash Forward: The Choice VR: Volumetric Documentary Filmmaking",
+        "category": "虚拟现实与纪录片"
+    },
+    "DUsSNCM9-kI": {
+        "zh": "演讲预告：《Figment》如何谱写一部交互式音乐剧",
+        "en": "GDC 2018 Flash Forward: Composing an Interactive Musical: Lessons Learned from Creating 'Figment'",
+        "category": "游戏配乐与声音设计"
+    },
+    "WS82R3o2dts": {
+        "zh": "演讲预告：解决看不见的问题，为色觉障碍玩家设计游戏",
+        "en": "GDC19 Flash Forward: Solving an Invisible Problem: Designing for Color-Blindness in Games",
+        "category": "无障碍设计与色彩"
+    },
+    "LUWYgYX8qCo": {
+        "zh": "演讲预告：《荣耀战魂》从成功发售走向充满挑战的运营期",
+        "en": "GDC 2018 Flash Forward: 'For Honor': From a Great Launch to a Challenging Live Period",
+        "category": "游戏运营与制作管理"
+    },
+    "UjOvD6qOGFs": {
+        "zh": "演讲预告：走出屏幕和摇杆的游戏设计",
+        "en": "GDC 2018 Flash Forward: Game Design Beyond Screens and Joysticks",
+        "category": "交互装置与游戏设计"
+    },
+    "8i_21zGCRC8": {
+        "zh": "演讲预告：从自然语言剧本自动生成 VR 预演",
+        "en": "GDC 2018 Flash Forward: Automatic VR Previsualization from Natural Language Scripts",
+        "category": "虚拟现实与影视制作"
+    },
+    "tv5fWsOF-dQ": {
+        "zh": "演讲预告：顽皮狗如何让游戏里的表演令人信服",
+        "en": "GDC 2017 Flash Forward: Realistic Performances in Games",
+        "category": "角色表演与叙事"
+    },
+    "tbf4--807IA": {
+        "zh": "演讲预告：《植物大战僵尸：英雄》的灵活配乐系统",
+        "en": "GDC 2017 Flash Forward: The Flexible Music System of 'Plants vs. Zombies Heroes'",
+        "category": "交互音乐"
+    },
+    "tzF8B6DWlfk": {
+        "zh": "演讲预告：用宏观经济学设计游戏经济",
+        "en": "GDC19 Flash Forward: Macroeconomics of a Game Economy",
+        "category": "游戏经济与平衡"
+    },
+    "COw9RObiK7c": {
+        "zh": "演讲预告：深度生成模型如何应用于游戏开发",
+        "en": "GDC19 Flash Forward: Towards Deep Generative Models in Game Development",
+        "category": "机器学习与内容生成"
+    },
+    "00OeOcomg_I": {
+        "zh": "演讲预告：用数据绑定架构在 Unity 中快速制作界面",
+        "en": "GDC 2017 Flash Forward: Data Binding Architectures for Rapid UI Creation in Unity",
+        "category": "用户界面与开发工具"
+    },
+    "ztMXaMjVlcc": {
+        "zh": "演讲预告：预算紧张时，怎样把一座真实城堡搬进游戏",
+        "en": "GDC 2017 Flash Forward:  Porting a Real Life Castle into Your Game When You're Broke",
+        "category": "摄影测量与游戏资产"
+    },
+    "9sjX2kX2N7g": {
+        "zh": "演讲预告：你的游戏准备好跨平台了吗？",
+        "en": "GDC20 Flash Forward: Online Game Technology Summit: Is Your Game Cross-Platform Ready?",
+        "category": "跨平台与联网技术"
+    },
+    "ZLw6Mx5VgaM": {
+        "zh": "演讲预告：《Pode》的挪威玫瑰彩绘之旅",
+        "en": "GDC19 Flash Forward: Pode, a Rose Painted Adventure",
+        "category": "游戏美术与文化"
+    },
+    "MNRIaRThJBU": {
+        "zh": "演讲预告：为玩家打造聊天机器人 SAM",
+        "en": "GDC19 Flash Forward: Building \"SAM\" The First AI Chatbot for Players",
+        "category": "玩家服务与人工智能"
+    },
+    "hHtPMfF4YV8": {
+        "zh": "演讲预告：如何在八位任天堂主机上办起《俄罗斯方块》世锦赛",
+        "en": "GDC19 Flash Forward: Tetris World Championship: Building Explosive Esports on 8-bit Nintendo",
+        "category": "电子竞技与玩家社区"
+    },
+    "P6BMjCNS0fw": {
+        "zh": "演讲预告：平台背后也是人，找到愿意替你的游戏说话的人",
+        "en": "GDC19 Flash Forward: Platforms Are People Too: The Importance of Finding Your Champion",
+        "category": "游戏发行与商务"
+    },
+    "1hdXDgCh8rw": {
+        "zh": "演讲预告：《Merge Dragons!》的设计理念与开发心得",
+        "en": "GDC19 Flash Forward: Design Philosophies and Lessons from Developing Merge Dragons!",
+        "category": "合成游戏与经济设计"
+    },
+    "i0j5OugySYU": {
+        "zh": "演讲预告：在《卡德洞窟》中用程序生成历史",
+        "en": "GDC 2018 Flash Forward: Procedurally Generating History in 'Caves of Qud'",
+        "category": "程序化叙事与世界构建"
+    },
+    "7bUr2D-i4Tk": {
+        "zh": "演讲预告：想成为更好的团队负责人，要敢问自己哪些难题？",
+        "en": "GDC19 Flash Forward: Producer Bootcamp: Tough Questions to Improve Your Leadership",
+        "category": "制作管理与团队领导"
+    },
+    "jLF-kdhOU4o": {
+        "zh": "演讲预告：用精益数据分析改进游戏",
+        "en": "GDC19 Flash Forward: Using Lean Analytics to Make Better Games",
+        "category": "游戏数据分析"
+    },
+    "Rnv2a0wb8UU": {
+        "zh": "演讲预告：《Duskers》如何从玩法支柱中找到自己的方向",
+        "en": "GDC 2017 Flash Forward:  Finding 'Duskers': Innovation Through Better Design Pillars",
+        "category": "游戏设计与原型开发"
+    },
+    "PHre_rvMJME": {
+        "zh": "演讲预告：给独立开发者和程序员的联网功能速成课",
+        "en": "GDC 2017 Flash Forward: Crash Course in Online Features for Programmers",
+        "category": "游戏联网与平台服务"
+    },
+    "4xiwRlSysIo": {
+        "zh": "演讲预告：作曲家的生活，如何在工作与生活之间找到平衡",
+        "en": "GDC 2017 Flash Forward: Life as a Composer: Striking a Balance",
+        "category": "游戏音乐与职业发展"
+    },
+    "vid5yZRKzs0": {
+        "zh": "为什么《黑暗之魂》是游戏界的宜家",
+        "en": "Why Dark Souls Is The 'Ikea' Of Games",
+        "category": "游戏设计与竞争战略"
+    },
+    "8sBcdzqVL3k": {
+        "zh": "演讲预告：拥抱自己身上古怪的那一面",
+        "en": "GDC 2017 Flash Forward: The Creative Spectrum: One Creative's Journey to Embrace Their Inner Weirdo",
+        "category": "游戏创意与职业成长"
+    },
+    "LcmDp2IHza8": {
+        "zh": "演讲预告：力量与火焰，让游戏更有重金属的劲头",
+        "en": "GDC 2017 Flash Forward: Force and Fire: Making Your Game More Metal",
+        "category": "游戏叙事与艺术风格"
+    },
+    "mNGKHAzAiNs": {
+        "zh": "圆桌预告：#1ReasonToBe，一位俄罗斯游戏工作室创办人的故事",
+        "en": "GDC 2018 Flash Forward: #1ReasonToBe",
+        "category": "独立开发与职业经历"
+    },
+    "1D6HPEmXTL0": {
+        "zh": "演讲预告：Roblox《侏罗纪世界》创作者挑战的教学设计",
+        "en": "GDC19 Flash Forward: Dinosaurs and Volcanoes: Roblox Education's 'Jurassic World' Challenge",
+        "category": "游戏教育与教学设计"
+    },
+    "yzeFQT-F5bk": {
+        "zh": "演讲预告：确定性 AI 与状态复制，《荣耀战魂》的战场是怎样运转的",
+        "en": "GDC 2017 Flash Forward: Deterministic vs. Replicated AI: Building the Battlefield of 'For Honor'",
+        "category": "游戏 AI 与网络同步"
+    },
+    "ptD2VIRYBS8": {
+        "zh": "演讲预告：什么样的游戏视频广告更有效？",
+        "en": "GDC 2017 Flash Forward: Breaking Ad: The Formula for Winning Video Advertising",
+        "category": "游戏营销与广告"
+    },
+    "1p2Xk5zXr9k": {
+        "zh": "演讲预告：如何让游戏圈以外的社群支持 Steam 新作",
+        "en": "GDC 2017 Flash Forward: How We Tapped a Non-Game Community to Build Support for Our Release on Steam",
+        "category": "独立发行与受众研究"
+    },
+    "JZhu3W9D5DU": {
+        "zh": "演讲预告：EA 的 N-teract 多角色互动系统",
+        "en": "GDC 2017 Flash Forward: EA Presents N-teract: Next Generation Multi-Character Interactions",
+        "category": "游戏动画与交互系统"
+    },
+    "q8cU40UOLD8": {
+        "zh": "演讲预告：《混乱特工》的渲染技术",
+        "en": "GDC 2018 Flash Forward: Rendering Technology in 'Agents of Mayhem'",
+        "category": "实时渲染与光照"
+    },
+    "7EwjnUPsnYA": {
+        "zh": "活动预告：GDC 2019 技术美术训练营",
+        "en": "GDC19 Flash Forward: Technical Art Bootcamp",
+        "category": "技术美术与制作流程"
+    },
+    "XLN4RrlQOE4": {
+        "zh": "活动预告：GDC 2017 技术美术训练营",
+        "en": "GDC 2017 Flash Forward: Technical Artist Bootcamp",
+        "category": "技术美术与制作流程"
+    },
+    "fId6WxqEOGc": {
+        "zh": "展区预告：GDC 2018 独立游戏联合展台",
+        "en": "GDC 2018 Flash Forward: The IndieMegaBooth Showcase",
+        "category": "独立游戏与展会"
+    },
+    "CYbYvImd7Bw": {
+        "zh": "概念美术已死",
+        "en": "Concept Art is Dead",
+        "category": "概念设计与美术指导"
+    },
+    "aMcJ1Jvtef0": {
+        "zh": "跳出框框：8 位与“类 8 位”美术",
+        "en": "8 Bit & '8 Bitish' Graphics-Outside the Box",
+        "category": "像素美术与图形特效"
     }
 }
