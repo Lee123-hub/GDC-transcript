@@ -1318,5 +1318,35 @@
         "zh": "经典游戏复盘：席德·梅尔的《文明》",
         "en": "Classic Game Postmortem: Sid Meier's Civilization",
         "category": "策略游戏与开发复盘"
+    },
+    "a2oREGSkFgM": {
+        "zh": "《亲爱的艾丝特》的美术：让环境讲故事",
+        "en": "The Art of Dear Esther – Building an Environment to tell a Story",
+        "category": "环境美术与叙事设计"
+    },
+    "ajNSrTprWsg": {
+        "zh": "《战神》怎样用粒子让角色网格逐像素消散",
+        "en": "Disintegrating Meshes with Particles in 'God of War'",
+        "category": "实时渲染与视觉特效"
+    },
+    "oXRUKsTbIec": {
+        "zh": "为 VR 做动画：当观众自己决定往哪里看",
+        "en": "Animation for VR",
+        "category": "角色动画与虚拟现实"
+    },
+    "NnkCujnYNSo": {
+        "zh": "经典游戏复盘：初代《毁灭战士》",
+        "en": "'Doom:' A Classic Game Postmortem",
+        "category": "第一人称射击游戏与开发复盘"
+    },
+    "WWXsmnlmADc": {
+        "zh": "室内设计与环境美术：把握空间，塑造场所",
+        "en": "Interior Design and Environment Art: Mastering Space, Mastering Place",
+        "category": "环境美术与空间设计"
+    },
+    "HLWY7fCXUwE": {
+        "zh": "“不就是个模拟器吗？”重新销售老游戏的挑战",
+        "en": "\"It's Just Emulation!\": The Challenge of Selling Old Games",
+        "category": "游戏保存与发行"
     }
 }
