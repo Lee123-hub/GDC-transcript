@@ -1488,5 +1488,30 @@
         "zh": "游戏的规则：五位设计师的五个实用技巧",
         "en": "Rules of the Game: Five Techniques from Quite Inventive Designers",
         "category": "游戏设计方法"
+    },
+    "IJCMdfpr3MQ": {
+        "zh": "《超级时间部队》：游戏怎样解开时间旅行悖论",
+        "en": "Super Time Force: Solving the Time Travel Paradox",
+        "category": "游戏机制与时间设计"
+    },
+    "-VZTudg6ifg": {
+        "zh": "设计遇上故事：《神秘海域：失落的遗产》怎样拍好那头大象",
+        "en": "Design vs. Story: How Uncharted: The Lost Legacy Addressed the Elephant in the Room",
+        "category": "叙事动画与关卡设计"
+    },
+    "KDhKyIZd3O8": {
+        "zh": "《漫威蜘蛛侠》技术复盘",
+        "en": "Marvel's Spider-Man: A Technical Postmortem",
+        "category": "引擎技术与开放世界"
+    },
+    "QBAM27YbKZg": {
+        "zh": "《辐射 4》的模块化关卡设计",
+        "en": "Fallout 4's Modular Level Design",
+        "category": "关卡设计与环境美术"
+    },
+    "lnnsDi7Sxq0": {
+        "zh": "经典游戏开发复盘：《网络创世纪》",
+        "en": "Classic Game Postmortem: Ultima Online",
+        "category": "网络游戏开发与运营复盘"
     }
 }
