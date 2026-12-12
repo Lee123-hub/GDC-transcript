@@ -1698,5 +1698,30 @@
         "zh": "轻松做游戏：用 DevOps 改善工作室的开发流程",
         "en": "Stress-Free Game Development: Powering Up Your Studio With DevOps",
         "category": "制作流程与团队管理"
+    },
+    "pxQMeq-Bpro": {
+        "zh": "新一代 Xbox Series X 与 S 的设计内幕：对谈微软的杰森·罗纳德",
+        "en": "Inside The New Xbox Series X|S With Microsoft's Jason Ronald - GDC Podcast",
+        "category": "硬件架构与开发平台"
+    },
+    "mjBWnOOEMDw": {
+        "zh": "黑曜石编剧答观众问：卡丽·帕特尔谈《永恒之柱》与《天外世界》",
+        "en": "AMA: Q&A with Obsidian Entertainment's Carrie Patel",
+        "category": "角色扮演游戏与叙事设计"
+    },
+    "GpsKrAipXm8": {
+        "zh": "游戏程序员的数学：与三维几何体交互",
+        "en": "Math for Game Programmers: Interaction With 3D Geometry",
+        "category": "游戏数学与物理模拟"
+    },
+    "wOlcB-JxkFw": {
+        "zh": "《Antichamber》的「一夜成功」用了七年",
+        "en": "Antichamber: An Overnight Success, Seven Years In The Making",
+        "category": "开发复盘"
+    },
+    "LQHtOg46eOw": {
+        "zh": "我死前要做的最后一款游戏：《崩溃大陆》开发复盘",
+        "en": "The Last Game I Make Before I Die: The Crashlands Postmortem",
+        "category": "独立游戏开发与制作复盘"
     }
 }
