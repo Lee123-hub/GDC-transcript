@@ -728,5 +728,85 @@
         "zh": "《设计、游玩、颠覆：V&A 电子游戏展策展记》",
         "en": "Design, Play, Disrupt: Curating the V&A's Videogame Exhibition",
         "category": "游戏文化与展览策展"
+    },
+    "X4Pod_OBuhE": {
+        "zh": "GDC 2022 现场集锦",
+        "en": "Game Developers Conference 2022 Highlights",
+        "category": "大会现场"
+    },
+    "TT1pITV5VhQ": {
+        "zh": "演讲预告：《最终幻想 XV》的配乐如何兼顾史诗感与交互性",
+        "en": "GDC 2017 Flash Forward: Epic AND Interactive Music in Final Fantasy XV",
+        "category": "交互音乐"
+    },
+    "21xmWatmL_k": {
+        "zh": "演讲预告：回顾经典教育游戏《俄勒冈之旅》",
+        "en": "GDC 2017 Flash Forward: Classic Game Postmortem: Oregon Trail",
+        "category": "教育游戏与开发史"
+    },
+    "gR0QM8INpwQ": {
+        "zh": "演讲预告：《战争机器 4》如何用动作扭曲技术减少动画工作量",
+        "en": "GDC 2017 Flash Forward:  Motion Warping in Gears of War 4: Doing More with Less",
+        "category": "角色动画与技术美术"
+    },
+    "8KWVX5bpMVw": {
+        "zh": "演讲预告：用预测文本生成《卡德洞窟》的世界设定",
+        "en": "GDC 2017 Flash Forward: Using Predictive Text to Generate Lore in 'Caves of Qud'",
+        "category": "程序化叙事与文本生成"
+    },
+    "WNWzYZ0utHM": {
+        "zh": "演讲预告：膝盖中了一箭，你依然可以当冒险者",
+        "en": "GDC19 Flash Forward: You Can Take an Arrow to the Knee and Still Be an Adventurer",
+        "category": "角色叙事与无障碍设计"
+    },
+    "NP1kM3uNbV8": {
+        "zh": "演讲预告：《孤岛惊魂：原始杀戮》的角色制作流程与定制系统",
+        "en": "GDC 2017 Flash Forward: Character Pipeline and Customization System for Far Cry Primal",
+        "category": "角色制作与技术美术"
+    },
+    "l-xzPfmiTgo": {
+        "zh": "演讲预告：如何为移动设备优化特效着色器",
+        "en": "GDC 2017 Flash Forward: Creating Optimized Effects Shaders For Mobile",
+        "category": "移动图形与特效"
+    },
+    "yhGjCzxJV3E": {
+        "zh": "《罪恶装备 Xrd》的美术风格：让 3D 看起来像 2D 的关键",
+        "en": "GuiltyGearXrd's Art Style : The X Factor Between 2D and 3D",
+        "category": "角色渲染与格斗游戏动画"
+    },
+    "ai-HhQ-cJ0A": {
+        "zh": "演讲预告：如何用持续运营让免费游戏保持新鲜感",
+        "en": "GDC19 Flash Forward: Keeping Your Free-to-Play Game Fresh Through Live Operations",
+        "category": "免费游戏与运营"
+    },
+    "cnKiTzuRDWM": {
+        "zh": "演讲预告：《最终幻想 XV》怎样让 AI 伙伴活起来",
+        "en": "GDC 2018 Flash Forward: Walk Tall, My Friends: Giving Life to AI-Buddies in 'Final Fantasy XV'",
+        "category": "角色设计与游戏 AI"
+    },
+    "OmU5jr4HezI": {
+        "zh": "演讲预告：描绘泰姆瑞尔，为《上古卷轴 Online》绘制主视觉",
+        "en": "GDC19 Flash Forward: Illustrating Tamriel: Creating Key Art for The Elder Scrolls Online",
+        "category": "概念美术与游戏宣传"
+    },
+    "FKa22o0RbJ4": {
+        "zh": "演讲预告：如何同步《看门狗 2》中的多人车辆追逐",
+        "en": "GDC 2017 Flash Forward: Replicating Chaos: Vehicle Replication in Watch Dogs 2",
+        "category": "多人游戏与网络同步"
+    },
+    "0d1Jqk27JIQ": {
+        "zh": "演讲预告：《神秘海域 4》的战斗 AI 如何平衡预设与自主行为",
+        "en": "GDC 2017 Flash Forward: Authored vs. Systemic: Finding a Balance for Combat AI in 'Uncharted 4'",
+        "category": "战斗设计与游戏 AI"
+    },
+    "QHHg99hwQGY": {
+        "zh": "《万智牌》：二十年，二十堂设计课",
+        "en": "'Magic: the Gathering': 20 Years, 20 Lessons Learned",
+        "category": "集换式卡牌与游戏设计"
+    },
+    "U4FNBMZsqrY": {
+        "zh": "《毁灭战士》的音乐是怎样做出来的",
+        "en": "DOOM: Behind the Music",
+        "category": "游戏配乐与声音设计"
     }
 }
