@@ -1293,5 +1293,30 @@
         "zh": "《奥日与黑暗森林》的动画制作流程",
         "en": "The Animation Process Of Ori & The Blind Forest",
         "category": "角色动画与技术美术"
+    },
+    "W_okgL6HJX8": {
+        "zh": "游戏程序员的技术工具箱：五位开发者分享自己的小工具",
+        "en": "Tech Toolbox for Game Programmers",
+        "category": "游戏程序与制作工具"
+    },
+    "WDK4FBm3DDY": {
+        "zh": "像剧团一样共同创作游戏故事",
+        "en": "Devising Stories as an Ensemble",
+        "category": "跨学科协作与叙事设计"
+    },
+    "LR4OxNfzTvU": {
+        "zh": "《辐射：新维加斯》的选择架构、玩家表达与叙事设计",
+        "en": "Choice Architecture, Player Expression, and Narrative Design in Fallout: New Vegas",
+        "category": "角色扮演游戏与叙事设计"
+    },
+    "KLjTU0yKS00": {
+        "zh": "IK Rig：用程序生成角色姿势与动画",
+        "en": "IK Rig: Procedural Pose Animation",
+        "category": "角色动画与技术美术"
+    },
+    "AJ-auWfJTts": {
+        "zh": "经典游戏复盘：席德·梅尔的《文明》",
+        "en": "Classic Game Postmortem: Sid Meier's Civilization",
+        "category": "策略游戏与开发复盘"
     }
 }
