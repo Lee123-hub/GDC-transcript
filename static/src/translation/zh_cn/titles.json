@@ -1533,5 +1533,25 @@
         "zh": "随机性小技巧：用概率为游戏增添乐趣",
         "en": "Random Tidbits: Use Chance to Enhance Fun!",
         "category": "游戏编程与概率设计"
+    },
+    "HUD3BNK-S7Y": {
+        "zh": "用自己的声音找到角色的声音",
+        "en": "Finding Character Voice With Your Voice",
+        "category": "游戏叙事"
+    },
+    "Tmt5v0bL1-Y": {
+        "zh": "为《上古卷轴：刀锋》设计横屏与竖屏界面",
+        "en": "Building the Interface of The Elder Scrolls: Blades in Landscape and Portrait",
+        "category": "用户界面与移动游戏"
+    },
+    "2zRD6FGJRS8": {
+        "zh": "Ambisonics 与户外声场",
+        "en": "Ambisonics and the Great Outdoors",
+        "category": "空间音频与声音设计"
+    },
+    "3F0RcTBuKHc": {
+        "zh": "GDC 2000 对谈《莎木》创作者铃木裕",
+        "en": "A GDC 2000 conversation with Shenmue creator Yu Suzuki",
+        "category": "游戏开发访谈与制作回顾"
     }
 }
