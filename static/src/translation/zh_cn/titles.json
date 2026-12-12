@@ -1573,5 +1573,25 @@
         "zh": "由工作流程驱动的工具设计",
         "en": "Workflow Driven Tools Design",
         "category": "开发工具与工作流程"
+    },
+    "3SAdUHgaF9w": {
+        "zh": "站在玩家的滑板上：《skate.》团队如何做好内部试玩",
+        "en": "Step Into Your Player's Shoes: Making the Most of Team Playtests on 'skate'",
+        "category": "用户体验与游戏测试"
+    },
+    "Q9ADFeaUpx4": {
+        "zh": "听起来正如所想：游戏音频的质量保证",
+        "en": "Sounds as Intended: Quality Assurance in Game Audio",
+        "category": "游戏音频"
+    },
+    "g7fb9ljgE9Y": {
+        "zh": "为增强现实而设计：《Woorld》开发复盘",
+        "en": "Designing for AR: A Postmortem on the Development of 'Woorld'",
+        "category": "增强现实与交互设计"
+    },
+    "38xLmlomvyE": {
+        "zh": "《Galak-Z：Forever》：用程序生成自然的太空地下城",
+        "en": "Galak-Z: Forever: Building Space-Dungeons Organically",
+        "category": "程序化生成与关卡设计"
     }
 }
