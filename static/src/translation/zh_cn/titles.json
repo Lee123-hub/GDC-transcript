@@ -1513,5 +1513,25 @@
         "zh": "经典游戏开发复盘：《网络创世纪》",
         "en": "Classic Game Postmortem: Ultima Online",
         "category": "网络游戏开发与运营复盘"
+    },
+    "kx8dMSSj7hM": {
+        "zh": "一局结束后能留下什么？为桌游设计游玩纪念物",
+        "en": "Developing Artifacts of Play For Your Tabletop Games",
+        "category": "桌游设计与玩家体验"
+    },
+    "jCCSMhAFHUQ": {
+        "zh": "驾驭《宇宙机器人：搜救行动》背后的技术",
+        "en": "Taming Technologies Behind Astro Bot Rescue Mission",
+        "category": "VR 渲染与性能优化"
+    },
+    "swVNN8OJWR8": {
+        "zh": "《BATTLETECH》的配乐：如何用有限预算做出宏大的声音",
+        "en": "The Music of BATTLETECH: Big Sound on a Budget",
+        "category": "游戏音乐与互动音频"
+    },
+    "RqO-VhNIBVo": {
+        "zh": "随机性小技巧：用概率为游戏增添乐趣",
+        "en": "Random Tidbits: Use Chance to Enhance Fun!",
+        "category": "游戏编程与概率设计"
     }
 }
