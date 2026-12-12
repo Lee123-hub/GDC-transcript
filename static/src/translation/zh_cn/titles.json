@@ -1743,5 +1743,25 @@
         "zh": "将二维用户界面融入虚拟现实环境",
         "en": "Integrating 2D UI with VR Environments",
         "category": "虚拟现实与交互设计"
+    },
+    "HycjDyGIjfQ": {
+        "zh": "电子游戏与听力健康",
+        "en": "Hearing Health in Video Games",
+        "category": "游戏音频"
+    },
+    "BYzwoqezAjU": {
+        "zh": "暗黑模式：「好的用户体验」如何伤害玩家",
+        "en": "Dark Patterns: How Good UX Can Be Bad UX",
+        "category": "用户体验与设计伦理"
+    },
+    "o93BMHdde6Y": {
+        "zh": "怎样让玩家爱上你的社区",
+        "en": "Charm Your Communities",
+        "category": "社区运营与玩家关系"
+    },
+    "_lp0libfp5M": {
+        "zh": "按 Y 哭泣：如何用电子游戏叙事唤起情感",
+        "en": "Press Y to Cry: Generating Emotions in Videogame Narrative",
+        "category": "叙事设计"
     }
 }
