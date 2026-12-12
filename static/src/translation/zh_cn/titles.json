@@ -1453,5 +1453,40 @@
         "zh": "《陷阵之志》设计复盘",
         "en": "Into the Breach Design Postmortem",
         "category": "战棋设计与开发复盘"
+    },
+    "VCJJT4ZuqSg": {
+        "zh": "用现场演奏做声音设计",
+        "en": "Performance Based Sound Design",
+        "category": "游戏音效与声音设计"
+    },
+    "jKbH9i5axxU": {
+        "zh": "几个不靠谱的游戏开发者，也许会聊聊《尼尔：机械纪元》是怎么做的",
+        "en": "A Fun Time in Which Some No-Good Game Developers May or May Not Discuss How We Made NieR:Automata",
+        "category": "动作设计与叙事设计"
+    },
+    "pZp9g7Iumj8": {
+        "zh": "喂饱故事的胃口：《堕落伦敦》如何长期运营一款叙事游戏",
+        "en": "Feeding the Maw: Managing a Live Narrative Game in Fallen London",
+        "category": "叙事设计与持续运营"
+    },
+    "87rg95XBalE": {
+        "zh": "《蝙蝠侠：阿卡姆起源》的可变形积雪渲染",
+        "en": "Deformable Snow Rendering in Batman: Arkham Origins",
+        "category": "实时渲染与图形技术"
+    },
+    "9vEfH9SJ9mY": {
+        "zh": "打造鲍克兰：《巫师 3：狂猎——血与酒》的城市制作",
+        "en": "Building Beauclair in The Witcher 3: Wild Hunt - Blood and Wine",
+        "category": "环境美术与开放世界"
+    },
+    "TPYNmKmph7k": {
+        "zh": "藏在《幽浮 2》场景里的小故事",
+        "en": "Exploring Hidden Stories in the World of XCOM 2",
+        "category": "环境叙事与程序化关卡"
+    },
+    "d8QAVGeEj-U": {
+        "zh": "游戏的规则：五位设计师的五个实用技巧",
+        "en": "Rules of the Game: Five Techniques from Quite Inventive Designers",
+        "category": "游戏设计方法"
     }
 }
