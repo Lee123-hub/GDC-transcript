@@ -280,9 +280,9 @@
         "category": "叙事设计与角色塑造"
     },
     "prXuyMCgbTc": {
-        "zh": "探索《Noita》的技术与设计",
+        "zh": "《Noita》的技术与设计探析",
         "en": "Exploring the Tech and Design of Noita",
-        "category": "游戏技术与设计"
+        "category": "程序生成与游戏设计"
     },
     "I2rmPPdrKfQ": {
         "zh": "《Kenshi》的世界如何打破配乐惯例",
@@ -1403,5 +1403,25 @@
         "zh": "了解你的市场：做出卖得动的独立游戏",
         "en": "Know Your Market: Making Indie Games That Sell",
         "category": "独立游戏市场与商业分析"
+    },
+    "hP1Vz70WouE": {
+        "zh": "动画训练营：怎样为游戏摄影机设计运动",
+        "en": "Animation Bootcamp: Animating Cameras for Games",
+        "category": "镜头语言与游戏动画"
+    },
+    "DLyW2rmVukk": {
+        "zh": "2D 的明天：《超级马力欧兄弟 惊奇》开发者谈横版游戏的创作乐趣",
+        "en": "2D and Tomorrow: How the Devs of ‘Super Mario Bros. Wonder’ Find Joy in Making Side-Scrolling Games",
+        "category": "平台游戏与关卡设计"
+    },
+    "2W8MtrlBbYc": {
+        "zh": "《最终幻想 XV》：再做一次挑战者",
+        "en": "Final Fantasy XV: A Challenger Once Again",
+        "category": "游戏开发复盘与团队管理"
+    },
+    "6sXdCKd0XdE": {
+        "zh": "桌面角色扮演游戏里最值得“偷师”的机制",
+        "en": "The Best and Most 'Stealable' Mechanics from Tabletop RPGs",
+        "category": "游戏机制与桌面角色扮演"
     }
 }
