@@ -6138,5 +6138,45 @@
         "zh": "《巫师 3》和《赛博朋克 2077》的 10 条关键任务设计经验",
         "en": "10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'",
         "category": "任务设计与叙事"
+    },
+    "RFWrKHM0vAg": {
+        "zh": "《细胞分裂：黑名单》如何模拟 AI 的感知与警觉",
+        "en": "Modeling AI Perception and Awareness in Splinter Cell: Blacklist",
+        "category": "AI"
+    },
+    "0N2-6ZTl5bs": {
+        "zh": "《镜之边缘：催化剂》的视觉设计流程",
+        "en": "Mirror's Edge Catalyst: Evolving and Creating a Style",
+        "category": "游戏美术与环境设计"
+    },
+    "wwLW6CjswxM": {
+        "zh": "分开模拟与表现：《家园：卡拉克沙漠》的视觉风格与确定性玩法",
+        "en": "The Great Divide: Unique Visuals and Deterministic Gameplay in Deserts of Kharak",
+        "category": "游戏引擎与图形编程"
+    },
+    "IGC-Cdwsf30": {
+        "zh": "用 GIF 做宣传：如何在 5 秒内讲清你的游戏",
+        "en": "PR Success.gif: How to Get Your Game Across in 5 Seconds",
+        "category": "游戏公关与营销"
+    },
+    "R1aznQvqMQw": {
+        "zh": "一线经验谈：独立游戏团队接外包指南",
+        "en": "Tips from the Trenches: An Indie Guide to Contracting",
+        "category": "独立游戏开发与工作室经营"
+    },
+    "htUPKDA50ts": {
+        "zh": "从《Qwirkle》等游戏中获得的设计灵感",
+        "en": "Design Epiphanies from Qwirkle and Other Games",
+        "category": "游戏设计"
+    },
+    "dTfY391nQfI": {
+        "zh": "速拧社群如何把魔方变成竞技项目",
+        "en": "How the Speed Cubing Community Turned Rubik's Cube into a Competitive Genre",
+        "category": "游戏社群与竞技"
+    },
+    "gdBACyIOCtc": {
+        "zh": "《完美音浪》（Hi-Fi RUSH）中的 3D 卡通渲染",
+        "en": "3D Toon Rendering in 'Hi-Fi RUSH'",
+        "category": "游戏图形与渲染技术"
     }
 }
