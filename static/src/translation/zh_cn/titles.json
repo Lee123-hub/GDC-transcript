@@ -5138,5 +5138,50 @@
         "zh": "提高标准：2016 年游戏无障碍领域的进展",
         "en": "Raising the Bar: 2016's Accessibility Advancements",
         "category": "游戏无障碍设计"
+    },
+    "X3FPHVBOuks": {
+        "zh": "如何让记者报道你的游戏：从网上约会、祈祷和《无人深空》中汲取经验",
+        "en": "Get Journalists to Cover Your Game: Lessons from Online Dating, Praying and No Man's Sky",
+        "category": "营销 / 公关"
+    },
+    "Z1Fx18cppZk": {
+        "zh": "《黄金眼 007》开发复盘",
+        "en": "Classic Postmortem: GoldenEye 007",
+        "category": "游戏设计 / 经典游戏复盘"
+    },
+    "NpkLUoIgcXQ": {
+        "zh": "《王国与城堡》开发复盘",
+        "en": "Kingdoms and Castles Postmortem",
+        "category": "独立游戏 / 制作管理"
+    },
+    "Iqmg4gblreo": {
+        "zh": "实时构造实体几何：为关卡编辑器实现高效的 CSG 算法",
+        "en": "Geometry in Milliseconds: Real-Time Constructive Solid Geometry",
+        "category": "程序设计 / 开发工具"
+    },
+    "fcBZEZWGYek": {
+        "zh": "蓝点游戏的双引擎协作：从经典游戏复刻到《旺达与巨像》重制",
+        "en": "Beyond the Remake of 'Shadow of the Colossus': A Technical Perspective",
+        "category": "引擎技术 / 程序设计"
+    },
+    "j_WGMSO93Do": {
+        "zh": "《绝地求生》：从 Pre-Alpha 测试到突破两千万，仍在增长",
+        "en": "PlayerUnknown's Battlegrounds: From Pre-Alpha to 20 Million and Counting",
+        "category": "社区运营与市场营销"
+    },
+    "lVVuoymwJoE": {
+        "zh": "捕捉现实：为《极限竞速 5》采集参考素材",
+        "en": "Capturing Reality: Gathering Reference for Forza Motorsport 5",
+        "category": "视觉艺术"
+    },
+    "pa6fsPMqAmU": {
+        "zh": "无障碍玩家体验：用数据指导游戏无障碍设计的新方法",
+        "en": "Accessible Player Experiences: A New Approach to Data Informed Design for Accessible Games",
+        "category": "游戏设计"
+    },
+    "IoQ09lKCod0": {
+        "zh": "弥合跨平台 MMO 的玩家社区分歧",
+        "en": "Bridging Community Divides in Cross-Platform MMOs",
+        "category": "社区管理与游戏运营"
     }
 }
