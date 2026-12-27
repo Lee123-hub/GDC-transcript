@@ -5813,5 +5813,45 @@
         "zh": "GDC Summer 现场播客：第三天",
         "en": "GDC Summer Live Podcast - Day 3",
         "category": "GDC 播客"
+    },
+    "7aqIbeQQL8c": {
+        "zh": "《瑞克和莫蒂：虚拟现实》开发复盘：我们从 VR 设计中学到了什么",
+        "en": "Rick and Morty: Virtual Rick-ality Postmortem: VR Lessons *burrrp* Learned",
+        "category": "虚拟现实与交互设计"
+    },
+    "--3meejDM-U": {
+        "zh": "举证的责任：侦探游戏中的叙事推理机制（含剧透）",
+        "en": "The Burden of Proof: Narrative Deduction Mechanics for Detective Games",
+        "category": "叙事设计"
+    },
+    "pXGWJRV1Zoc": {
+        "zh": "打造毁灭：《死亡空间》用户界面的演进",
+        "en": "Crafting Destruction: The Evolution of the Dead Space User Interface",
+        "category": "用户界面设计"
+    },
+    "3LnrzbqX_Xc": {
+        "zh": "玩家回流与留存：如何赢回流失的玩家",
+        "en": "Returners and Retention - How to Win Back Lapsed Players",
+        "category": "游戏运营与用户留存"
+    },
+    "O5UANrtiIJI": {
+        "zh": "历史学家教你如何为历史题材游戏做研究",
+        "en": "A Historian's Guide to Researching Your Historical Game",
+        "category": "游戏设计与叙事"
+    },
+    "FEK8Ggg2xxQ": {
+        "zh": "电子游戏中的数据驱动颗粒合成",
+        "en": "Data Driven Granular Synthesis for Video Games",
+        "category": "音频技术"
+    },
+    "9wID9GoDHEI": {
+        "zh": "VR 展示活动：如何给人留下好印象",
+        "en": "VR Demos: Do's and Don'ts for Making a Great First Impression",
+        "category": "VR 活动与体验设计"
+    },
+    "2SRmnf1eSL0": {
+        "zh": "“软技能”一点也不软：攻克非技术类面试问题",
+        "en": "\"Soft\" Skills Are Hard! Acing the Non-Technical Interview Questions",
+        "category": "游戏设计与招聘"
     }
 }
