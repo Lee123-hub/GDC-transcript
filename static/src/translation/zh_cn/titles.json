@@ -2703,5 +2703,25 @@
         "zh": "《变形小鼠》的故事：一款拥有七千万玩家的独立游戏",
         "en": "The Story of Transformice: An Indie Game with 70 Million Players",
         "category": "独立游戏与运营复盘"
+    },
+    "CEn44ZN4RLQ": {
+        "zh": "给游戏排个序：如何组织数百个关卡和众多机制",
+        "en": "Set this Game in Order: Organizing Hundreds of Levels and Mechanics",
+        "category": "关卡设计与开发工具"
+    },
+    "yrG76QIH7Gg": {
+        "zh": "做免费游戏，成功的产品经理有哪些与众不同的做法？",
+        "en": "What Successful Product Managers Do Differently in Free-to-Play Games",
+        "category": "产品管理与游戏运营"
+    },
+    "9Su5es3mL7c": {
+        "zh": "四脚着地：打造逼真的四足动物运动",
+        "en": "On All Fours: Creating Realistic Quadruped Motion",
+        "category": "动画技术"
+    },
+    "TCf1GdRrerw": {
+        "zh": "前方多弯：用 Curvature 设计效用 AI",
+        "en": "Winding Road Ahead: Designing Utility AI with Curvature",
+        "category": "人工智能与开发工具"
     }
 }
