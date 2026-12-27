@@ -5208,5 +5208,45 @@
         "zh": "GDC 试玩：与埃里克·巴特勒、康纳·法伦一起玩《埃尔西诺》",
         "en": "GDC Plays Elsinore with Eric Butler and Connor Fallon",
         "category": "游戏玩法设计与开发访谈"
+    },
+    "o02uJ-ktCuk": {
+        "zh": "《天堂之穹》：如何创作动态侦探故事",
+        "en": "Heaven's Vault: Creating a Dynamic Detective Story",
+        "category": "叙事设计 / 游戏编剧"
+    },
+    "mbSyH3lo1Zg": {
+        "zh": "精通格斗：为《真人快打 11》设计让玩家更有掌控感的教学模式",
+        "en": "Mastering Kombat: Designing Mortal Kombat 11's Empowering Tutorial Mode",
+        "category": "游戏设计 / 教学设计"
+    },
+    "Zr4u5Kf_CT4": {
+        "zh": "《战神》的试玩测试",
+        "en": "Playtesting 'God of War'",
+        "category": "用户研究 / 试玩测试"
+    },
+    "pl9RI3cCQRI": {
+        "zh": "游戏中的头发美术：东西方审美差异",
+        "en": "Hair Art in Games: Aesthetics Difference between Eastern and Western",
+        "category": "角色美术"
+    },
+    "RC6W2MBXaVo": {
+        "zh": "《俄罗斯方块》世界锦标赛：用八位任天堂主机打造火爆电竞赛事",
+        "en": "Tetris World Championship: Building Explosive Esports on 8-bit Nintendo",
+        "category": "电子竞技"
+    },
+    "Rx6j9AOpg68": {
+        "zh": "《极品飞车：热力追踪》复盘：Autolog 的异步社交玩法",
+        "en": "Beat it: A Retrospective of Need for Speed: Hot Pursuit",
+        "category": "经典游戏开发复盘"
+    },
+    "xDRPfTpnHzY": {
+        "zh": "这台机器没有大脑，能借用你的大脑吗？",
+        "en": "This Machine Has No Brain, Can It Borrow Yours?",
+        "category": "人工智能与机器人模拟"
+    },
+    "ixPL360PlT4": {
+        "zh": "无障碍问答：与凯伦·史蒂文斯对谈",
+        "en": "AMA: Accessibility Q&A with Karen Stevens",
+        "category": "游戏无障碍设计"
     }
 }
