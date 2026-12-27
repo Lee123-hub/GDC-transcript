@@ -5753,5 +5753,35 @@
         "zh": "《The Blackout Club》开发者 Jordan Thomas 和 Michael Kelly 的 GDC 问答",
         "en": "GDC Q&A with Blackout Club developers Jordan Thomas and Michael Kelly",
         "category": "独立游戏开发与访谈"
+    },
+    "YAutxATlgLA": {
+        "zh": "从心碎到重生：《原始愤怒 2》取消之后",
+        "en": "Primal Rage II from Heartbreak to Resurrection: The Journey After Cancellation",
+        "category": "游戏开发回顾"
+    },
+    "UrdZhnA-PaI": {
+        "zh": "出色的关卡设计靠整个工作室通力合作",
+        "en": "Great Level Design is a Studio-Wide Effort",
+        "category": "关卡设计与团队协作"
+    },
+    "_mbOM06A5sA": {
+        "zh": "自制开发工具：用更少的时间做出更多内容",
+        "en": "Custom Tool Time: Make More in Less Time",
+        "category": "开发工具"
+    },
+    "HmZZAHDqdfE": {
+        "zh": "打破常规：King 如何让游戏角色更多元",
+        "en": "Crush the Norm: Diversity Rules (At King)",
+        "category": "角色设计与包容性"
+    },
+    "xvDVu4NmIKU": {
+        "zh": "描绘泰姆瑞尔：为《上古卷轴 Online》创作主视觉图",
+        "en": "Illustrating Tamriel: Creating Key Art for The Elder Scrolls Online",
+        "category": "游戏美术与视觉设计"
+    },
+    "zYEinxHPOd8": {
+        "zh": "如何将游戏移植到 Oculus Quest",
+        "en": "Porting Your Title to Oculus Quest",
+        "category": "VR 游戏开发与性能优化"
     }
 }
