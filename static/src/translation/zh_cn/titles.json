@@ -1963,5 +1963,25 @@
         "zh": "GDC 2017 闪电预告：如何让记者报道你的游戏（仅存一句字幕）",
         "en": "GDC 2017 Flash Forward: Get Journalists to Cover Your Game",
         "category": "游戏宣传·字幕残缺"
+    },
+    "hBcVpRFRIqQ": {
+        "zh": "办公空间：游戏开发工作场所的设计宜忌",
+        "en": "Office Space: The Dos and Don'ts of Game Development Workplace Design",
+        "category": "工作环境与团队协作"
+    },
+    "LWFzPP8ZbdU": {
+        "zh": "基于噪声的随机数生成（原字幕中断）",
+        "en": "Noise-Based RNG",
+        "category": "游戏数学与程序化生成"
+    },
+    "ADS1GKFb2T8": {
+        "zh": "强化学习实战：为《剑灵》打造比武场 AI",
+        "en": "Reinforcement Learning in Action: Creating Arena Battle AI for 'Blade & Soul'",
+        "category": "游戏人工智能与强化学习"
+    },
+    "errqsFUApIk": {
+        "zh": "世界在倾听，游戏却沉默了",
+        "en": "The World is Listening... But Games Aren't Talking",
+        "category": "严肃游戏与社会议题"
     }
 }
