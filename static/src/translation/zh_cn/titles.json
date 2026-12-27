@@ -2783,5 +2783,25 @@
         "zh": "UX 到底是个什么鬼？",
         "en": "What the F-UX is UX?",
         "category": "用户体验与职业发展"
+    },
+    "zto7ZP2-ooM": {
+        "zh": "扩展到 10 人同时在线：独立游戏的在线基础设施",
+        "en": "Scaling to 10 Concurrent Users: Online Infrastructure as an Indie",
+        "category": "网络编程与多人游戏"
+    },
+    "3LUlcTKQ-4Y": {
+        "zh": "多邻国的经验：如何让好的初衷带来好看的数据",
+        "en": "Lessons from Duolingo: How to Turn Good Intentions Into Good Numbers",
+        "category": "数据分析与产品设计"
+    },
+    "-NEznB-Lrlg": {
+        "zh": "《腐烂国度 2》：用摄影测量低成本扫描人脸",
+        "en": "Low Cost Facial Scanning Using Photogrammetry in State of Decay 2",
+        "category": "技术美术与角色制作"
+    },
+    "sN1RWuGyslE": {
+        "zh": "《模拟人生》中的包容性设计",
+        "en": "Designing for Inclusivity in 'The Sims'",
+        "category": "游戏设计与团队文化"
     }
 }
