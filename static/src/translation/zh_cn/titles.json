@@ -3203,5 +3203,25 @@
         "zh": "放置游戏：自动运行的游戏机制与盈利方式",
         "en": "Idle Games: The Mechanics and Monetization of Self-Playing Games",
         "category": "游戏设计与商业化"
+    },
+    "R75g3elj7y4": {
+        "zh": "关卡设计的第一步：从构思到搭建白模场景",
+        "en": "Level Design in a Day: A Series of First Steps - Overcoming the Digital Blank Page",
+        "category": "关卡设计"
+    },
+    "ToCozpl1sYY": {
+        "zh": "《地平线：零之曙光》如何利用 GPU 在运行时程序化布置场景",
+        "en": "GPU-Based Run-Time Procedural Placement in Horizon: Zero Dawn",
+        "category": "技术美术"
+    },
+    "eSB29qx6sWw": {
+        "zh": "《战神》的六条关卡设计规则",
+        "en": "The Level Design of God of War",
+        "category": "关卡设计"
+    },
+    "gf8TfqD_fFk": {
+        "zh": "独立游戏公关的五大支柱与常见误区",
+        "en": "The 5 Pillars & Pitfalls of Indie Games PR",
+        "category": "市场营销与公关"
     }
 }
