@@ -3783,5 +3783,70 @@
         "zh": "从原型到正式制作：《摇滚乐队 3》的专业吉他模式",
         "en": "Prototype Through Production: Pro Guitar in Rock Band 3",
         "category": "音乐游戏与交互设计"
+    },
+    "rhM8NAMW_VQ": {
+        "zh": "经典游戏开发复盘：《吃豆人小姐》",
+        "en": "Classic Game Postmortem: Ms. Pac-Man",
+        "category": "经典游戏开发复盘"
+    },
+    "k1b9xKRC74E": {
+        "zh": "《光明旅者》的音效与音乐",
+        "en": "The Sound and Music of Hyper Light Drifter",
+        "category": "游戏音频与作曲"
+    },
+    "LPkbAMj-xVA": {
+        "zh": "如何写出「没说出口的话」：用留白和不可靠的叙述者讲故事",
+        "en": "Writing 'Nothing': Storytelling with Unsaid Words and Unreliable Narrators",
+        "category": "游戏叙事与写作"
+    },
+    "WFu1utKAZ18": {
+        "zh": "用 UbiArt Framework 设计《雷曼：传奇》的关卡",
+        "en": "Rayman Legends: The Design Process Within the UbiArt Framework",
+        "category": "关卡设计"
+    },
+    "COqSiGFnK50": {
+        "zh": "时速一百英里下的美术指导：《极限竞速》如何兼顾画面与性能",
+        "en": "Art Direct for 100 MPH: Balancing Visuals with Performance for Forza Motorsport",
+        "category": "美术指导与性能优化"
+    },
+    "U4uH1ynH3Rs": {
+        "zh": "Zachtronics 如何设计开放式谜题",
+        "en": "Open-Ended Puzzle Design at Zachtronics",
+        "category": "游戏设计"
+    },
+    "85uOa2m_kBc": {
+        "zh": "简单而强大的动画压缩技术",
+        "en": "Simple and Powerful Animation Compression",
+        "category": "动画技术与性能优化"
+    },
+    "DVMs5_B611E": {
+        "zh": "《模拟人生 3》中的个性建模",
+        "en": "Modeling Individual Personalities in The Sims 3",
+        "category": "游戏人工智能与角色行为"
+    },
+    "tkbVOUGSxjs": {
+        "zh": "涟漪效应：游戏行业的女性扶持计划如何带来改变",
+        "en": "Ripple Effect: How Women-in-Games Initiatives Make a Difference",
+        "category": "行业文化与多元包容"
+    },
+    "UP9i0eQh5gM": {
+        "zh": "抛接电锯：做原创 IP 还是接外包？",
+        "en": "Juggling Chainsaws: Original IP vs. Work for Hire",
+        "category": "独立工作室经营"
+    },
+    "KOEzGivjvGA": {
+        "zh": "《蜘蛛：蔽月仪式》中的进阶环境叙事",
+        "en": "Advanced Environmental Storytelling in Spider: Rite of the Shrouded Moon",
+        "category": "叙事设计"
+    },
+    "h6rFEiW-v8Y": {
+        "zh": "关闭游戏社区：如何策划一次体面的分手",
+        "en": "Closing Down Game Communities: How to Plan a Dignified Breakup",
+        "category": "社区运营"
+    },
+    "oQ7vmVLR3Gc": {
+        "zh": "电竞故事的讲述者",
+        "en": "Storytellers of eSports",
+        "category": "电子竞技与内容创作"
     }
 }
