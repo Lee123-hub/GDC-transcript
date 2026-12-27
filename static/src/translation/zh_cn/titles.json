@@ -5093,5 +5093,50 @@
         "zh": "平衡社区与业务：在双方需求之间走钢丝",
         "en": "Balancing Community and Business: Walking the Tightrope of Needs",
         "category": "社区管理与游戏运营"
+    },
+    "TEa9aSDHawA": {
+        "zh": "只管选，不必改结局：如何高效设计叙事分支",
+        "en": "All Choice No Consequence: Efficiently Branching Narrative",
+        "category": "叙事设计"
+    },
+    "iAfcJB1WaDU": {
+        "zh": "对话扎克·巴斯：Zachtronics 如何设计开放式解谜游戏",
+        "en": "Inside the Indie Mind: Zach Barth (Zachtronics)",
+        "category": "独立游戏 / 人物访谈"
+    },
+    "o2yFxPY2b1o": {
+        "zh": "《恶名昭彰：次子》的视觉特效制作",
+        "en": "The Visual Effects of inFAMOUS: Second Son",
+        "category": "视觉特效 / 技术美术"
+    },
+    "mxs_x5ne9JY": {
+        "zh": "为编辑器实现一套脚本方案：寒霜的 FBScript",
+        "en": "Frostbite: Implementing a Scripting Solution for Your Editor",
+        "category": "技术美术 / 开发工具"
+    },
+    "47WKztewKmU": {
+        "zh": "《泰坦陨落 2》骑乘机制的演变",
+        "en": "The Evolution of Rodeo in Titanfall 2",
+        "category": "游戏设计"
+    },
+    "vJjv1mkEKEQ": {
+        "zh": "《致命框架》如何赢得评论界好评",
+        "en": "FRAMED: A Recipe for Critical Success",
+        "category": "商业与市场营销"
+    },
+    "W52Lm505300": {
+        "zh": "《火箭联盟》如何为免费运营扩容",
+        "en": "'Rocket League': Scaling for Free to Play",
+        "category": "编程"
+    },
+    "2pRfKAHZViU": {
+        "zh": "没有夜晚，如何做夜间构建",
+        "en": "How to Build Nightly When There is No Night",
+        "category": "程序开发"
+    },
+    "2RhrH1R9LJw": {
+        "zh": "提高标准：2016 年游戏无障碍领域的进展",
+        "en": "Raising the Bar: 2016's Accessibility Advancements",
+        "category": "游戏无障碍设计"
     }
 }
