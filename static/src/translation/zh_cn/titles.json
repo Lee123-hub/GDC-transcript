@@ -1893,5 +1893,25 @@
         "zh": "如何减轻剧情交代的负担",
         "en": "The Exposition Burden",
         "category": "叙事设计与游戏写作"
+    },
+    "1nEJOkTjJqk": {
+        "zh": "血肉之躯：电子游戏中的生命值系统",
+        "en": "Made Out Of Meat: Health Systems In Video Games",
+        "category": "游戏设计与生命值系统"
+    },
+    "hri6M1AAoSo": {
+        "zh": "找回我的灵魂：为什么我不再做免费社交游戏",
+        "en": "Reclaiming My Soul: Why I Quit Making F2P Social Games",
+        "category": "游戏制作与商业模式"
+    },
+    "3lO1q8mQrrg": {
+        "zh": "让地狱活起来：《毁灭战士》中的 AI 与全身动画",
+        "en": "Bringing Hell to Life: AI and Full Body Animation in DOOM",
+        "category": "游戏人工智能与角色动画"
+    },
+    "vcEA41eBOGs": {
+        "zh": "《无人深空》：我是如何爱上程序化美术的",
+        "en": "No Man's Sky: How I Learned to Love Procedural Art",
+        "category": "程序化生成与游戏美术"
     }
 }
