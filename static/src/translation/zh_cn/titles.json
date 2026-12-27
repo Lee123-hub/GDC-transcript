@@ -2243,5 +2243,25 @@
         "zh": "如何将创意世界融入好用的游戏界面",
         "en": "Immersing a Creative World into a Usable UI",
         "category": "用户界面与用户体验设计"
+    },
+    "GbVFa89kUhw": {
+        "zh": "一千个小故事：《史莱姆牧场》的涌现式叙事",
+        "en": "A Thousand Tiny Tales: Emergent Storytelling in Slime Rancher",
+        "category": "叙事设计"
+    },
+    "JFaOYYSxSEA": {
+        "zh": "经典游戏复盘：《另一个世界》",
+        "en": "Classic Game Postmortem - Another World",
+        "category": "经典游戏复盘与独立开发"
+    },
+    "oRHl2PLKwfY": {
+        "zh": "黑曜石的分支对话创作工具",
+        "en": "Technical Tools for Authoring Branching Dialogue",
+        "category": "叙事设计与开发工具"
+    },
+    "WtDPNoVGZIw": {
+        "zh": "《崩溃大陆》：在混乱中设计游戏",
+        "en": "Crashlands: Design by Chaos",
+        "category": "独立游戏与迭代设计"
     }
 }
