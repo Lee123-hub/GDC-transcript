@@ -5403,5 +5403,45 @@
         "zh": "GDC 夏日音乐会：Mega Ran",
         "en": "GDC Summer Concert - Mega Ran",
         "category": "游戏音乐与现场演出"
+    },
+    "djJO1XSOwuI": {
+        "zh": "经典游戏复盘：《星球大战：银河系》",
+        "en": "Classic Game Postmortem: 'Star Wars Galaxies'",
+        "category": "经典游戏复盘"
+    },
+    "z0-ddTqz0XE": {
+        "zh": "建立更深的情感联结：《战神》的电影摄影",
+        "en": "Creating a Deeper Emotional Connection: The Cinematography of God of War",
+        "category": "过场动画与叙事"
+    },
+    "Eim_0jCQW_g": {
+        "zh": "游戏机器学习的炼金术与科学",
+        "en": "The Alchemy and Science of Machine Learning for Games",
+        "category": "人工智能与机器学习"
+    },
+    "UraJElx1ebg": {
+        "zh": "让我称王：为桌游设计中的“造王”辩护",
+        "en": "\"King Me\": A Defense of King-Making in Board Game Design",
+        "category": "桌游设计"
+    },
+    "fBRTIwymDyY": {
+        "zh": "把夸张做到极致——《黑道圣徒 3》开发复盘",
+        "en": "Designing Over the Top - Saints Row: The Third Postmortem",
+        "category": "游戏设计"
+    },
+    "CrO5IGoPgcw": {
+        "zh": "理性与感性",
+        "en": "Hearts and Minds",
+        "category": "游戏设计与美学"
+    },
+    "ZopWgi_qFpM": {
+        "zh": "如何打造更幸福的远程团队",
+        "en": "How to Build a Remote Team for Better Happiness",
+        "category": "团队管理"
+    },
+    "7QizLXm593I": {
+        "zh": "打造电竞赛事：Twitch、《火箭联盟》与《H1Z1：杀戮之王》",
+        "en": "eSports Day: Building eSports: Twitch, Rocket League, and H1Z1: King of the Kill",
+        "category": "电子竞技与玩家社群"
     }
 }
