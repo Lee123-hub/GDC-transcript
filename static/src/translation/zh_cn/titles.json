@@ -5933,5 +5933,30 @@
         "zh": "《模拟农场》开发复盘",
         "en": "'Farming Simulator' Postmortem",
         "category": "游戏开发与商业复盘"
+    },
+    "G8W7EQKBgcg": {
+        "zh": "人工编排与系统生成：如何平衡《神秘海域 4》的战斗 AI",
+        "en": "Authored vs. Systemic: Finding a Balance for Combat AI in Uncharted 4",
+        "category": "游戏人工智能"
+    },
+    "0yyeLmjQGFg": {
+        "zh": "制作人训练营：如何成为高效的制作人",
+        "en": "Producer Bootcamp: High Performance Producers",
+        "category": "制作管理与团队协作"
+    },
+    "cPdbTtR0nOo": {
+        "zh": "《ARMS》：怎样把《马力欧卡丁车 8》的经验用在 Switch 格斗游戏上",
+        "en": "ARMS: Building Mario Kart 8 Insights into a Showcase Nintendo Switch Fighter",
+        "category": "游戏设计与体感交互"
+    },
+    "qK16DjlqB3s": {
+        "zh": "美术指导训练营：塑造一位令人信服的英雄",
+        "en": "Art Direction Bootcamp: Creating a Believable Hero",
+        "category": "美术"
+    },
+    "C5gfkeFXDq8": {
+        "zh": "《战神：诸神黄昏》：为 3A 续作打造 UI",
+        "en": "'God of War Ragnarök': Building the UI for a AAA Sequel",
+        "category": "界面设计与用户体验"
     }
 }
