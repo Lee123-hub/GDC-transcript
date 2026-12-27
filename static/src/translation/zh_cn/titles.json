@@ -2863,5 +2863,25 @@
         "zh": "打磨《神秘海域 3》：最后的 10%",
         "en": "Polishing Uncharted 3",
         "category": "游戏设计与制作管理"
+    },
+    "iRrcH3BuKfE": {
+        "zh": "时间就站在你这边：赶工期和平时都能用的个人时间管理策略",
+        "en": "Time IS on Your Side: Personal Time Management Strategies for Crunch",
+        "category": "时间管理与开发者健康"
+    },
+    "RDCCyrC1sto": {
+        "zh": "不只看帧率：用异步处理掌控时间片",
+        "en": "Beyond Framerate: Taming Your Timeslice Through Asynchrony",
+        "category": "游戏编程与性能优化"
+    },
+    "3OuOH9qqIt8": {
+        "zh": "《神秘海域：失落的遗产》：非线性空间中的角色塑造",
+        "en": "Character Development in Non-Linear Spaces: Uncharted: The Lost Legacy",
+        "category": "叙事设计"
+    },
+    "9jU2BvdQWCs": {
+        "zh": "挑战 Supercell 的固有信条：为什么公司壮大时文化也要跟着变",
+        "en": "Challenging Supercell's Sacred Cows: The Importance of Evolving Company Culture as You Grow",
+        "category": "企业文化与团队管理"
     }
 }
