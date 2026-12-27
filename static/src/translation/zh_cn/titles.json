@@ -5783,5 +5783,35 @@
         "zh": "如何将游戏移植到 Oculus Quest",
         "en": "Porting Your Title to Oculus Quest",
         "category": "VR 游戏开发与性能优化"
+    },
+    "8YJ53skc-k4": {
+        "zh": "为什么把《光环 3》狙击步枪的射击间隔从 0.5 秒改成 0.7 秒？",
+        "en": "Changing the Time Between Shots for the Sniper Rifle from 0.5 to 0.7 Seconds for Halo 3",
+        "category": "游戏平衡设计"
+    },
+    "V3PiM1y3jRI": {
+        "zh": "游戏行业的伦理问题",
+        "en": "Ethics in the Game Industry",
+        "category": "游戏设计与伦理"
+    },
+    "7LU0h2mJEtc": {
+        "zh": "2020 年独立游戏节暨游戏开发者选择奖颁奖典礼",
+        "en": "2020 Independent Games Festival & Game Developers Choice Awards",
+        "category": "颁奖典礼"
+    },
+    "n22m4FMHjlU": {
+        "zh": "统筹全局：变革时代的游戏制作管理",
+        "en": "Pulling It All Together: Production in These Changing Times",
+        "category": "游戏制作与项目管理"
+    },
+    "ouA92ftVzFE": {
+        "zh": "GDC 夏季开发者速通：与哈利·鲍德温一起看《星球大战：共和国突击队》",
+        "en": "GDC Summer Dev Speedrun - Star Wars: Republic Commando With Harley Baldwin",
+        "category": "关卡设计与速通"
+    },
+    "ft-mWR2yFWA": {
+        "zh": "GDC Summer 现场播客：第三天",
+        "en": "GDC Summer Live Podcast - Day 3",
+        "category": "GDC 播客"
     }
 }
