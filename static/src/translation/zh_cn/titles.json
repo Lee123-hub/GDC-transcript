@@ -3468,5 +3468,60 @@
         "zh": "如何在元宇宙及其他空间中创作有包容性的内容",
         "en": "Creating Inclusive Content In the Metaverse and Beyond",
         "category": "多元与包容"
+    },
+    "klPs3KrXiJE": {
+        "zh": "经典游戏开发复盘：《疯狂弹珠》",
+        "en": "Classic Game Postmortem - Marble Madness",
+        "category": "经典游戏开发复盘"
+    },
+    "Xzhe45Q8780": {
+        "zh": "炸掉负鼠泉镇：《林中之夜》设计复盘",
+        "en": "Nuke Possum Springs: A Night in the Woods Design Postmortem",
+        "category": "游戏设计"
+    },
+    "sL7v9ct6Gis": {
+        "zh": "再来一局：《洞穴探险 2》的制作历程",
+        "en": "One More Run: The Making of 'Spelunky 2'",
+        "category": "开发复盘"
+    },
+    "F0RW3upLoJI": {
+        "zh": "《永恒之柱》回顾与展望：如何找回复古角色扮演游戏的灵魂",
+        "en": "Looking Back and Moving Forward with Pillars of Eternity",
+        "category": "角色扮演与游戏设计"
+    },
+    "pdJ-1i3cbng": {
+        "zh": "如何运用机器学习、实时遥测分析和计算机视觉管理玩家社区",
+        "en": "How to Use Machine Learning, Live Telemetry Analysis, and Computer Vision to Manage Communities",
+        "category": "社区运营与数据分析"
+    },
+    "f56xDL9RJJY": {
+        "zh": "每周工作四天，我们做到了！接下来呢？",
+        "en": "Four Day Workweek: We Did It! What Now?",
+        "category": "工作室管理与团队文化"
+    },
+    "LZvWTwTeQtQ": {
+        "zh": "GDC 试玩《帝国时代Ⅱ：决定版》：对话首席开发者伯特·贝克曼",
+        "en": "GDC Plays Age of Empires II: Definitive Edition with lead developer Bert Beeckman",
+        "category": "即时战略与经典游戏重制"
+    },
+    "w57jiPSdKXs": {
+        "zh": "如何做出出色的 VR 游戏：Skydance Interactive《行尸走肉：圣徒与罪人》开发复盘",
+        "en": "Making Great VR Games: A Postmortem on Skydance Interactive's The Walking Dead: Saints & Sinners",
+        "category": "虚拟现实与游戏制作"
+    },
+    "Gy9dy1o25Ww": {
+        "zh": "想去大学当游戏专业教授？",
+        "en": "So, You Want to Be a Game Professor?",
+        "category": "游戏教育与职业发展"
+    },
+    "k_iP58hCcmU": {
+        "zh": "GDC 夏季开发者速通：与克里斯·萨瑟兰一起看《尤卡莱莉与无妄巢穴》速通",
+        "en": "GDC Summer Dev Speedrun - Yooka Laylee And The Impossible Lair With Chris Sutherland",
+        "category": "平台跳跃与速通设计"
+    },
+    "eahasQ3X_Ic": {
+        "zh": "《虚荣》的故事：打造触屏电竞项目的五条经验",
+        "en": "The Vainglory Story - 5 Lessons From Building a Touch Screen eSport",
+        "category": "移动电竞与社区运营"
     }
 }
