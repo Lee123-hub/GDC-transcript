@@ -2063,5 +2063,25 @@
         "zh": "如何在制作后期通过用户研究改进游戏",
         "en": "Moving the Needle: User Research at the End of the Production Cycle",
         "category": "用户研究与游戏测试"
+    },
+    "wn27AGuE49A": {
+        "zh": "现实世界的关卡设计与游乐场的启发",
+        "en": "'Real World Level Design' & 'Playgrounds and Level Design'",
+        "category": "关卡设计与空间体验"
+    },
+    "Mlf_pXwYajE": {
+        "zh": "为不同类型的玩家设计游戏世界",
+        "en": "World Design for Different Player Types",
+        "category": "世界设计与玩家动机"
+    },
+    "U2db40RZGK0": {
+        "zh": "改变人生的游戏：怎样真正产生社会影响",
+        "en": "Games that Change Lives: Social Impact Done Right",
+        "category": "游戏叙事与社会议题"
+    },
+    "Wdyb_UmIaAc": {
+        "zh": "情感神经风格迁移：用绘画表达角色 AI 的情绪",
+        "en": "Emotional Neural Style Transfer: Expressing Character AI Emotion through Paintings",
+        "category": "机器学习与角色人工智能"
     }
 }
