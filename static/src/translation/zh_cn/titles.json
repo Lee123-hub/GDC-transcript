@@ -3598,5 +3598,65 @@
         "zh": "《行尸走肉：我们的世界》如何为地理位置玩法增添社交深度",
         "en": "Social Depth of Location-Based Play in 'The Walking Dead: Our World'",
         "category": "地理位置游戏与社交设计"
+    },
+    "KRJkBxKv1VM": {
+        "zh": "在《地平线：零之曙光》开发期间重建工具管线",
+        "en": "Creating a Tools Pipeline for Horizon: Zero Dawn",
+        "category": "开发工具"
+    },
+    "MP-nmrMb9FQ": {
+        "zh": "准备好向发行商推介游戏了？你还没准备好",
+        "en": "So You're Ready to Pitch to a Publisher? You're Not",
+        "category": "商业与发行"
+    },
+    "XjMKbElVNmg": {
+        "zh": "自由式动画绑定：用双向动作传递改进动画制作流程",
+        "en": "Freeform Animation Rigging: Evolving the Animation Pipeline",
+        "category": "技术美术与动画"
+    },
+    "PKZJmHrG4Yw": {
+        "zh": "游戏 2D 动画入门",
+        "en": "2D Animation for Games: A Primer",
+        "category": "美术与动画"
+    },
+    "gFkYjAKuUCE": {
+        "zh": "抱成一团！《INSIDE》中的【剧透】是怎么做出来的",
+        "en": "Huddle up! Making the [SPOILER] of INSIDE",
+        "category": "角色动画与物理模拟"
+    },
+    "4oDtGnQNCx4": {
+        "zh": "《孤岛惊魂 5》的水面渲染",
+        "en": "Water Rendering in Far Cry 5",
+        "category": "图形渲染"
+    },
+    "5YBJaXHFoSA": {
+        "zh": "泰姆瑞尔的技术美术：《上古卷轴 Online》的角色工具与制作流程",
+        "en": "Tech Art in Tamriel: The Elder Scrolls Online's Character Tools and Pipeline",
+        "category": "技术美术与角色绑定"
+    },
+    "fY77ttugUqQ": {
+        "zh": "吸引力的科学：人为什么会喜欢一种体验？",
+        "en": "The Science of Desirability",
+        "category": "用户研究与体验设计"
+    },
+    "rgEYv5c6CNc": {
+        "zh": "从公司到单干，再回到公司：游戏音频人的职业选择",
+        "en": "From Corporate to Indie and Back Again",
+        "category": "游戏音频与职业发展"
+    },
+    "qLjBENfVsCM": {
+        "zh": "人工智能中的伦理问题",
+        "en": "Ethics in Artificial Intelligence",
+        "category": "游戏 AI 与伦理"
+    },
+    "zqQPFeiiUKg": {
+        "zh": "多一条命：我们的游戏如何挽救了一个人的生命",
+        "en": "One Up: How Our Game Saved a Life",
+        "category": "游戏叙事与社会影响"
+    },
+    "zctUBJ-kBe8": {
+        "zh": "内嵌社区平台如何传递信息、吸引玩家参与、引导玩家并提升留存",
+        "en": "The Power of an Embedded Community Platform to Inform, Engage, Educate and Retain",
+        "category": "社区运营与玩家留存"
     }
 }
