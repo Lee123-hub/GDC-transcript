@@ -6178,5 +6178,55 @@
         "zh": "《完美音浪》（Hi-Fi RUSH）中的 3D 卡通渲染",
         "en": "3D Toon Rendering in 'Hi-Fi RUSH'",
         "category": "游戏图形与渲染技术"
+    },
+    "Db1AgGavL8E": {
+        "zh": "《Skylanders SuperChargers》中的载具物理",
+        "en": "Supercharged! Vehicle Physics in Skylanders",
+        "category": "游戏物理"
+    },
+    "IW5i9DjKT3U": {
+        "zh": "你的测试都跑哪儿去了？！",
+        "en": "Where The $@*&% Are Your Tests?!",
+        "category": "游戏开发与软件测试"
+    },
+    "BYyv4KTegJI": {
+        "zh": "惯性化技术：《战争机器》如何实现高性能动画过渡",
+        "en": "Inertialization: High-Performance Animation Transitions in Gears of War",
+        "category": "游戏动画"
+    },
+    "Rnlax6eATVY": {
+        "zh": "与《哈迪斯》创意总监格雷格·卡萨文聊 Roguelike 和叙事设计",
+        "en": "Roguelikes And Narrative Design With Hades Creative Director Greg Kasavin - GDC Podcast",
+        "category": "GDC 播客与叙事设计"
+    },
+    "7L71MA4Bq2s": {
+        "zh": "《最后生还者》的教学关卡设计",
+        "en": "Designing the Tutorial for The Last of Us",
+        "category": "关卡设计与玩家引导"
+    },
+    "48Ymh4Ge5j8": {
+        "zh": "如何设计一场好 Boss 战：基本原理与经典案例回顾",
+        "en": "Boss Up: Boss Battle Design Fundamentals and Retrospective",
+        "category": "游戏设计与战斗设计"
+    },
+    "Lf7aFknlO2U": {
+        "zh": "让团队事半功倍：不当主管的设计师如何长期发展",
+        "en": "Force Multipliers: Longterm Design Careers for Non-Leads",
+        "category": "游戏设计与职业发展"
+    },
+    "IB7Nd8pPbqk": {
+        "zh": "Day of the Devs：GDC 特别版直面会",
+        "en": "Day of the Devs: GDC Edition Direct",
+        "category": "独立游戏展示"
+    },
+    "IE2siVRMXCw": {
+        "zh": "团队快速扩张时，Sledgehammer Games 如何保持工作室文化",
+        "en": "Maintaining Sledgehammer Games' Studio Culture During Rapid Team Growth",
+        "category": "团队管理与工作文化"
+    },
+    "aO2YaOip1y0": {
+        "zh": "《Potionomics》的角色动画与演出原则",
+        "en": "[Unavailable on YouTube] (aO2YaOip1y0)",
+        "category": "游戏动画设计"
     }
 }
