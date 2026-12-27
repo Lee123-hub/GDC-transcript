@@ -5673,5 +5673,50 @@
         "zh": "GDC 播客特别篇：亲历得州冬季风暴",
         "en": "Special: The Texas Winter Storm Episode - GDC Podcast",
         "category": "GDC 播客"
+    },
+    "fbzhHSexzpY": {
+        "zh": "我是怎么让妈妈通关《植物大战僵尸》的",
+        "en": "How I Got My Mom to Play Through Plants vs. Zombies",
+        "category": "新手引导"
+    },
+    "hc8_W2PERZE": {
+        "zh": "《杀手》的关卡设计：如何在非线性沙盒中引导玩家",
+        "en": "Level Design in Hitman: Guiding Players in a Non-Linear Sandbox",
+        "category": "关卡设计"
+    },
+    "04YUZ3bWAyg": {
+        "zh": "《全境封锁》中的全局光照",
+        "en": "Global Illumination in Tom Clancy's The Division",
+        "category": "图形渲染"
+    },
+    "nJParAVA1TM": {
+        "zh": "为什么做游戏？《冰汽时代》和《这是我的战争》带来的启示",
+        "en": "Why Make Games? Lessons from Frostpunk and This War Of Mine",
+        "category": "游戏设计"
+    },
+    "Y0nyMD830tc": {
+        "zh": "发行竞技游戏，我们替你踩过的坑",
+        "en": "We Failed at Publishing Competitive Games so You Don't Have to",
+        "category": "游戏发行"
+    },
+    "ro0pNuoGONU": {
+        "zh": "工具教程日：Media Molecule 如何用工具减少待解决的缺陷",
+        "en": "Tools Tutorial Day: Tools to Reduce Open Bug Count at Media Molecule",
+        "category": "开发工具与质量保障"
+    },
+    "24HHIKOA1ZA": {
+        "zh": "探索游戏写作教学法",
+        "en": "Approaching a Pedagogy of Game Writing",
+        "category": "游戏教育与人才培养"
+    },
+    "bfw5B7wZjrE": {
+        "zh": "黑魔法防御术：游戏资源预算与预算报告",
+        "en": "Defense Against the Dark Arts: Budgets and Budget Reporting",
+        "category": "性能与资源管理"
+    },
+    "rMlwAhDdtOc": {
+        "zh": "GDC Summer 现场播客：第二天",
+        "en": "GDC Summer Live Podcast - Day 2",
+        "category": "GDC 播客"
     }
 }
