@@ -3283,5 +3283,30 @@
         "zh": "如何程序化生成《漫威蜘蛛侠》中的曼哈顿",
         "en": "Procedurally Crafting Manhattan for Marvel's Spider-Man",
         "category": "技术美术"
+    },
+    "aXTOUnzNo64": {
+        "zh": "如何快速做完《Gunpoint》又不把自己逼疯",
+        "en": "Lessons Learned Making Gunpoint Quickly Without Going Mad",
+        "category": "独立游戏开发"
+    },
+    "93_6P-hXFGY": {
+        "zh": "杀手级作品集，还是作品集杀手？2019 年游戏美术从业者的建议",
+        "en": "Killer Portfolio or Portfolio Killer 2019: Advice from Industry Artists",
+        "category": "美术与职业发展"
+    },
+    "UNxOxiR5T_M": {
+        "zh": "用 Substance 制作《神秘海域 4》的纹理",
+        "en": "Texturing Uncharted 4: A Matter of Substance (presented by Allegorithmic)",
+        "category": "技术美术与材质"
+    },
+    "0A4ILaNWaL4": {
+        "zh": "从零到一百万美元：两家独立工作室的策略与经营数据",
+        "en": "$0 to $1 Million: The Raw Numbers Behind Indie Success",
+        "category": "商业与工作室经营"
+    },
+    "7jb0FOcImdg": {
+        "zh": "16 毫秒模拟八帧：《真人快打》与《不义联盟 2》的回滚网络",
+        "en": "8 Frames in 16ms: Rollback Networking in Mortal Kombat and Injustice 2",
+        "category": "网络编程"
     }
 }
