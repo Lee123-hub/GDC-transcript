@@ -4628,5 +4628,50 @@
         "zh": "在 VR 中打造社交体验",
         "en": "Creating Social Experiences in VR",
         "category": "虚拟现实与社交设计"
+    },
+    "LuNH9Rz2e2k": {
+        "zh": "关卡设计传奇：怎样为休闲游戏制作关卡",
+        "en": "Level Design Saga: Creating Levels for Casual Games",
+        "category": "关卡设计与休闲游戏"
+    },
+    "-zRaFJHK0S4": {
+        "zh": "游戏工作室管理：设计让信息畅通的工作室",
+        "en": "Game Studio Management: Making It Great",
+        "category": "制作与管理"
+    },
+    "32n1YqWU45c": {
+        "zh": "从密室逃脱到 VR：如何设计沉浸式解谜体验",
+        "en": "Lessons from Escape Rooms: Designing for the Real World and VR",
+        "category": "游戏设计 / 虚拟现实"
+    },
+    "JZKaqQKcAnw": {
+        "zh": "布娃娃动作匹配",
+        "en": "Machine Learning Summit: Ragdoll Motion Matching",
+        "category": "游戏动画／物理动画与强化学习"
+    },
+    "a-zKMzboOec": {
+        "zh": "游戏动画的快速原型制作",
+        "en": "Animation Bootcamp: Animation Prototyping for Games",
+        "category": "游戏动画／制作流程"
+    },
+    "8s21Fk1w-1k": {
+        "zh": "《无光之海》的开放式制作：Kickstarter 众筹、抢先体验与后续发展",
+        "en": "Open Production With Sunless Sea: Kickstarter, Early Access and After",
+        "category": "游戏制作"
+    },
+    "9jvhM8B63ng": {
+        "zh": "小光芒，大亮度：让《命运2》支持 HDR 显示",
+        "en": "Not-So-Little Light: Bringing Destiny 2 to HDR Displays",
+        "category": "图形与渲染"
+    },
+    "KbdKM1BBhmo": {
+        "zh": "2016 年叙事创新作品展",
+        "en": "The 2016 Narrative Innovation Showcase",
+        "category": "游戏叙事"
+    },
+    "gJznYYn3g1A": {
+        "zh": "GDC 试玩：与伦纳特·萨斯一起玩《奇迹时代：星陨》",
+        "en": "GDC Plays Age of Wonders: Planetfall with Lennart Sas",
+        "category": "策略游戏设计与开发访谈"
     }
 }
