@@ -2423,5 +2423,25 @@
         "zh": "《暗影帝国》的设计",
         "en": "Designing Shadow Complex",
         "category": "游戏设计与原型开发"
+    },
+    "BrUQdd96qzk": {
+        "zh": "用声音构筑交互式反乌托邦：《尼尔：机械纪元》的实时音频处理",
+        "en": "An Interactive Sound Dystopia: Real-Time Audio Processing in NieR:Automata",
+        "category": "游戏音频与声音设计"
+    },
+    "4BuvKotqpWo": {
+        "zh": "《泰坦陨落 2》中的高效纹理流送",
+        "en": "Efficient Texture Streaming in Titanfall 2",
+        "category": "图形编程与渲染优化"
+    },
+    "7c2lYRWNxyY": {
+        "zh": "Sokpop 在 Patreon 做游戏订阅的第一年",
+        "en": "One Year of Sokpop Games Subscription on Patreon",
+        "category": "独立游戏与订阅模式"
+    },
+    "QfojHNoBC5w": {
+        "zh": "会下金蛋的《Flappy Bird》：超休闲游戏的成功之道",
+        "en": "The 'Flappy Bird' That Laid the Golden Egg: Success in Hyper-Casual",
+        "category": "游戏发行与商业模式"
     }
 }
