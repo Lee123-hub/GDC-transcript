@@ -4398,5 +4398,55 @@
         "zh": "《西部世界》VR：结合线性与互动内容，讲好以角色为中心的故事",
         "en": "Westworld VR: Combining Linear and Interactive Content to Tell Character-Centric Stories",
         "category": "虚拟现实与交互叙事"
+    },
+    "ii_Q4OCoHvU": {
+        "zh": "从青铜到 Bengi：为每一位玩家平衡《英雄联盟》",
+        "en": "Balancing League of Legends for Every Player, from Bronze to Bengi",
+        "category": "游戏设计"
+    },
+    "RVFyRV43Ei8": {
+        "zh": "不设挑战机制的互动故事：《看火人》的设计",
+        "en": "Interactive Story Without Challenge Mechanics: The Design of Firewatch",
+        "category": "游戏设计与互动叙事"
+    },
+    "H1MLtML0np0": {
+        "zh": "《全境封锁》的 UI 系统：雪花莲引擎中的节点图、迭代与性能优化",
+        "en": "Lessons Learned Creating UI for The Division",
+        "category": "编程／UI 技术"
+    },
+    "BYN0PJOdvzs": {
+        "zh": "《Eldritch》的程序化关卡设计",
+        "en": "Procedural Level Design in Eldritch",
+        "category": "关卡设计 / 程序化生成"
+    },
+    "jVac5IFXpFo": {
+        "zh": "音频训练营：声音设计中的信号处理",
+        "en": "Signal Processing For Sound Design",
+        "category": "音频 / 声音设计"
+    },
+    "qiV4Um77bnc": {
+        "zh": "手机时代的女王们：《王权：女王陛下》的叙事设计",
+        "en": "Queens of the Phone Age: The Narrative Design of Reigns: Her Majesty",
+        "category": "叙事设计"
+    },
+    "kGvqlLlZUis": {
+        "zh": "《漫威蜘蛛侠》的实时布料解决方案",
+        "en": "Real-Time Cloth Solutions on 'Marvel's Spider-Man'",
+        "category": "技术美术"
+    },
+    "hJsLIYBxUU4": {
+        "zh": "《星战前夜》如何通过玩家服务处理滥用漏洞的问题",
+        "en": "Addressing Exploit Abuse in EVE Online with Customer Care",
+        "category": "游戏运营与玩家服务"
+    },
+    "bgwqaFKgbZI": {
+        "zh": "《细胞分裂：黑名单》如何用动画实现间谍幻想",
+        "en": "Animating the Spy Fantasy in Splinter Cell: Blacklist",
+        "category": "角色动画"
+    },
+    "usZzC2OeRZI": {
+        "zh": "建设 VR 社群：非对称互动、异步参与和滥用行为防范",
+        "en": "Building VR Communities: Asymmetry, Asynchrony, and Abuse",
+        "category": "虚拟现实与社群安全"
     }
 }
