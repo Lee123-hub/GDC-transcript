@@ -2283,5 +2283,25 @@
         "zh": "轻轻一滑，王命已下：《王权》的游戏机制设计",
         "en": "The Casual (but Regal) Swipe: Creating Game Mechanics in Reigns",
         "category": "游戏机制与互动叙事"
+    },
+    "s1JOSbUR6KE": {
+        "zh": "用 AI 做测试：如何开发能玩《战地 5》的机器人",
+        "en": "AI for Testing: The Development of Bots that Play Battlefield V",
+        "category": "人工智能与自动化测试"
+    },
+    "ictRlPZQCZI": {
+        "zh": "普隆普特的 Facebook：伙伴 AI 如何自动抓拍你在《最终幻想 XV》中的冒险",
+        "en": "Prompto's Facebook: How a Buddy-AI Auto-Snapshots Your Adventure in FFXV",
+        "category": "人工智能"
+    },
+    "pddnbECfpR0": {
+        "zh": "囊中羞涩时，怎么把真实城堡搬进游戏？",
+        "en": "Porting a Real Life Castle into Your Game When You're Broke",
+        "category": "摄影测量与环境美术"
+    },
+    "o66p1QDH7aI": {
+        "zh": "让天穹动起来：《最后生还者》天空的美术与技术",
+        "en": "Moving the Heavens: An Artistic and Technical Look at the Skies of The Last of Us",
+        "category": "技术美术与环境特效"
     }
 }
