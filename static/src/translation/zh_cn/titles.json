@@ -5478,5 +5478,35 @@
         "zh": "《骑士与单车》：与 Rex Crowle 聊游戏设计",
         "en": "GDC plays Knights And Bikes with Rex Crowle",
         "category": "独立游戏开发与设计"
+    },
+    "58WUEtoAlSw": {
+        "zh": "一日关卡设计：关卡设计的历史与未来",
+        "en": "Level Design in a Day: Level Design Histories and Futures",
+        "category": "关卡设计"
+    },
+    "c2lgEyNaop4": {
+        "zh": "经典游戏复盘：《鬼屋魔影》",
+        "en": "Classic Game Postmortem: Alone in the Dark",
+        "category": "经典游戏复盘"
+    },
+    "EdDotYUpydE": {
+        "zh": "技术美术训练营：《上古卷轴 Online》的角色工具与制作流程（另一字幕版）",
+        "en": "Technical Artist Bootcamp: The Elder Scrolls Online's Character Tools and Pipeline",
+        "category": "技术美术与角色绑定"
+    },
+    "e1jlw64ddlg": {
+        "zh": "经典游戏复盘：《宝石迷阵》",
+        "en": "Classic Game Postmortem - Bejeweled",
+        "category": "经典游戏复盘"
+    },
+    "cDOAueN6mIc": {
+        "zh": "图式依然胜过利剑：如何通过认知预测玩家的空间编码系统",
+        "en": "The Schema is (Still) Mightier than the Sword: How Cognition Predicts Player Spatial Coding Systems",
+        "category": "游戏心理学"
+    },
+    "B78nGssBCHo": {
+        "zh": "把火星带到地球：为低收入家庭的学生设计教育游戏",
+        "en": "Bringing Mars Down to Earth: Designing Educational Games for Low Income Students",
+        "category": "教育游戏与 STEM 教育"
     }
 }
