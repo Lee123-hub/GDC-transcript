@@ -2663,5 +2663,25 @@
         "zh": "拆解《看门狗 2》的战斗 AI",
         "en": "Hacking into the Combat AI of Watch Dogs 2",
         "category": "人工智能与战斗系统"
+    },
+    "NfRtRldvnkA": {
+        "zh": "禅与游戏音频维护的艺术",
+        "en": "Zen and the Art of Game Audio Maintenance",
+        "category": "游戏音频与开发流程"
+    },
+    "g064vF-bPlk": {
+        "zh": "《黎明杀机》的创意与商业团队如何协作，做好长期运营",
+        "en": "Dead by Daylight: When Creative and Business Minds Are Cooking with GAAS",
+        "category": "游戏运营与商业模式"
+    },
+    "mPtrUFDZzWI": {
+        "zh": "火箭人：为《圣歌》打造飞行体验",
+        "en": "Rocket Man: Creating Flight for Anthem",
+        "category": "角色动画与玩法设计"
+    },
+    "_8A2gzRrWLk": {
+        "zh": "同步混乱现场：《看门狗 2》的载具网络同步",
+        "en": "Replicating Chaos: Vehicle Replication in Watch Dogs 2",
+        "category": "网络编程与多人游戏"
     }
 }
