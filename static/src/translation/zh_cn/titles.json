@@ -2463,5 +2463,25 @@
         "zh": "《冰汽时代》的内容驱动式玩法编程",
         "en": "Content Fueled Gameplay Programming in Frostpunk",
         "category": "游戏编程与玩法架构"
+    },
+    "JZyCgChW0dc": {
+        "zh": "别让我轻易说不：如何有效地向发行商推介游戏",
+        "en": "Don't Make My Job Easy: Effectively Pitching to Publishers",
+        "category": "独立游戏与发行"
+    },
+    "gJXAtpSl7HM": {
+        "zh": "围绕幽默做游戏：《青蛙侦探：闹鬼岛》的创作心得",
+        "en": "Building Games Around Humor: Lessons from The Haunted Island, a Frog Detective Game",
+        "category": "叙事设计与喜剧写作"
+    },
+    "d61_o4CGQd8": {
+        "zh": "西风吹来：《对马岛之魂》中的风模拟",
+        "en": "Blowing from the West: Simulating Wind in 'Ghost of Tsushima'",
+        "category": "图形编程与物理模拟"
+    },
+    "tA-64QuWgLk": {
+        "zh": "用谷歌地图代替灰盒：为《捣蛋鹅》在线勘景",
+        "en": "Google Maps, Not Greyboxes: Digital Location Scouting for 'Untitled Goose Game'",
+        "category": "关卡设计与环境美术"
     }
 }
