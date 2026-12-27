@@ -5638,5 +5638,40 @@
         "zh": "共享成功：如何通过收入分成支付团队报酬",
         "en": "Sharing in Success: How to Compensate Your Team Through Revenue Sharing",
         "category": "游戏商业与团队薪酬"
+    },
+    "dNlEZZlmIcw": {
+        "zh": "项目失控怎么办？制作人的实战建议",
+        "en": "Up Sh*t Creek: Pro Tips for Managing the Unmanageable Project",
+        "category": "项目管理"
+    },
+    "5jrq5rDI4dk": {
+        "zh": "主地块与子地块：《幽浮 2》的程序化关卡设计",
+        "en": "Plot and Parcel: Procedural Level Design in XCOM 2",
+        "category": "关卡设计"
+    },
+    "8d0wzyiikXM": {
+        "zh": "《使命召唤》的自动化测试与性能分析",
+        "en": "Automated Testing and Profiling for Call of Duty",
+        "category": "开发工具与测试"
+    },
+    "eTWchlLFL-Y": {
+        "zh": "你没有坏掉：如何在艰难时期找回创造力",
+        "en": "You're Not Broken: Finding Your Creative Way Through Difficult Times",
+        "category": "创作与身心健康"
+    },
+    "MdC7L1OloKE": {
+        "zh": "从海岸到地平线：用曲面细分实现实用的海洋渲染方案",
+        "en": "From Shore to Horizon: Creating a Practical Tessellation Based Solution",
+        "category": "图形编程与渲染"
+    },
+    "ZwsKuTMaRmg": {
+        "zh": "《方舟：生存进化》抢先体验一线的经验与教训",
+        "en": "ARK: Survival Evolved: Lessons from the Trenches of Early Access",
+        "category": "游戏开发与运营"
+    },
+    "sM6DbsKHBKE": {
+        "zh": "GDC 播客特别篇：亲历得州冬季风暴",
+        "en": "Special: The Texas Winter Storm Episode - GDC Podcast",
+        "category": "GDC 播客"
     }
 }
