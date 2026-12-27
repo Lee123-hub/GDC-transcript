@@ -2743,5 +2743,25 @@
         "zh": "无障碍设计最佳实践：为行动不便的玩家考虑",
         "en": "Accessibility Best Practices: Mobility Considerations",
         "category": "游戏无障碍与操作设计"
+    },
+    "oKWZ2UnKYt4": {
+        "zh": "跳出脚本：重构《刺客信条：起源》的 NPC 任务系统",
+        "en": "Going Off-Script: Refactoring the NPC Mission System in Assassin's Creed: Origins",
+        "category": "人工智能与任务设计"
+    },
+    "iewrnPDjKLQ": {
+        "zh": "《圣歌》的声音设计",
+        "en": "The Sound of Anthem",
+        "category": "游戏音频与声音设计"
+    },
+    "2ovcAh2O--Q": {
+        "zh": "跟 Game Grumps 学《梦幻老爹》如何让不同的玩家都能融入游戏",
+        "en": "Dream Daddy: How Game Grumps Created Player Inclusivity and You Can Too",
+        "category": "游戏设计与多元包容"
+    },
+    "6LCQg80Yet0": {
+        "zh": "聊天机器人游戏宣言：打造新型游戏的黄金法则",
+        "en": "Chatbot Game Manifesto: Golden Rules for Making a New Kind of Game",
+        "category": "叙事设计与人机对话"
     }
 }
