@@ -5508,5 +5508,45 @@
         "zh": "把火星带到地球：为低收入家庭的学生设计教育游戏",
         "en": "Bringing Mars Down to Earth: Designing Educational Games for Low Income Students",
         "category": "教育游戏与 STEM 教育"
+    },
+    "6BIfqfC1i7U": {
+        "zh": "极致 SIMD：《泰坦陨落》中的碰撞检测优化",
+        "en": "Extreme SIMD: Optimized Collision Detection in Titanfall",
+        "category": "引擎与性能优化"
+    },
+    "pwN61ZXZgWs": {
+        "zh": "如何创作出色的角色",
+        "en": "Creating Amazing Characters",
+        "category": "角色设计"
+    },
+    "W_NOGFpTv3U": {
+        "zh": "如何更快地开发工具：从设计决策入手",
+        "en": "Writing Tools Faster: Design Decisions to Accelerate Tool Development",
+        "category": "开发工具"
+    },
+    "QaGu9tGCNbI": {
+        "zh": "《星际拓荒》如何用叙事激发好奇心、引导玩家探索（含剧透）",
+        "en": "Sparking Curiosity-Driven Exploration Through Narrative in 'Outer Wilds'",
+        "category": "叙事设计"
+    },
+    "wDG_EvHCIxQ": {
+        "zh": "《Kine》开发复盘：用谜题讲故事",
+        "en": "The Kine Postmortem",
+        "category": "独立游戏开发与设计"
+    },
+    "NRi01X7tZos": {
+        "zh": "如何推动游戏行业的多元化",
+        "en": "Fostering Diversity in Games",
+        "category": "行业文化与多元包容"
+    },
+    "uS9BgDtQ5Rw": {
+        "zh": "《EVE Online》中支持第三方开发者的好处与挑战",
+        "en": "The Benefits and Challenges of Supporting Third-Party Developers in Eve Online",
+        "category": "游戏开发"
+    },
+    "xQllWnWrBro": {
+        "zh": "GDC 夏季现场播客：第一天",
+        "en": "GDC Summer Live Podcast - Day 1",
+        "category": "游戏行业播客"
     }
 }
