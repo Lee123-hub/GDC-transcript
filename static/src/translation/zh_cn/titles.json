@@ -2603,5 +2603,25 @@
         "zh": "做 VR 街机游戏时，千万别这么做",
         "en": "How NOT to Build a VR Arcade Game",
         "category": "虚拟现实与线下娱乐"
+    },
+    "eledrCVO1Wg": {
+        "zh": "独立游戏开发与人情经济",
+        "en": "Indie Development & The Economy of Favors",
+        "category": "独立开发与社区协作"
+    },
+    "h5H7cKzIY9U": {
+        "zh": "在 King 推行皮克斯的智囊团模式，我们怎么就搞砸了？",
+        "en": "Implementing Pixar's Brain Trust Model at King and How It All Went Wrong",
+        "category": "团队管理与创意评审"
+    },
+    "RLsKzkxWpK8": {
+        "zh": "如何像个负责任的成年人那样应用机器学习",
+        "en": "Applying Machine Learning Like a Responsible Adult",
+        "category": "人工智能与机器学习"
+    },
+    "pXSlXb-_zOo": {
+        "zh": "让关卡活起来",
+        "en": "Adding Life to your Level",
+        "category": "关卡设计与角色 AI"
     }
 }
