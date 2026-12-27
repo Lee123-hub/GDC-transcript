@@ -3658,5 +3658,75 @@
         "zh": "内嵌社区平台如何传递信息、吸引玩家参与、引导玩家并提升留存",
         "en": "The Power of an Embedded Community Platform to Inform, Engage, Educate and Retain",
         "category": "社区运营与玩家留存"
+    },
+    "CkHGuHd9BgU": {
+        "zh": "如何用动作模块设计令人难忘的《泰坦陨落 2》单人关卡",
+        "en": "Designing Unforgettable Titanfall Single Player Levels with Action Blocks",
+        "category": "关卡设计"
+    },
+    "MREsJsRZqu0": {
+        "zh": "经典游戏开发复盘：《送报童》",
+        "en": "Classic Game Postmortem: Paperboy",
+        "category": "经典游戏开发复盘"
+    },
+    "tBz7LlbvXFI": {
+        "zh": "电影和游戏中的生物动画研究",
+        "en": "A Study of Creature Animation in Film and Games",
+        "category": "动画与技术美术"
+    },
+    "Ox2H3kUQByo": {
+        "zh": "不同步的攻防：《最后生还者》的近战系统",
+        "en": "Unsynced: The Last of Us Melee System",
+        "category": "战斗设计与游戏编程"
+    },
+    "B36_OL1ZXVM": {
+        "zh": "解谜游戏的魔术秘诀",
+        "en": "Puzzle Game Magic Secrets",
+        "category": "游戏设计"
+    },
+    "s2u4jhpZkTQ": {
+        "zh": "前期制作的艺术：从《幽浮：未知敌人》到《幽浮 2》",
+        "en": "The Art of Pre-Production",
+        "category": "制作管理"
+    },
+    "v2Q_zHG3vqg": {
+        "zh": "《命运》引擎的多线程化",
+        "en": "Multithreading the Entire Destiny Engine",
+        "category": "游戏编程"
+    },
+    "65_lBJbAxnk": {
+        "zh": "让《光环》多人模式跑到每秒 60 帧：技术美术的视角",
+        "en": "Running the Halo Multiplayer Experience at 60fps: A Technical Art Perspective",
+        "category": "技术美术与性能优化"
+    },
+    "f--0VysQjuE": {
+        "zh": "独立游戏的“末日”之后，工作室怎么经营？",
+        "en": "Running a Post-Apocalyptic Indie Studio",
+        "category": "独立游戏发行与工作室经营"
+    },
+    "hwVD8aFrgFY": {
+        "zh": "GDC 试玩《密不可分》：对话 Mike Z 和玛丽埃尔·卡特赖特",
+        "en": "GDC Plays indivisible with Mike Z and Mariel Cartwright",
+        "category": "独立游戏与战斗设计"
+    },
+    "j0mglyHcvvo": {
+        "zh": "《杀出重围：突破》：如何在 3A 系列的边界内做实验",
+        "en": "Deus Ex: Breach: Experimenting Within the Boundaries of a AAA Franchise",
+        "category": "玩法创新与开发复盘"
+    },
+    "q1HY1G6cd2Q": {
+        "zh": "日式角色扮演游戏的音频文化如何演变",
+        "en": "The Evolving JRPG Audio Culture",
+        "category": "游戏音频与技术演进"
+    },
+    "gl8n6WYFb3A": {
+        "zh": "初代《奇妙装置》背后的设计与商业决策",
+        "en": "The Design & Business Behind The Original Fantastic Contraption",
+        "category": "独立游戏设计与发行"
+    },
+    "McIXKUujg8Y": {
+        "zh": "闪光与厄运：创造新事物的高峰与低谷",
+        "en": "Glitter and Doom: The Highs and Lows of Making New Things",
+        "category": "游戏制作与团队管理"
     }
 }
