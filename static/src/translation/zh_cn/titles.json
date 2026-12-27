@@ -4803,5 +4803,70 @@
         "zh": "GDC 试玩：与 Young Horses 一起玩《虫子快餐》",
         "en": "GDC Plays Bugsnax with Young Horses",
         "category": "游戏玩法设计与开发访谈"
+    },
+    "Dp3Os2kk6V4": {
+        "zh": "经典游戏复盘：《NBA Jam》",
+        "en": "Classic Game Postmortem: NBA Jam",
+        "category": "游戏设计 / 开发复盘"
+    },
+    "gyDOrNbvFN8": {
+        "zh": "《史莱姆牧场》抢先复盘",
+        "en": "Slime Rancher: A Preemptive Postmortem",
+        "category": "独立游戏 / 开发复盘"
+    },
+    "jDCFMITrtHc": {
+        "zh": "开放世界 AI：从沙盒行为设计到《黑道圣徒》的实战经验",
+        "en": "Free Range AI: Creating Compelling Characters for Open World Games",
+        "category": "人工智能 / 开放世界"
+    },
+    "Rz7WwwlDjOA": {
+        "zh": "如何让生物声音设计更上一层楼",
+        "en": "Next Level Creature Sound Design",
+        "category": "游戏音频 / 声音设计"
+    },
+    "PwBDtp7R6aM": {
+        "zh": "《生化危机 7》的创作构想：回归生存恐怖",
+        "en": "Reliving the Horror: Taking Resident Evil 7 Forward by Looking Back",
+        "category": "游戏设计 / 开发复盘"
+    },
+    "LxWq65CZBU8": {
+        "zh": "《漫威蜘蛛侠》AI 开发复盘",
+        "en": "Marvel's Spider-Man AI Postmortem",
+        "category": "游戏 AI / 战斗系统"
+    },
+    "iXHRrNRtfPI": {
+        "zh": "GDC 夏季开发者速通：与乔纳·洛布一起看《上古卷轴 5：天际》速通",
+        "en": "GDC Summer Dev Speedrun - Skyrim With Jonah Lobe",
+        "category": "角色美术与游戏速通"
+    },
+    "Vb39BFs1UK0": {
+        "zh": "膝盖中了一箭，你依然可以是冒险者",
+        "en": "You Can Take an Arrow to the Knee and Still Be an Adventurer",
+        "category": "游戏无障碍与残障形象呈现"
+    },
+    "6NSEzm0qy1s": {
+        "zh": "游戏美术重制：从古惑狼、凯瑞甘到科利摩托",
+        "en": "Game Art Remastered: From Crash, to Kerrigan, to Corley Motors",
+        "category": "游戏美术与动画"
+    },
+    "5uUPPtBJqR0": {
+        "zh": "让玩家在乎输赢：向现实体育运动学习",
+        "en": "Making it Matter: Lessons from Real Sports",
+        "category": "游戏设计"
+    },
+    "yXDEUs-RAeI": {
+        "zh": "情感操偶师：探寻把我们的心系在游戏上的音乐之弦",
+        "en": "The Emotional Puppeteer: Uncovering the Musical Strings that Tie Our Hearts to Games",
+        "category": "游戏音频"
+    },
+    "lAhgUctVkhA": {
+        "zh": "GDC 试玩：与马修·S·伯恩斯一起玩 IGF 提名作品《伊丽莎》",
+        "en": "GDC Plays IGF Nominee Eliza with Matthew S. Burns",
+        "category": "游戏叙事与视觉小说设计"
+    },
+    "_VnjiFhPbZ0": {
+        "zh": "OpenXR 最新进展：迈向广受认可的统一 VR API 标准",
+        "en": "OpenXR News: Converging on a Widely Accepted VR API Standard",
+        "category": "虚拟现实与增强现实技术"
     }
 }
