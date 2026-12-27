@@ -4943,5 +4943,70 @@
         "zh": "GDC 试玩：与游戏总监亚当·海因斯一起玩《地狱派对》",
         "en": "GDC Plays Afterparty with game director Adam Hines",
         "category": "游戏叙事与对话设计"
+    },
+    "mrZlSDngwH8": {
+        "zh": "现代公关活动日记：怎样规划游戏的宣传推广",
+        "en": "The Diary of a Modern PR Campaign: How to Plan Your Game's Promotion",
+        "category": "市场营销 / 公关"
+    },
+    "675Jn20mv5o": {
+        "zh": "GDC 2018 直播：第 20 届独立游戏节暨第 18 届游戏开发者选择奖颁奖典礼",
+        "en": "GDC Live Stream",
+        "category": "行业活动 / 颁奖典礼"
+    },
+    "gQMeyedKmh0": {
+        "zh": "视觉特效与实时技术的崛起",
+        "en": "Visual Effects Bootcamp: The Rise of Realtime",
+        "category": "视觉特效 / 实时渲染"
+    },
+    "o3X8IvJksGA": {
+        "zh": "如何让每个新项目都充实你的代码库",
+        "en": "Growing Your Code Library with Each New Project",
+        "category": "编程 / 开发工具"
+    },
+    "DFM5zbekZ7c": {
+        "zh": "《刺客信条：奥德赛》中的程序化电影对话",
+        "en": "Procedural Generation of Cinematic Dialogues in Assassin's Creed Odyssey",
+        "category": "叙事设计 / 程序化生成"
+    },
+    "dfBh3dNlyCE": {
+        "zh": "开发守则：如何培养人才",
+        "en": "Rules for Development (of People)",
+        "category": "团队管理与人才培养"
+    },
+    "k5EFEV1sfgM": {
+        "zh": "从武器到巫师：《小缇娜的奇幻之地》的声音风格与模块化设计变革",
+        "en": "From Weapons to Wizards: Transforming Aesthetic and Modularity in 'Tiny Tina's Wonderlands'",
+        "category": "游戏音频与音效设计"
+    },
+    "9sGDQRc-NA8": {
+        "zh": "以世界为画布：如何在真实地点讲故事",
+        "en": "The World as Your Canvas: Telling Location Based Stories",
+        "category": "游戏叙事与增强现实"
+    },
+    "wXVlGJDXaIU": {
+        "zh": "了解玩家的社会价值观",
+        "en": "Understanding the Social Values of Your Players",
+        "category": "玩家研究与社会责任"
+    },
+    "dOgXwnOgbiE": {
+        "zh": "用科学改进游戏开发：《异形 2》、奥德修斯与丰田带来的制作启示",
+        "en": "Better Development Through Science: How Aliens, Odysseus, and Toyota Can Help Improve Production",
+        "category": "制作管理"
+    },
+    "A-a_WKQRW08": {
+        "zh": "众包游戏设计的故事",
+        "en": "Tales From a Crowdsourced Game Design",
+        "category": "游戏设计"
+    },
+    "fHS1sIvZaBw": {
+        "zh": "GDC 播客第 2 期：与 Zachtronics 的马修·伯恩斯聊游戏中的选择设计",
+        "en": "Choice Design With Zachtronics' Matthew Burns - GDC Podcast Ep. 2",
+        "category": "游戏叙事与交互设计"
+    },
+    "88OqdrEooV4": {
+        "zh": "社交动物：《狼人游戏》与虚拟桌游",
+        "en": "Social Animals: Werewolves Within and the Virtual Tabletop",
+        "category": "虚拟现实与社交游戏设计"
     }
 }
