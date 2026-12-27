@@ -1853,5 +1853,45 @@
         "zh": "横版卷轴游戏的镜头如何运作",
         "en": "How Cameras in Side-Scrollers Work",
         "category": "游戏镜头与关卡设计"
+    },
+    "chf3REzAjgI": {
+        "zh": "《巫师 3：狂猎》的电影化对话是如何制作的",
+        "en": "Behind the Scenes of the Cinematic Dialogues in The Witcher 3: Wild Hunt",
+        "category": "叙事设计与角色动画"
+    },
+    "GZ99gAb4T0o": {
+        "zh": "「无」的重要性：在关卡设计中运用负空间",
+        "en": "The Importance of Nothing: Using Negative Space in Level Design",
+        "category": "关卡设计与视觉引导"
+    },
+    "C9RyEiEzMiU": {
+        "zh": "用数学构建《无人深空》的世界",
+        "en": "Building Worlds in No Man's Sky Using Math(s)",
+        "category": "程序化生成与地形技术"
+    },
+    "taxcb_5lEI8": {
+        "zh": "如何为叙事设计制作纸上原型",
+        "en": "Building a Paper Prototype For Your Narrative Design",
+        "category": "叙事设计与原型制作"
+    },
+    "l3QnovWYvwo": {
+        "zh": "零预算营销",
+        "en": "Marketing on Zero Budget",
+        "category": "独立游戏营销与社区运营"
+    },
+    "ul1MSQ8aW00": {
+        "zh": "桌游设计日：如何根据卡牌游戏特有的强度曲线平衡机制",
+        "en": "Board Game Design Day: Balancing Mechanics for Your Card Game's Unique Power Curve",
+        "category": "卡牌游戏设计"
+    },
+    "tnzcuJOT1ek": {
+        "zh": "《光环：致远星》如何自动生成多级细节模型（LOD）",
+        "en": "Automated Level of Detail Generation for Halo Reach",
+        "category": "图形渲染与性能优化"
+    },
+    "3x_i2clIRUM": {
+        "zh": "如何减轻剧情交代的负担",
+        "en": "The Exposition Burden",
+        "category": "叙事设计与游戏写作"
     }
 }
