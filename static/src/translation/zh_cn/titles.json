@@ -5718,5 +5718,40 @@
         "zh": "GDC Summer 现场播客：第二天",
         "en": "GDC Summer Live Podcast - Day 2",
         "category": "GDC 播客"
+    },
+    "VSVAmf5LCuo": {
+        "zh": "《荒野乱斗》的三轮迭代：重做操作与成长两大核心系统",
+        "en": "Designing Two Tasty Cores Three Times Over: The Case of Brawl Stars",
+        "category": "游戏设计"
+    },
+    "yA-lJy52Ais": {
+        "zh": "深度学习：热潮之外",
+        "en": "Deep Learning: Beyond the Hype",
+        "category": "人工智能"
+    },
+    "oXZTz3oR30A": {
+        "zh": "环境叙事：如何不说一句话，靠空间讲故事",
+        "en": "Environmental Narrative: Telling Stories in Spaces Without Saying Anything Aloud",
+        "category": "叙事设计"
+    },
+    "s0b89tpU8GU": {
+        "zh": "没有意外爆款，如何经营独立工作室？",
+        "en": "How to Run a Studio Without a Surprise Hit",
+        "category": "工作室经营"
+    },
+    "idGHSezExTs": {
+        "zh": "《漫威蜘蛛侠》如何用声音还原纽约的喧嚣",
+        "en": "Designing the Bustling Soundscape of New York City in 'Marvel's Spider-Man'",
+        "category": "游戏音频与声音设计"
+    },
+    "p53chylGfok": {
+        "zh": "可别说是“阻断性缺陷”：如何从零组建 QA 团队",
+        "en": "Don't You Dare Say Showstopper: Bootstrapping Your Own QA Team",
+        "category": "游戏质量保证与 QA 团队"
+    },
+    "XUtOMtf78jU": {
+        "zh": "《The Blackout Club》开发者 Jordan Thomas 和 Michael Kelly 的 GDC 问答",
+        "en": "GDC Q&A with Blackout Club developers Jordan Thomas and Michael Kelly",
+        "category": "独立游戏开发与访谈"
     }
 }
