@@ -3308,5 +3308,35 @@
         "zh": "16 毫秒模拟八帧：《真人快打》与《不义联盟 2》的回滚网络",
         "en": "8 Frames in 16ms: Rollback Networking in Mortal Kombat and Injustice 2",
         "category": "网络编程"
+    },
+    "bh5oqH1Dv8g": {
+        "zh": "游戏的规则：五位设计师再传五个实用技巧",
+        "en": "Rules of the Game: Five Further Techniques from Rather Clever Designers",
+        "category": "游戏设计方法"
+    },
+    "SLKGSQLsxQw": {
+        "zh": "2018 独立游戏失败经验谈：如何从发售失利中走出来",
+        "en": "The 2018 Failure Workshop",
+        "category": "独立游戏开发与复盘"
+    },
+    "0xBJwrm9C8w": {
+        "zh": "解开谜题设计之谜",
+        "en": "Level Design Workshop: Solving Puzzle Design",
+        "category": "关卡设计"
+    },
+    "MKX45_riWQA": {
+        "zh": "《战神》中的风与植被交互",
+        "en": "Interactive Wind and Vegetation in 'God of War'",
+        "category": "技术美术与图形编程"
+    },
+    "JcyyeAww2wc": {
+        "zh": "《银河竞逐》：如何设计一款策略卡牌游戏",
+        "en": "Designing Race for the Galaxy: Making a Strategic Card Game",
+        "category": "桌游设计"
+    },
+    "sIqz5xmQKnc": {
+        "zh": "独立游戏还能赚钱吗？从《城堡法则》到《一小时人生》看销量与口碑",
+        "en": "2014 vs. 2018: The Shape of Financial Success Before and After the Indiepocalypse",
+        "category": "独立游戏开发与商业"
     }
 }
