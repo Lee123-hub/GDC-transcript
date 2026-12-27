@@ -3523,5 +3523,80 @@
         "zh": "《虚荣》的故事：打造触屏电竞项目的五条经验",
         "en": "The Vainglory Story - 5 Lessons From Building a Touch Screen eSport",
         "category": "移动电竞与社区运营"
+    },
+    "ckm8_SEIXQM": {
+        "zh": "在 Alpha 阶段待了七年：《Thumper》开发复盘",
+        "en": "Seven Years in Alpha: The Thumper Postmortem",
+        "category": "独立游戏与程序开发"
+    },
+    "yqZE5O8VPAU": {
+        "zh": "《死亡搁浅》AI 开发复盘：让 NPC 走遍复杂地形",
+        "en": "'Death Stranding': An AI Postmortem",
+        "category": "游戏 AI"
+    },
+    "xkg9ocYDLr8": {
+        "zh": "别再说「来一针多巴胺」了：撇开神经科学噱头谈奖励心理学",
+        "en": "Throwing Out the Dopamine Shots: Reward Psychology Without the Neurotrash",
+        "category": "游戏设计与玩家心理"
+    },
+    "o2C4z_apu2I": {
+        "zh": "《外星贸易公司》：一款没有枪炮的即时战略游戏",
+        "en": "Offworld Trading Company: An RTS Without Guns",
+        "category": "即时战略与经济系统"
+    },
+    "OEaGEaCUq3g": {
+        "zh": "钢筋水泥间的游乐场：《漫威蜘蛛侠》的移动系统是如何打造的",
+        "en": "Concrete Jungle Gym: Building Traversal in Marvel's Spider-Man",
+        "category": "玩法编程"
+    },
+    "4DWdnoLosZ8": {
+        "zh": "拥抱模糊性：不知道该做什么时，如何把工作做好",
+        "en": "Embracing Ambiguity: How to Do Good Work When You Don't Know What to Do",
+        "category": "制作管理"
+    },
+    "lbyGzzcKg9U": {
+        "zh": "培养阿特柔斯：《战神》的同伴 AI 设计",
+        "en": "Raising Atreus for Battle in God of War",
+        "category": "人工智能与战斗设计"
+    },
+    "NxPsrAnLUtQ": {
+        "zh": "驱动力：怎样让更多玩家从初次尝试走向满足",
+        "en": "Drives: Helping More Players Get from First-Taste to Satisfaction",
+        "category": "玩家心理与游戏设计"
+    },
+    "GzAU7D3Woco": {
+        "zh": "2019 独立游戏自由讲坛",
+        "en": "The 2019 Indie Soapbox",
+        "category": "独立游戏与开发者文化"
+    },
+    "CKe5s2Hb6aE": {
+        "zh": "让玩家相聚：为《命运2》打造跨平台联机",
+        "en": "Bringing Players Together: Building Cross Play for 'Destiny 2'",
+        "category": "跨平台联机与项目管理"
+    },
+    "yDzsSvFZhJ8": {
+        "zh": "《亲爱的，请将我埋葬》如何让玩家感到无助",
+        "en": "Exploring Helplessness in Games with Bury Me, My Love",
+        "category": "游戏叙事与情感设计"
+    },
+    "1ltjj-yDbf0": {
+        "zh": "为游戏行业开一条求助热线：2020 年以来的经验与教训",
+        "en": "A Hotline for the Games Industry: Lessons Since 2020",
+        "category": "行业文化与心理健康"
+    },
+    "L9LWeb4bJWE": {
+        "zh": "《辐射》配乐的原创性从何而来",
+        "en": "Originality Factor in Fallout Music",
+        "category": "游戏音乐与声音设计"
+    },
+    "UEcvZIYpS38": {
+        "zh": "如何制作混合现实预告片和直播",
+        "en": "Creating Mixed Reality Trailers and Livestreams",
+        "category": "虚拟现实与视频制作"
+    },
+    "um1N4kafV5I": {
+        "zh": "《行尸走肉：我们的世界》如何为地理位置玩法增添社交深度",
+        "en": "Social Depth of Location-Based Play in 'The Walking Dead: Our World'",
+        "category": "地理位置游戏与社交设计"
     }
 }
