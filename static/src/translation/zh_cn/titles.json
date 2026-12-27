@@ -4333,5 +4333,70 @@
         "zh": "2017 游戏教育自由讲坛",
         "en": "The 2017 Education Soapbox",
         "category": "游戏教育与教学方法"
+    },
+    "j-5BaEoSU8Y": {
+        "zh": "《杀戮尖塔》如何靠游戏本身的市场吸引力取得成功",
+        "en": "Slay the Spire: Success through Marketability",
+        "category": "市场营销"
+    },
+    "voz6S7ryWC0": {
+        "zh": "促进友谊的游戏设计模式",
+        "en": "Game Design Patterns for Building Friendships",
+        "category": "游戏设计与社交系统"
+    },
+    "7TQ-WS3MPlE": {
+        "zh": "《往日不再》中的战斗小队协同",
+        "en": "Squad Coordination in 'Days Gone'",
+        "category": "AI / 战斗设计"
+    },
+    "KaNDezgsg4M": {
+        "zh": "怎样才能不做特效贴图？快速做出够用的效果",
+        "en": "How to (Not) Create Textures for VFX",
+        "category": "技术美术／视觉特效"
+    },
+    "DBqa7Um28m8": {
+        "zh": "从古代遗迹到鲜活的世界：《刺客信条：奥德赛》",
+        "en": "Building a Living World from Ancient Ruins in Assassin's Creed Odyssey",
+        "category": "世界构建／场景美术"
+    },
+    "GXuQVjYxmzI": {
+        "zh": "《超级食肉男孩》：Team Meat 的开发复盘",
+        "en": "Super Meat Boy, A Team Meat Meatmortem",
+        "category": "独立游戏开发复盘"
+    },
+    "4jCKkwNfmvs": {
+        "zh": "挤进游戏行业：两个非洲年轻人怎样做出了一款游戏",
+        "en": "Squeezing into the Industry: How a Couple African Kids Made a Video Game",
+        "category": "独立游戏开发与发行"
+    },
+    "ZSVREGmO1Xw": {
+        "zh": "传承类桌游：从《战国风云》《瘟疫危机》到《SeaFall》及未来",
+        "en": "Legacy Games: From Risk to Pandemic to SeaFall & Beyond",
+        "category": "桌游设计与叙事"
+    },
+    "4Jt2vVojmQo": {
+        "zh": "无可救药的完美主义者如何招人",
+        "en": "Hiring for Hopeless Perfectionists",
+        "category": "团队管理与人才招聘"
+    },
+    "SejWMkVEKlE": {
+        "zh": "怎样给人体做骨骼绑定：开发者的关节健康与活动能力",
+        "en": "How to Rig a Human: Joint Health and Mobility for Developers",
+        "category": "开发者健康"
+    },
+    "OIOitNx9RHI": {
+        "zh": "感受得到的操控：让触屏操作重拾触感",
+        "en": "Controls You Can Feel: Putting Tactility Back Into Touch Controls",
+        "category": "游戏设计"
+    },
+    "velbNA3Svdc": {
+        "zh": "三场开发复盘：《黑冰》《6180 the moon》与“再多了解一点恶魔”",
+        "en": "The Triple Postmortem - Black Ice, 6180 The Moon, The More You Know (About the Devil)",
+        "category": "独立游戏开发复盘"
+    },
+    "IrlNVU39f7M": {
+        "zh": "《西部世界》VR：结合线性与互动内容，讲好以角色为中心的故事",
+        "en": "Westworld VR: Combining Linear and Interactive Content to Tell Character-Centric Stories",
+        "category": "虚拟现实与交互叙事"
     }
 }
