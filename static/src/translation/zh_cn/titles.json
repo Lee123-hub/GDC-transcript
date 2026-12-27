@@ -5288,5 +5288,45 @@
         "zh": "电竞新闻报道：挑战与机遇",
         "en": "eSports Journalism: Challenges and Opportunities",
         "category": "电子竞技与内容创作"
+    },
+    "j4VSUs9VTvw": {
+        "zh": "经典游戏复盘：《人面鱼》（Seaman）",
+        "en": "Classic Game Postmortem: Seaman",
+        "category": "经典游戏开发复盘"
+    },
+    "kBSB2X4Sbak": {
+        "zh": "自由的谬误：理解游戏设计中的玩家自主性（另一字幕版）",
+        "en": "The Freedom Fallacy: Understanding Player Autonomy in Game Design",
+        "category": "游戏设计与玩家心理"
+    },
+    "FhkLfz0GKYU": {
+        "zh": "经典游戏复盘：《Q*bert》",
+        "en": "Classic Game Postmortem: 'Q*bert'",
+        "category": "游戏历史 / 街机游戏复盘"
+    },
+    "t7VkrExQwSo": {
+        "zh": "用环境设计讲故事：视觉叙事的理论与实践",
+        "en": "Environment Design as Visual Storytelling: Theory and Practice",
+        "category": "环境设计 / 视觉叙事"
+    },
+    "pqdVG_qcKok": {
+        "zh": "着色器秘方：用着色器制作风格化视觉特效",
+        "en": "Shader Sauce: How to Use Shaders to Create Stylized VFX",
+        "category": "技术美术 / 着色器"
+    },
+    "ZHRWXyIU19A": {
+        "zh": "游戏中的战争描写：你能做得更好吗？",
+        "en": "Depiction of War in Games: Can You Do Better?",
+        "category": "叙事设计"
+    },
+    "2zLGrF_T8qY": {
+        "zh": "拆开《杰克盒子派对游戏包》：为什么每年做五款游戏，又是怎么做到的？",
+        "en": "The Jackbox Party Pack Unboxed: How and Why We Make a Pack of 5 Games Every Year",
+        "category": "游戏设计"
+    },
+    "Bs9ayR1dfLw": {
+        "zh": "为粉丝社群做好准备：如何在粉丝消费时代创作虚构作品",
+        "en": "Fandom-Ready: Creating Fiction in the Age of Fan Consumption",
+        "category": "叙事设计"
     }
 }
