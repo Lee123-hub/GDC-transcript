@@ -6353,5 +6353,30 @@
         "zh": "《第一次当组长：游戏开发领导力入门》",
         "en": "Lead the Way! A Practical Guide to Team Leadership",
         "category": "团队管理与领导力"
+    },
+    "2CQ1sxPppV4": {
+        "zh": "拒绝服务攻击防护（含个别识别残片）",
+        "en": "Denial of Service Mitigation",
+        "category": "网络安全与游戏基础设施"
+    },
+    "J836l2luReY": {
+        "zh": "《奇异人生：叙事的蓝色时代》",
+        "en": "Life is Strange: The Blue Age of Storytelling",
+        "category": "叙事设计与编剧"
+    },
+    "Q966gyPcnrc": {
+        "zh": "GDC 演讲：游戏中的真实表演",
+        "en": "Realistic Performances in Games",
+        "category": "游戏叙事与表演制作"
+    },
+    "g0da1KBHZW0": {
+        "zh": "《Root：可用性复盘》",
+        "en": "'Root': A Usability Postmortem",
+        "category": "桌游设计与用户体验"
+    },
+    "o7wFPkGmWdI": {
+        "zh": "从《鬼泣》到《羞辱 2》：视觉特效如何适应玩法",
+        "en": "The Elementary Particles",
+        "category": "游戏视觉特效与设计"
     }
 }
