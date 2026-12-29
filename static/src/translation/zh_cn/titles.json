@@ -6883,5 +6883,15 @@
         "zh": "游戏程序员的数学：并行随机数生成（部分问答字幕残缺）",
         "en": "Math for Game Programmers: Parallel Random Number Generation",
         "category": "游戏数学与并行计算"
+    },
+    "htkO6wUCBT8": {
+        "zh": "《憎恶之西》游戏设计复盘",
+        "en": "West of Loathing Design Postmortem",
+        "category": "独立游戏开发与设计复盘"
+    },
+    "uxjPJ-FFSFU": {
+        "zh": "游戏开发中的创意与法律",
+        "en": "The Law of Ideas in Game Development",
+        "category": "游戏法律与知识产权"
     }
 }
