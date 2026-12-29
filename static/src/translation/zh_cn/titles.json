@@ -6428,5 +6428,25 @@
         "zh": "Duolingo 的经验：如何让困难的学习变简单",
         "en": "Lessons from 'Duolingo': How to Make Learning Hard Things Easy",
         "category": "游戏化学习与用户体验设计"
+    },
+    "IjQWRjWZGn0": {
+        "zh": "《圣歌》的世界着色：环境、动态天气与水体着色器",
+        "en": "Shading the World of Anthem",
+        "category": "游戏美术与渲染技术"
+    },
+    "JyuR2fKvQ20": {
+        "zh": "《失误与游戏设计：如何预防并善用人为错误》",
+        "en": "To Err is to Play: Human Error and Game Design",
+        "category": "游戏设计与用户体验"
+    },
+    "geErfczxwjc": {
+        "zh": "重新校准极限：《瑞奇与叮当：时空跳转》的灯光设计",
+        "en": "Recalibrating Our Limits: Lighting on 'Ratchet and Clank: Rift Apart'",
+        "category": "游戏美术与灯光设计"
+    },
+    "nkCaQ-x-zyA": {
+        "zh": "《中土世界：战争之影》的性能与内存复盘",
+        "en": "Performance and Memory Postmortem for Middle-earth: Shadow of War",
+        "category": "游戏技术与性能优化"
     }
 }
