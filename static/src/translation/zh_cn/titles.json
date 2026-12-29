@@ -7238,5 +7238,15 @@
         "zh": "在框里也自在：《老人之旅》的美术设计",
         "en": "Happy Inside the Box: The Art of Old Man's Journey",
         "category": "游戏美术与关卡设计"
+    },
+    "DcxRUc092WY": {
+        "zh": "本想做个小游戏，结果越做越大，怎么办？《Outriders》开发复盘",
+        "en": "How Do You Make a Game That Was Supposed to Be Small, but Ended up Being Huge",
+        "category": "游戏制作与项目管理"
+    },
+    "q83f3sdQBBc": {
+        "zh": "从《工作模拟器》到《度假模拟器》：房间规模 VR 的进阶交互设计",
+        "en": "Job Simulator to Vacation Simulator: Advanced Interactions for Room-Scale VR",
+        "category": "虚拟现实与交互设计"
     }
 }
