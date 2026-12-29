@@ -7293,5 +7293,20 @@
         "zh": "用精益分析打造更好的游戏",
         "en": "Using Lean Analytics to Make Better Games",
         "category": "游戏数据分析"
+    },
+    "61YNkTv3xgM": {
+        "zh": "通过桌游主题设计创造共鸣",
+        "en": "Creating Resonance with Thematic Tabletop Game Design",
+        "category": "桌游设计与主题表达"
+    },
+    "GovoDxVdAgE": {
+        "zh": "每秒 30 帧下的电影级画质：把实时光线追踪融入游戏引擎渲染管线",
+        "en": "Towards Filmic Quality at 30 FPS: Real-Time Ray Tracing for Practical Game Engine Pipelines",
+        "category": "实时渲染与光线追踪"
+    },
+    "R_1js02CGLg": {
+        "zh": "Will Wright 2006 年主题演讲：游戏设计的下一步是什么？",
+        "en": "Will Wright's 2006 Keynote: What's Next in Game Design?",
+        "category": "游戏设计"
     }
 }
