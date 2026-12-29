@@ -6378,5 +6378,35 @@
         "zh": "从《鬼泣》到《羞辱 2》：视觉特效如何适应玩法",
         "en": "The Elementary Particles",
         "category": "游戏视觉特效与设计"
+    },
+    "0a9Rh997RPo": {
+        "zh": "《杀手 GO：桌游风格的移动解谜设计》",
+        "en": "The Hitman GO Design Postmortem",
+        "category": "游戏设计与开发"
+    },
+    "4OBXcakC2uo": {
+        "zh": "《Web3 游戏如何运作（以及为什么常常行不通）》",
+        "en": "How Web3 Games Work (and Sadly Don't)",
+        "category": "区块链游戏与数字经济"
+    },
+    "Cj8FK_iLpFs": {
+        "zh": "《吟游诗人传说：沉浸感、叙事与技术》",
+        "en": "Classic Game Postmortem: The Bard's Tale I and II",
+        "category": "游戏设计与沉浸体验"
+    },
+    "RNA-Eak_aso": {
+        "zh": "2019 实验性玩法工作坊",
+        "en": "The 2019 Experimental Gameplay Workshop",
+        "category": "独立游戏实验与玩法设计"
+    },
+    "VoXSJBVqdek": {
+        "zh": "《羞辱 2》AI：规则系统、空间推理与 NPC 小队协同",
+        "en": "Taking Back What's Ours: The AI of Dishonored 2",
+        "category": "游戏 AI 与 NPC 行为"
+    },
+    "uv3vojrMbV0": {
+        "zh": "服务型游戏的开发与运营：长期规划、内容节奏与上线准备",
+        "en": "Lessons Learned in the Trenches: Developing Games as a Service",
+        "category": "游戏服务运营与制作管理"
     }
 }
