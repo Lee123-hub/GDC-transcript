@@ -7268,5 +7268,20 @@
         "zh": "Frostbite 中的 HDR 调色与显示",
         "en": "High Dynamic Range Color Grading and Display in Frostbite",
         "category": "HDR 色彩管理与显示"
+    },
+    "2BjgXfGiJ1A": {
+        "zh": "《俄罗斯方块：效应》的制作历程",
+        "en": "Making 'Tetris Effect'-ive",
+        "category": "游戏设计与开发"
+    },
+    "JymM5VrmnDI": {
+        "zh": "从街机到电竞：竞技游戏如何影响玩家文化与价值观",
+        "en": "Arcade to eSports: How Your Competitive Game Influences Player Culture and Values",
+        "category": "电竞与玩家文化"
+    },
+    "kquyK8pE81s": {
+        "zh": "追逐天光：《极限竞速：地平线 3》如何用 HDR 延时摄影打造天空",
+        "en": "Shoot for the Sky: The Ambitious HDR Time-Lapse Skies of Forza Horizon 3",
+        "category": "游戏渲染与光照"
     }
 }
