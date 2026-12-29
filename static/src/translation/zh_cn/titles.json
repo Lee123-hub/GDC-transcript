@@ -7458,5 +7458,15 @@
         "zh": "《约德尔战斗学院》：拳头游戏为什么要做桌游？",
         "en": "Mechs vs. Minions: Why Would Riot Make a Board Game?",
         "category": "游戏设计与开发"
+    },
+    "VAlgoJYz068": {
+        "zh": "《彩虹六号：围攻》如何用数据指导游戏设计",
+        "en": "Intelligent Game Design on Rainbow Six Siege",
+        "category": "游戏设计与数据分析"
+    },
+    "mss6S2IO8Mw": {
+        "zh": "打破安卡：《洞穴探险 2》中的确定性传播网络代码",
+        "en": "Breaking the Ankh: Deterministic Propagation Netcode in 'Spelunky 2'",
+        "category": "游戏网络技术"
     }
 }
