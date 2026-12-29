@@ -6858,5 +6858,15 @@
         "zh": "动画训练营：从剧本到银幕，《漫威蜘蛛侠》开发日志",
         "en": "Animation Bootcamp: Script to Screen: The Development Diary of Marvel's Spider-Man",
         "category": "游戏动画与电影化叙事"
+    },
+    "SZOr0m-K5PQ": {
+        "zh": "深入缓存：Insomniac 的缓存模拟器",
+        "en": "Cold, Hard Cache Insomniacs Cache Simulator",
+        "category": "游戏性能分析与缓存优化工具"
+    },
+    "oCwQtZcLrVs": {
+        "zh": "挖掘自己的设计：为《异星探险家》打造制作系统",
+        "en": "Mining Your Own Design: Crafting the Crafting System in Astroneer",
+        "category": "游戏设计与系统设计"
     }
 }
