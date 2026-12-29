@@ -6448,5 +6448,10 @@
         "zh": "《中土世界：战争之影》的性能与内存复盘",
         "en": "Performance and Memory Postmortem for Middle-earth: Shadow of War",
         "category": "游戏技术与性能优化"
+    },
+    "mncyepcgJO8": {
+        "zh": "森林路径法：让叙事设计人人都能参与（含个别识别残片）",
+        "en": "The Forest Paths Method for Accessible Narrative Design",
+        "category": "游戏叙事设计与团队协作"
     }
 }
