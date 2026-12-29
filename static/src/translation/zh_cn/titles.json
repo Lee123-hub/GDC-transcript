@@ -7378,5 +7378,15 @@
         "zh": "2016 年失败工作坊",
         "en": "The 2016 Failure Workshop",
         "category": "独立游戏开发与项目复盘"
+    },
+    "-9WPjynCWL4": {
+        "zh": "加固你的万能胶带：如何把临时补丁做成正式工具",
+        "en": "Cementing Your Duct Tape: Turning Hacks into Tools",
+        "category": "技术美术与工具开发"
+    },
+    "bcXxyKqgV0c": {
+        "zh": "《汤姆克兰西：全境封锁 2》的游戏服务器性能",
+        "en": "Game Server Performance on Tom Clancy's The Division 2",
+        "category": "服务器架构与性能优化"
     }
 }
