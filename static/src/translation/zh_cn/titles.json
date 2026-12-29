@@ -6638,5 +6638,25 @@
         "zh": "由数据驱动，还是被数据蒙蔽：游戏数据分析的用途与滥用",
         "en": "Data-Driven or Data-Blinded? Uses and Abuses of Analytics in Games",
         "category": "游戏数据分析与实验设计"
+    },
+    "B11RlHZsmGE": {
+        "zh": "无中生有：程序化内容生成的力量与风险",
+        "en": "Making Things Up: The Power and Peril of PCG",
+        "category": "游戏开发与程序生成"
+    },
+    "GB5GO9C5z4U": {
+        "zh": "《英雄联盟》客户端更新：以艺术指导打造一致且可扩展的交互品牌形象",
+        "en": "League of Legends Client Update: Art Directing a Consistent and Scalable Interactive Brand Identity",
+        "category": "品牌与用户界面设计"
+    },
+    "Paf6B1jleCo": {
+        "zh": "玩家的大脑（第二部分）：新手引导与玩家参与的用户体验",
+        "en": "The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement",
+        "category": "游戏用户体验与认知科学"
+    },
+    "WsmxBE9Gw6A": {
+        "zh": "透过 FOX 之眼看照片级真实感：《合金装备：原爆点》核心技术（赞助演讲）",
+        "en": "Photorealism Through the Eyes of a FOX: The Core of Metal Gear Solid Ground Zeroes (Sponsored)",
+        "category": "游戏引擎与图形技术"
     }
 }
