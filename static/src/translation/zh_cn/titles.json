@@ -6868,5 +6868,20 @@
         "zh": "挖掘自己的设计：为《异星探险家》打造制作系统",
         "en": "Mining Your Own Design: Crafting the Crafting System in Astroneer",
         "category": "游戏设计与系统设计"
+    },
+    "-E9PowOZhGM": {
+        "zh": "《火箭联盟》违规言论封禁系统复盘",
+        "en": "Rocket League: Language Ban System Postmortem",
+        "category": "在线游戏社区治理与聊天审核"
+    },
+    "N8tHDzxfLQQ": {
+        "zh": "网络喷子：放任不管的代价",
+        "en": "Trolls: The Cost of Doing Nothing",
+        "category": "在线社区安全与内容审核"
+    },
+    "qO8FAQvlgX0": {
+        "zh": "游戏程序员的数学：并行随机数生成（部分问答字幕残缺）",
+        "en": "Math for Game Programmers: Parallel Random Number Generation",
+        "category": "游戏数学与并行计算"
     }
 }
