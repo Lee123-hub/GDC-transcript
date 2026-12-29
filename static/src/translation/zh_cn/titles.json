@@ -7398,5 +7398,20 @@
         "zh": "用建筑构建世界",
         "en": "World Building with Architecture",
         "category": "关卡设计与环境叙事"
+    },
+    "BbZ-3rc2vQ0": {
+        "zh": "三场简短复盘：《光·遇》《Blaseball》与《太空军阀器官交易模拟器》",
+        "en": "Micro Postmortems: 'Sky', 'Blaseball', and 'Space Warlord Organ Trading Simulator'",
+        "category": "游戏项目复盘"
+    },
+    "QUl_3DydD7U": {
+        "zh": "毫无压力：如何用《文明 VI》延续一个成功的游戏系列",
+        "en": "Absolutely No Pressure: Continuing a Successful Game Series with Civilization VI",
+        "category": "游戏设计与开发"
+    },
+    "kgw8RLHv1j4": {
+        "zh": "依然在线：AR 和 VR 能向 MMO 学到什么",
+        "en": "Still Logged In: What AR and VR Can Learn from MMOs",
+        "category": "网络游戏与社区设计"
     }
 }
