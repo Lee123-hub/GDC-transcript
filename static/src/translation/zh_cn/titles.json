@@ -7388,5 +7388,15 @@
         "zh": "《汤姆克兰西：全境封锁 2》的游戏服务器性能",
         "en": "Game Server Performance on Tom Clancy's The Division 2",
         "category": "服务器架构与性能优化"
+    },
+    "7tEXWBYXIXs": {
+        "zh": "避免赶工冲刺：模式与实践",
+        "en": "Anti-Crunch: Patterns and Practices",
+        "category": "游戏项目管理"
+    },
+    "V1n7Qmtp97g": {
+        "zh": "用建筑构建世界",
+        "en": "World Building with Architecture",
+        "category": "关卡设计与环境叙事"
     }
 }
