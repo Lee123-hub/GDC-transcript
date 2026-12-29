@@ -6628,5 +6628,15 @@
         "zh": "《瑞奇与叮当：时空跳转》的动画世界（含个别原字幕识别残片）",
         "en": "The Animated World of 'Ratchet and Clank: Rift Apart'",
         "category": "游戏动画与演出"
+    },
+    "549J0eHE88k": {
+        "zh": "使用 Yarn Spinner 构建叙事游戏（含个别原字幕识别残片）",
+        "en": "Building Narrative Games with Yarn Spinner",
+        "category": "游戏叙事与开发工具"
+    },
+    "MR2rorssk9c": {
+        "zh": "由数据驱动，还是被数据蒙蔽：游戏数据分析的用途与滥用",
+        "en": "Data-Driven or Data-Blinded? Uses and Abuses of Analytics in Games",
+        "category": "游戏数据分析与实验设计"
     }
 }
