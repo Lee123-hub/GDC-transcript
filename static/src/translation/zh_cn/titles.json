@@ -6408,5 +6408,25 @@
         "zh": "服务型游戏的开发与运营：长期规划、内容节奏与上线准备",
         "en": "Lessons Learned in the Trenches: Developing Games as a Service",
         "category": "游戏服务运营与制作管理"
+    },
+    "G295PAPzZX8": {
+        "zh": "《VR 原型制作经验》",
+        "en": "Lessons Learned from VR Prototyping",
+        "category": "VR 体验设计与原型制作"
+    },
+    "ObiIINAACrk": {
+        "zh": "《生化奇兵：无限》配乐创作：小型弦乐与战斗音乐设计",
+        "en": "BioShock Infinite: Scoring in the Sky, a Postmortem",
+        "category": "游戏音乐与音效"
+    },
+    "gMOMsEmde-w": {
+        "zh": "经典游戏复盘：铁甲飞龙、铁甲飞龙 Zwei 与铁甲飞龙 Saga",
+        "en": "Classic Game Postmortem: Panzer Dragoon, Panzer Dragoon Zwei, and Panzer Dragoon Saga",
+        "category": "游戏开发复盘与设计史"
+    },
+    "i7_8TODHWRs": {
+        "zh": "Duolingo 的经验：如何让困难的学习变简单",
+        "en": "Lessons from 'Duolingo': How to Make Learning Hard Things Easy",
+        "category": "游戏化学习与用户体验设计"
     }
 }
