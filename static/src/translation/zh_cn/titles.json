@@ -6718,5 +6718,10 @@
         "zh": "游戏程序员数学：调和函数与均值坐标",
         "en": "Math for Game Programmers: Harmonic Functions and Mean-Value",
         "category": "数学与游戏开发"
+    },
+    "0x_lIq3FEQE": {
+        "zh": "玩家交互的可视化（含个别识别残片）",
+        "en": "Player Interactions Visualized",
+        "category": "技术美术与交互视觉特效"
     }
 }
