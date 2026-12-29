@@ -8,7 +8,9 @@ const queryString = window.location.search;
 const urlParams = new URLSearchParams(queryString);
 const videoId = urlParams.get(ParamVideoId);
 const requestedLang = urlParams.get(ParamLanguage);
-const startTime = parseInt(urlParams.get(ParamTimestamp) || '0', 10);
+// Old shared links use ?t=; the new readers put playback positions in the fragment.
+const fragment = new URLSearchParams(window.location.hash.slice(1));
+const startTime = parseInt(urlParams.get(ParamTimestamp) || fragment.get(ParamTimestamp) || '0', 10);
 
 var RedirectByVideoId = function (vid, lang) {
     if (!vid) return;
@@ -20,6 +22,7 @@ var RedirectByVideoId = function (vid, lang) {
         parser.searchParams.delete(ParamLanguage);
     }
     parser.searchParams.delete(ParamTimestamp);
+    parser.hash = '';
     window.location = parser.href;
 };
 
@@ -90,7 +93,17 @@ var UpdateSubtitleSourceLink = function (vid, langcode) {
     }
 };
 
+let transcriptPages = {};
 var CheckTranscript = function (vid, languageId) {
+    const staticPage = transcriptPages[languageId];
+    if (staticPage) {
+        for (const id of ['not-reviewed-transcript-exists', 'reviewed-transcript-exists']) {
+            const link = document.getElementById(id);
+            link.href = staticPage;
+            link.style.display = 'inherit';
+        }
+        return;
+    }
     const httpRequest = new XMLHttpRequest();
     let transcriptPath = languageId === "en"
         ? `static/src/transcript/${vid}.txt`
@@ -165,28 +178,53 @@ function renderChineseCatalog(talks) {
         card.appendChild(actions);
         grid.appendChild(card);
     });
+    enableCatalogSearch(grid);
 }
 
-fetch(`./json/translated_zh.json`)
-    .then(res => {
-        if (!res.ok) throw new Error('fallback');
-        return res.json();
-    })
-    .then(data => renderChineseCatalog(data))
-    .catch(() => {
-        fetch(`./static/src/translation/zh_cn/titles.json`)
-            .then(r => r.json())
-            .then(dict => {
-                const list = Object.entries(dict).map(([id, info]) => ({
-                    id,
-                    zh: info.zh,
-                    en: info.en,
-                    category: info.category
-                }));
-                renderChineseCatalog(list);
-            })
-            .catch(() => {});
+function enableCatalogSearch(grid) {
+    const input = document.getElementById('catalog-search');
+    if (!input) return;
+    const cards = Array.from(grid.children);
+    const titles = cards.map(card => card.textContent.toLowerCase());
+    input.hidden = false;
+    input.addEventListener('input', () => {
+        const words = input.value.trim().toLowerCase().split(/\s+/);
+        let count = 0;
+        cards.forEach((card, i) => {
+            card.hidden = !words.every(word => titles[i].includes(word));
+            if (!card.hidden) count++;
+        });
+        document.getElementById('zh-talk-count').textContent = `共 ${count} 篇中文精译`;
     });
+}
+
+const catalog = document.getElementById('zh-talk-grid');
+if (catalog.childElementCount) {
+    // Keep the statically linked directory intact. Local source previews still use JSON.
+    if (videoId) document.getElementById(`talk-${videoId}`)?.classList.add('active');
+    enableCatalogSearch(catalog);
+} else {
+    fetch(`./json/translated_zh.json`)
+        .then(res => {
+            if (!res.ok) throw new Error('fallback');
+            return res.json();
+        })
+        .then(data => renderChineseCatalog(data))
+        .catch(() => {
+            fetch(`./static/src/translation/zh_cn/titles.json`)
+                .then(r => r.json())
+                .then(dict => {
+                    const list = Object.entries(dict).map(([id, info]) => ({
+                        id,
+                        zh: info.zh,
+                        en: info.en,
+                        category: info.category
+                    }));
+                    renderChineseCatalog(list);
+                })
+                .catch(() => {});
+        });
+}
 
 var LanguageOptions = {};
 var CreateLanguageDropdown = function (selectedKey) {
@@ -288,6 +326,7 @@ if (videoId != null && videoId !== "") {
             document.getElementById('info-unavailable').style.display = 'inherit';
         }
 
+        transcriptPages = data.pages || {};
         const reviewer = data["reviewer"];
         const translation = data["translation"] || {};
 

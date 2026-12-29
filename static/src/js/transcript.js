@@ -93,9 +93,21 @@ var LoadSRTAsTranscript = function (srtUrl, txtUrl) {
 };
 
 if (videoId != null && videoId !== "") {
-    fetch(`./json/${videoId}.json`)
+    // Old README links and bookmarks resolve via the deployed manifest.
+    // Keep the original JavaScript reader for other languages and source previews.
+    fetch(`./json/${encodeURIComponent(videoId)}.json`)
         .then(r => r.ok ? r.json() : null)
         .then(meta => {
+            if (meta?.explicit_disallowance) {
+                document.getElementById('transcript-not-exists').style.display = 'inherit';
+                return;
+            }
+            const page = meta?.pages?.[language];
+            if (typeof page === 'string') {
+                window.location.replace(page + window.location.hash);
+                return;
+            }
+            loadLegacyTranscript();
             if (meta) {
                 const titleZh = meta.title_zh || meta.title || videoId;
                 document.getElementById('talk-title-zh').textContent = titleZh;
@@ -117,8 +129,10 @@ if (videoId != null && videoId !== "") {
                 }
             }
         })
-        .catch(() => {});
+        .catch(loadLegacyTranscript);
+}
 
+function loadLegacyTranscript() {
     let srtPath = "";
     let txtUrl = "";
 

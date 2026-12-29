@@ -2,8 +2,9 @@
 # All generated JSONs will be placed in the './json/' directory.
 # The script will run automatically as part of the GitHub Action workflow.
 import csv
-import os
 import json
+import os
+import re
 
 subtitle_directory = "./static/src/subtitle"
 metadata_directory = "./static/src/metadata"
@@ -23,6 +24,15 @@ if os.path.isfile(video_csv_file):
     with open(video_csv_file, "r", encoding="utf-8") as f:
         for row in csv.DictReader(f):
             en_titles[row["video_id"]] = row["title"]
+
+# The legacy CSV omits some talks that have already been catalogued.
+catalog_file = "ENGLISH_TITLES_CATALOG.md"
+if os.path.isfile(catalog_file):
+    with open(catalog_file, encoding="utf-8") as catalog:
+        for line in catalog:
+            row = re.match(r"^\| \d+ \| (.*?) \| `([a-zA-Z0-9_-]{11})` \|", line)
+            if row:
+                en_titles.setdefault(row[2], row[1].replace(r"\|", "|"))
 
 # Load Chinese translated titles if available
 zh_titles = {}
@@ -96,11 +106,13 @@ for lang_dir in subdirInTranslation:
 # Build Chinese translated talks catalog
 translated_zh_list = []
 for vid, info in zh_titles.items():
-    if vid in video_data_dict and "zh_cn" in video_data_dict[vid]["translation"]:
+    metadata = video_data_dict.get(vid)
+    if (metadata and not metadata["explicit_disallowance"]
+            and "zh_cn" in metadata["translation"] and info.get("zh", "").strip()):
         translated_zh_list.append({
             "id": vid,
             "zh": info.get("zh", ""),
-            "en": info.get("en", titles_dict.get(vid, vid)),
+            "en": info.get("en") or titles_dict.get(vid, vid),
             "category": info.get("category", "游戏设计")
         })
 
