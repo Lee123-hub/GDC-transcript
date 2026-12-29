@@ -7413,5 +7413,15 @@
         "zh": "依然在线：AR 和 VR 能向 MMO 学到什么",
         "en": "Still Logged In: What AR and VR Can Learn from MMOs",
         "category": "网络游戏与社区设计"
+    },
+    "St2fE049ULI": {
+        "zh": "游戏动态性：我们走到了哪一步",
+        "en": "Dynamics: The State of the Art",
+        "category": "游戏设计"
+    },
+    "zbwBMqeC9BQ": {
+        "zh": "如何给设计空间中的排列建立索引并逐一遍历",
+        "en": "Indexing and Iterating Design Space Permutations",
+        "category": "游戏数学与算法"
     }
 }
