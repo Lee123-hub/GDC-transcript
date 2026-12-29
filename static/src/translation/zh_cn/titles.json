@@ -6283,5 +6283,50 @@
         "zh": "把 13 个原型编织成一款游戏：《艾迪芬奇的记忆》的开发经验",
         "en": "Weaving 13 Prototypes into 1 Game: Lessons from Edith Finch",
         "category": "原型设计与游戏叙事"
+    },
+    "i2su2NAjm9o": {
+        "zh": "2021 年独立游戏节与游戏开发者选择奖颁奖典礼（部分字幕残缺）",
+        "en": "The 2021 Independent Games Festival and Game Developers Choice Awards",
+        "category": "颁奖典礼与行业表彰"
+    },
+    "vj-mz5piYYY": {
+        "zh": "《魔兽世界》的“腐化之血”疫情如何帮助流行病学家改进疾病模型",
+        "en": "How an Outbreak in WoW is Helping Epidemiologists Create Better Disease Models",
+        "category": "游戏与公共卫生"
+    },
+    "Jcw9xV1NmlE": {
+        "zh": "《刺客信条》品牌的十年演变",
+        "en": "10 Years of Evolution of the Assassin's Creed Brand",
+        "category": "游戏品牌与跨媒体叙事"
+    },
+    "suWgUvtpGRE": {
+        "zh": "《自由职业：如何圆梦并避开噩梦》",
+        "en": "Freelancing: How to Live the Dream and Avoid the Nightmare",
+        "category": "职业发展与自由职业"
+    },
+    "a09vnDjmY_E": {
+        "zh": "《虚拟疯狂》：Meta.AI 在《刺客信条：起源》中的应用（含识别残片）",
+        "en": "Virtual Insanity: Meta AI on Assassin's Creed: Origins",
+        "category": "游戏 AI 与程序化世界"
+    },
+    "eTUMnE6gzoE": {
+        "zh": "GDC 直播问答：Lucas Pope 与《奥伯拉丁的回归》",
+        "en": "GDC Live Q&A: Lucas Pope and Return of the Obra Dinn",
+        "category": "游戏开发访谈与独立发行"
+    },
+    "WBF2RyeEOlA": {
+        "zh": "《维基百科不知道的事可能会害了你：编剧的研究技巧》",
+        "en": "What Wikipedia Doesn't Know Can Hurt You: Writer Research Skills",
+        "category": "写作与叙事设计"
+    },
+    "x_BUnm-bnik": {
+        "zh": "《游戏程序员的数学》：解开任天堂 CodinGame 挑战题",
+        "en": "Math for Game Programmers: Solving Nintendo's CodinGame Challenge",
+        "category": "游戏程序与数学算法"
+    },
+    "kTiP0zKF9bc": {
+        "zh": "《Robocalypse Now》：用深度学习对抗《反恐精英：全球攻势》中的作弊",
+        "en": "Robocalypse Now: Using Deep Learning to Combat Cheating in Counter-Strike: Global Offensive",
+        "category": "游戏安全与机器学习"
     }
 }
