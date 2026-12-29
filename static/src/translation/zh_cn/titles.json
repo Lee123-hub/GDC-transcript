@@ -6523,5 +6523,15 @@
         "zh": "《模拟人生》中的涌现式叙事技巧",
         "en": "Emergent Storytelling Techniques in The Sims",
         "category": "模拟人生设计与玩家叙事"
+    },
+    "LHEcpy4DjNc": {
+        "zh": "让涌现自然发生：《看门狗 2》的群体 AI 管理（含个别识别残片）",
+        "en": "Helping It All Emerge: Managing Crowd AI in Watch Dogs 2",
+        "category": "游戏 AI 与开放世界 NPC 设计"
+    },
+    "RAy8UoO2blc": {
+        "zh": "《彩虹六号：围攻》的渲染架构优化",
+        "en": "Rendering Rainbow Six Siege",
+        "category": "游戏渲染与图形优化"
     }
 }
