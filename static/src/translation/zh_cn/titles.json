@@ -6458,5 +6458,15 @@
         "zh": "打破游戏设计规则（含识别残片）",
         "en": "Breaking the Rules of Game Design",
         "category": "游戏设计与玩家心理"
+    },
+    "FMfC47xsImU": {
+        "zh": "低复杂度、高保真：《INSIDE》的渲染技术",
+        "en": "Low Complexity, High Fidelity - INSIDE Rendering",
+        "category": "游戏图形与渲染"
+    },
+    "r4-O_7wSyAQ": {
+        "zh": "《Heat Signature》与《Gunpoint》：应对开发范围的变化",
+        "en": "Dealing with Scope Change in Heat Signature and Gunpoint",
+        "category": "独立游戏开发与项目管理"
     }
 }
