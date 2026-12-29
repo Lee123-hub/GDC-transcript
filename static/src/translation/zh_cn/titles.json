@@ -7018,5 +7018,20 @@
         "zh": "《盗贼之海》如何引入持续交付",
         "en": "Adopting Continuous Delivery (In Sea of Thieves)",
         "category": "游戏开发流程与工程实践"
+    },
+    "HVpcRXVkQl0": {
+        "zh": "给程序员的在线功能速成课",
+        "en": "Crash Course in Online Features for Programmers",
+        "category": "游戏网络功能与多人联机开发"
+    },
+    "HzhDjbsXA9s": {
+        "zh": "《刺客信条：兄弟会》中的 AI 与动画",
+        "en": "AI & Animation in Assassin's Creed Brotherhood",
+        "category": "游戏开发、AI 与动画制作"
+    },
+    "V4rq3vMxgQ0": {
+        "zh": "《宇宙机器人：搜救行动》幕后：为 VR 重新设计平台跳跃游戏",
+        "en": "Making of ASTRO BOT Rescue Mission: Reinventing Platformers for VR",
+        "category": "VR 游戏与玩法设计"
     }
 }
