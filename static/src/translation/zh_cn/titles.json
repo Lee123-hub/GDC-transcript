@@ -6533,5 +6533,20 @@
         "zh": "《彩虹六号：围攻》的渲染架构优化",
         "en": "Rendering Rainbow Six Siege",
         "category": "游戏渲染与图形优化"
+    },
+    "V9KBUXyGnAA": {
+        "zh": "Bungie《命运》的可自定义角色制作",
+        "en": "Building Customizable Characters for Bungie's Destiny",
+        "category": "角色美术与技术美术管线"
+    },
+    "YyQfP1GjdJ8": {
+        "zh": "通过叙事建立强烈的玩家角色依恋",
+        "en": "Snap to Character: Building Strong Player Attachment Through Narrative",
+        "category": "叙事设计与玩家角色关系"
+    },
+    "mGHCOOnI5aE": {
+        "zh": "《孤岛惊魂 6》的热带天气模拟",
+        "en": "Simulating Tropical Weather in 'Far Cry 6'",
+        "category": "游戏渲染与天气系统"
     }
 }
