@@ -6468,5 +6468,15 @@
         "zh": "《Heat Signature》与《Gunpoint》：应对开发范围的变化",
         "en": "Dealing with Scope Change in Heat Signature and Gunpoint",
         "category": "独立游戏开发与项目管理"
+    },
+    "BtMFglEssWk": {
+        "zh": "身份泡泡：角色与故事开发的设计方法",
+        "en": "The Identity Bubble - A Design Approach to Character and Story Development",
+        "category": "游戏叙事与玩家身份设计"
+    },
+    "ndPyhgorOKY": {
+        "zh": "Epic Sync：Bungie 高度相互依赖的开发团队如何协作",
+        "en": "Epic Sync: Wrangling the Work of Highly Interdependent Dev Teams at Bungie",
+        "category": "开发流程与团队协作"
     }
 }
