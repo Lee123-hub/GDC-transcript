@@ -7468,5 +7468,1305 @@
         "zh": "打破安卡：《洞穴探险 2》中的确定性传播网络代码",
         "en": "Breaking the Ankh: Deterministic Propagation Netcode in 'Spelunky 2'",
         "category": "游戏网络技术"
+    },
+    "Mrr4lNF7-OU": {
+        "zh": "游戏成果项目：团队合作、领导力与文化如何带来更好的项目结果",
+        "en": "The Game Outcomes Project: How Teamwork, Leadership and Culture Drive Results",
+        "category": "团队管理与领导力"
+    },
+    "MYZ-Agw4d1A": {
+        "zh": "避免技术设计师的身份危机",
+        "en": "Avoid an Identity Crisis as a Technical Designer",
+        "category": "游戏设计与职业发展"
+    },
+    "WXPWQFe8NYQ": {
+        "zh": "《全境封锁 2》中的 NPC 语音设计",
+        "en": "NPC Voice Design in The Division 2",
+        "category": "游戏音频与叙事设计"
+    },
+    "rBTwO4mhZsc": {
+        "zh": "把发布日变成普通的周一",
+        "en": "Making Release Day Just Another Monday",
+        "category": "游戏开发与项目管理"
+    },
+    "0b6_nLvlEuw": {
+        "zh": "游戏设计中的情绪：用户体验视角",
+        "en": "Skill-Building Series: Emotion in Game Design (A UX Perspective)",
+        "category": "游戏用户体验设计"
+    },
+    "yQ_CMCf2sMs": {
+        "zh": "Tilt Brush 三年历程",
+        "en": "Three Years of Tilt Brush",
+        "category": "虚拟现实与游戏开发"
+    },
+    "ka_GEK-u4VE": {
+        "zh": "摆脱束缚，随处工作",
+        "en": "How to Cut the Tether and Work from Anywhere",
+        "category": "职业发展与自由职业"
+    },
+    "MsPdiu3V2_U": {
+        "zh": "HoloLens 游戏开发的现实情况",
+        "en": "The Reality of Making Hololens Games",
+        "category": "混合现实与游戏设计"
+    },
+    "KU3FlTpxSyk": {
+        "zh": "让叙事游戏中的玩家选择真正有分量",
+        "en": "Making Player Choices Feel like They Matter in Your Narrative",
+        "category": "游戏设计与叙事"
+    },
+    "zHtEFNtrpt8": {
+        "zh": "借鉴其他领域的方法识别玩家行为",
+        "en": "Applying Methods from Other Domains to Identify Gamer Behaviors",
+        "category": "游戏安全与机器学习"
+    },
+    "bqCSzO15VME": {
+        "zh": "《仁王》：与武士对谈",
+        "en": "Nioh: Talking with Samurai",
+        "category": "游戏设计与开发复盘"
+    },
+    "qCUEGvIgco8": {
+        "zh": "《战争机器 4》Project Triton：预计算环境声学",
+        "en": "Gears of War 4, Project Triton: Pre-Computed Environmental Wave Acoustics",
+        "category": "游戏音频与环境声学"
+    },
+    "ledzya1YVSg": {
+        "zh": "《Duelyst》的九点经验：从桌游到数字游戏",
+        "en": "9 Takeaways from Duelyst: From Tabletop to Digital Game",
+        "category": "游戏设计与开发复盘"
+    },
+    "WQlf9UIzF14": {
+        "zh": "技术方向管理：沟通、投资回报与问题分级处理",
+        "en": "Technical Direction: Communication, ROI and Triage",
+        "category": "游戏开发与团队管理"
+    },
+    "EcTaSCZ0PL0": {
+        "zh": "给我钱，别废话：薪资谈判入门",
+        "en": "Frag You, Pay Me: Getting Started with Salary Negotiation",
+        "category": "游戏开发与职业发展"
+    },
+    "HrUF-LFTs-A": {
+        "zh": "从《部落冲突》到《Everdale》：从单人体验扩展到社交体验",
+        "en": "From Clash of Clans to Everdale: Scaling from Solo to Social",
+        "category": "游戏设计与社交系统"
+    },
+    "RR0YTEEMLFg": {
+        "zh": "Quasar，银河中最明亮的类星体：用 gRPC 扩展《EVE Online》的服务器能力",
+        "en": "Quasar, Brightest in the Galaxy: Expanding 'EVE Online's' Server Potential with gRPC",
+        "category": "多人游戏与服务器性能"
+    },
+    "BWt-4Gn9UeM": {
+        "zh": "塑造现代主机市场的关键主题",
+        "en": "The Defining Themes of the Modern Console Market",
+        "category": "商业模式与市场分析"
+    },
+    "XCHSTy5l63Y": {
+        "zh": "成本效益分析：这项新技术值得采用吗？",
+        "en": "A Cost-Benefit Analysis: Is That New Tech Worth It?",
+        "category": "技术美术 / 开发工具"
+    },
+    "WBCHFJ1jENE": {
+        "zh": "打造《双人成行》的声音景观",
+        "en": "Creating the Soundscape of 'It Takes Two'",
+        "category": "游戏音频与声音设计"
+    },
+    "siWq7RI6_cM": {
+        "zh": "Hutch：精彩的失误，以及如何避免它们",
+        "en": "Hutch: Fantastic Mistakes and How to Avoid Them",
+        "category": "游戏开发与商业复盘"
+    },
+    "K2bLnH4CzSs": {
+        "zh": "《双连击》：电子游戏中的枪支暴力与人性",
+        "en": "Double Tap",
+        "category": "游戏设计与伦理"
+    },
+    "I5wwviUJV9M": {
+        "zh": "重塑经典：《Deus Ex：人类革命》的设计挑战",
+        "en": "Reimagining a Classic: The Design Challenges of Deus Ex: Human Revolution",
+        "category": "游戏设计与开发复盘"
+    },
+    "oh-RZJN-N3s": {
+        "zh": "Project Discovery：《EVE Online》科学研究项目的经验与启示",
+        "en": "Project Discovery: Lessons From Scientific Research in EVE Online",
+        "category": "严肃游戏与社会议题"
+    },
+    "YfX8Z8W9JCE": {
+        "zh": "MUD：Bartle 与 Trubshaw 的惊人构想",
+        "en": "MUD: Messrs Bartle and Trubshaw's Astonishing Contrivance",
+        "category": "游戏设计与行业历史"
+    },
+    "Xnxw8n73d-0": {
+        "zh": "AI 面试：多一些“I”，少一些“A”",
+        "en": "More \"I\", Less \"A\" in AI Interviews",
+        "category": "人工智能与游戏编程"
+    },
+    "3gbSILzo8hc": {
+        "zh": "Spry Fox 的远程办公实践",
+        "en": "Remote Working at Spry Fox",
+        "category": "团队管理与工作文化"
+    },
+    "p9i-iqs_CO4": {
+        "zh": "《战地 1》上线后动画与设计能力的拓展",
+        "en": "Expanding Animation and Design Capabilities in Post-Launch Battlefield 1",
+        "category": "动画与技术美术"
+    },
+    "yRMM2cEQ89c": {
+        "zh": "《英雄联盟：扩展至数百万召唤师规模》",
+        "en": "League of Legends: Scaling to Millions of Summoners",
+        "category": "多人游戏与服务器性能"
+    },
+    "mN56EauPhPQ": {
+        "zh": "《声音空间探秘：〈全境封锁 2〉中的环境声学》",
+        "en": "Finding Space For Sound: Environmental Acoustics in Tom Clancy's The Division 2",
+        "category": "声音设计与动态混音"
+    },
+    "wAEQ7ujO89o": {
+        "zh": "《向商业妥协：免费游戏的一年教会艺术游戏独立开发者什么》",
+        "en": "Selling Out: What a Year of F2P Taught an Art-House Indie",
+        "category": "免费游戏商业化与留存"
+    },
+    "tjKqbn3-RMo": {
+        "zh": "《数据驱动设计：让数据发挥积极作用》",
+        "en": "Design by the Numbers: Using Data for Good",
+        "category": "游戏设计与数据分析"
+    },
+    "-_RNKdg5KDU": {
+        "zh": "《作为黑人从事游戏音频工作》",
+        "en": "Being Black in Game Audio",
+        "category": "行业文化与多元包容"
+    },
+    "uYAjUOlEgwI": {
+        "zh": "《光环5：守护者》中的几何缓存优化",
+        "en": "Geometry Caching Optimizations in Halo 5: Guardians",
+        "category": "图形渲染与优化"
+    },
+    "K_H6Bl4_qH0": {
+        "zh": "《漫漫长夜之路：在沙盒生存游戏中融合玩家故事与作者故事》",
+        "en": "A Long Dark Road: Blending Player and Authored Story in a Sandbox Survival Game",
+        "category": "叙事设计与玩家体验"
+    },
+    "jdc9-N48Cl4": {
+        "zh": "《在 Steam 抢先体验中蓬勃发展：让 20XX 的缓慢开局走向成功》",
+        "en": "Thriving in Steam Early Access: Turning 20XX's Slow Launch into Success",
+        "category": "社区运营与玩家关系"
+    },
+    "UDHW525sCOo": {
+        "zh": "用户故事地图：建立共同理解",
+        "en": "User Story Mapping: Developing a Shared Understanding",
+        "category": "产品设计与团队协作"
+    },
+    "TJQR1Sfinjk": {
+        "zh": "PLAYERUNKNOWN：从模组作者到《绝地求生》创意总监",
+        "en": "PLAYERUNKNOWN: From Mod Creator to Creative Director of PUBG",
+        "category": "游戏开发与职业发展"
+    },
+    "Mvz8MqQfzUk": {
+        "zh": "《改善评议文化：跨学科沟通》",
+        "en": "Improving the Culture of Critique: Communicating Across Disciplines",
+        "category": "团队协作与沟通"
+    },
+    "ytHpANp9EDE": {
+        "zh": "《过来人分享经验与建议：游戏行业资深人士对谈》",
+        "en": "Been There, Done That: Industry Vets Share Experiences and Advice",
+        "category": "游戏职业发展"
+    },
+    "yreVq5fWv0Y": {
+        "zh": "《涂黑：〈孤独之海〉的美术设计》",
+        "en": "Paint It Black: The Art of 'Sea of Solitude'",
+        "category": "游戏美术与视觉设计"
+    },
+    "DkT6oJLDXgE": {
+        "zh": "《东京丛林与日本游戏的潜力》",
+        "en": "Tokyo Jungle and Japan's Gaming Potential",
+        "category": "游戏产业与文化"
+    },
+    "7sHCjK6-ccg": {
+        "zh": "《即使停不下来，也必须停止工作》",
+        "en": "You Have to Stop Working, Even When You Can't Stop Working",
+        "category": "游戏工作文化与职业健康"
+    },
+    "Fft1UCxEwGA": {
+        "zh": "《从 AAA 转向独立开发，如何生存》",
+        "en": "Surviving the Jump from AAA to Indie",
+        "category": "独立游戏开发与职业发展"
+    },
+    "NV8_uoJTf_s": {
+        "zh": "《Visitations：氯胺酮输注治疗的虚拟现实体验》",
+        "en": "'Visitations': VR for Ketamine Infusion Therapy",
+        "category": "虚拟现实与辅助治疗体验设计"
+    },
+    "kC_Vnuk4GSU": {
+        "zh": "《〈Skylanders〉角色平衡：不只是数字》",
+        "en": "Character Balance in Skylanders: More than the Numbers",
+        "category": "游戏设计与平衡"
+    },
+    "GfMsxjWgUbI": {
+        "zh": "《现在看见的：再现即创新》",
+        "en": "Now You See Me: Representation as Innovation",
+        "category": "多元文化与叙事设计"
+    },
+    "zZ8BFsdbem0": {
+        "zh": "《设计一种恍惚：冥想与游戏设计》",
+        "en": "Designing a Trance: Meditation and Game Design",
+        "category": "游戏设计与意识体验"
+    },
+    "r8_8wotJOUM": {
+        "zh": "《这到底是谁的游戏？社区关系如何塑造游戏：Warframe 五年经验》",
+        "en": "Whose Game Is It, Anyway? How Community Relationships Shape Games: Lessons from Warframe",
+        "category": "社区运营与游戏开发"
+    },
+    "X-h_sDI06oc": {
+        "zh": "《如何让 VR 面向所有人？》",
+        "en": "How Do You Make VR for Everyone?",
+        "category": "虚拟现实与无障碍设计"
+    },
+    "jawdiDQnSXU": {
+        "zh": "《被隐藏的历史》",
+        "en": "Hidden Histories",
+        "category": "游戏行业中的女性与历史"
+    },
+    "UqECF5xu6Sc": {
+        "zh": "《劳工组织者的经验教训》",
+        "en": "Lessons from Labor Union Organizers",
+        "category": "游戏行业劳工组织与工会"
+    },
+    "hoyyub0GiQI": {
+        "zh": "《好莱坞电影摄影技巧如何服务于游戏过场动画》",
+        "en": "How Hollywood Cinematography Is Employed to Support Games' Cinematic Visualization",
+        "category": "游戏过场动画与电影视觉化"
+    },
+    "MmYeaUiXJUU": {
+        "zh": "《利用 AI 创建交互式数字角色》",
+        "en": "Using AI to Create Interactive Digital Actors",
+        "category": "AI、动画与虚拟现实"
+    },
+    "-0gKWZRK17Y": {
+        "zh": "《小小地狱火》的制作",
+        "en": "Trial by Fire: The Making of Little Inferno",
+        "category": "独立游戏开发与设计"
+    },
+    "j_Ez3RpJUtw": {
+        "zh": "《我预感你也会死 2》的设计方向",
+        "en": "The Design Direction of 'I Expect You To Die 2'",
+        "category": "VR 游戏设计与项目管理"
+    },
+    "hKT_PONLncg": {
+        "zh": "《借助 Discord 将单人游戏拓展为多人体验》",
+        "en": "Expanding Single-Player Games to a Multiplayer Experience with Discord",
+        "category": "游戏社群与多人活动设计"
+    },
+    "UQGNtW7lxxs": {
+        "zh": "《游戏开发中的非传统职业道路》",
+        "en": "Roads Less Traveled: Specialized Careers in Game Dev",
+        "category": "游戏行业中的专业职业与跨学科发展"
+    },
+    "gh3fn0tvyog": {
+        "zh": "《育碧的密室逃脱体验》",
+        "en": "Case Study: Ubisoft's Escape Rooms",
+        "category": "VR 密室逃脱与线下娱乐设计"
+    },
+    "C0JXHifkwxI": {
+        "zh": "《Heavy Rain》如何借助美术打造独特的电影化体验",
+        "en": "How Art Was Used to Create a Unique Cinematic Experience in Heavy Rain",
+        "category": "游戏美术与电影化叙事制作"
+    },
+    "EOJ1Y3xRpwc": {
+        "zh": "《荣耀战魂》：从成功发售到艰难的长期运营阶段",
+        "en": "For Honor: From a Great Launch to a Challenging Live Period",
+        "category": "游戏上线运营、平衡性与社区维护"
+    },
+    "GjGRg5HTfMU": {
+        "zh": "《Moss》的沉浸式 VR 叙事设计复盘",
+        "en": "Engaging VR Storytelling: A 'Moss' Postmortem",
+        "category": "VR 叙事、角色塑造与制作流程"
+    },
+    "gdTdCIeH4ow": {
+        "zh": "《创意中的恐慌：灵活应变如何把恐惧变成胜利》",
+        "en": "Creative Panic: How Agility Turned Terror Into Triumph",
+        "category": "游戏制作流程、团队敏捷与创意管理"
+    },
+    "CsEarIi8RCQ": {
+        "zh": "《如何在成本上升时代安排开发工作的优先级》",
+        "en": "How to Prioritize Your Dev Efforts in an Era of Rising Costs",
+        "category": "游戏开发成本、用户获取与变现策略"
+    },
+    "YFvR3RPYTwk": {
+        "zh": "《我们的游戏并非线性，职业生涯为何要走直线？》",
+        "en": "Our Games Are Not Linear, So Why Are Our Careers?",
+        "category": "游戏行业职业发展、技能培养与人脉网络"
+    },
+    "mR8cBLgwFuE": {
+        "zh": "《做梦还是熬过噩梦：教授如何制作商业独立游戏》",
+        "en": "Living the Dream or Surviving the Nightmare: Making Commercial Indie Games as a Professor",
+        "category": "高校游戏开发、学术评估与独立游戏制作"
+    },
+    "DB1k7M9EexY": {
+        "zh": "《打造可信的表演》",
+        "en": "Achieving a Believable Performance",
+        "category": "动画表演、动作观察与角色塑造"
+    },
+    "jARbugWnrB0": {
+        "zh": "《华特迪士尼幻想工程式的基于地点互动叙事》",
+        "en": "Location-Based Interactive Storytelling the Walt Disney Imagineering Way",
+        "category": "主题乐园互动叙事、空间设计与玩家体验"
+    },
+    "U-dtYFPoDlU": {
+        "zh": "《投资未来：叙事导师计划》",
+        "en": "Investing in the Future: Narrative Mentorship",
+        "category": "叙事设计与人才培养"
+    },
+    "WpC0TX7gtLg": {
+        "zh": "《实战经验：如何帮助招聘人员和用人经理为你打开大门》",
+        "en": "Tips From the Trenches: How To Help Recruiters and Hiring Managers Get You In The Door",
+        "category": "游戏行业招聘与职业发展"
+    },
+    "j2atS6K3ItE": {
+        "zh": "《Rovio：实现制作流程现代化的两年历程》",
+        "en": "Rovio: A Two Year Journey into Modernizing the Production Process",
+        "category": "游戏开发流程与团队管理"
+    },
+    "iljH4a1vwPo": {
+        "zh": "《HoloLens 及未来：AR 游戏设计挑战与未解问题》",
+        "en": "HoloLens and Beyond: AR Game Design Challenges and Open Problems",
+        "category": "增强现实与游戏设计"
+    },
+    "dujojb2kxpQ": {
+        "zh": "《Desktop Dungeons：从原型、预购到 Steam》",
+        "en": "Taking Desktop Dungeons from Prototype to Pre-Order to Steam",
+        "category": "独立游戏开发与发行"
+    },
+    "QcA9nW7ebP8": {
+        "zh": "《如何以数据与研究为本，在游戏中促进社会情感学习》",
+        "en": "How to Encourage Social and Emotional Learning In-Game in a Data and Research Driven Manner",
+        "category": "教育游戏与社会情感学习"
+    },
+    "ZV32bnOYGqY": {
+        "zh": "《顺境与逆境中的社群营销与管理》",
+        "en": "Community Marketing and Management at Your Best and Worst Times",
+        "category": "游戏社群营销与管理"
+    },
+    "RCk0bipJx84": {
+        "zh": "《GDC 与 Arvi Teikari 玩《Baba Is You》》",
+        "en": "GDC Plays GDCA Nominee Baba Is You with Arvi Teikari",
+        "category": "解谜游戏设计与创作访谈"
+    },
+    "MQw8hwHIi7k": {
+        "zh": "《使命驱动型游戏：打造更美好的世界》",
+        "en": "Mission Driven Games: Developing a Better World",
+        "category": "社会影响力游戏与文化表达"
+    },
+    "VY3jfhs6bNg": {
+        "zh": "《星球大战：旧共和国：打造真正的 3A MMO 竞争者》",
+        "en": "Star Wars: The Old Republic - Creating A True Competitor in the AAA MMO Space",
+        "category": "大型多人在线游戏开发与制作管理"
+    },
+    "2o4UW1Ldx2Y": {
+        "zh": "《残酷命运：迷雾岛上的突发悲剧》",
+        "en": "A Cruel Fate: Emergent Tragedies in The Shrouded Isle",
+        "category": "游戏叙事设计与道德困境"
+    },
+    "j3Fu6HSW0dY": {
+        "zh": "《桌游设计日：《银河竞逐》的数字设计精华》",
+        "en": "Board Game Design Day: Race for the Galaxy: Digital Design Gems",
+        "category": "桌游数字化与界面设计"
+    },
+    "Sw-0KNBpekU": {
+        "zh": "《看门狗：黑客进阶》",
+        "en": "Watch Dogs: Hacking it to 11",
+        "category": "开放世界游戏的互动音乐与音频设计"
+    },
+    "Z8QbY-xmbUQ": {
+        "zh": "《GDC 与 Dennis Gustafsson 共玩《拆解》》",
+        "en": "GDC Plays Teardown with Dennis Gustafsson",
+        "category": "体素破坏游戏设计与技术实现"
+    },
+    "xF70lX_pT4s": {
+        "zh": "《超越游戏化：VR游戏中的具身认知》",
+        "en": "Beyond Gamification: Embodied Cognition for VR Games",
+        "category": "VR交互设计与具身认知"
+    },
+    "NW4b6gP9_VY": {
+        "zh": "《魔幻现实主义：用VR在客厅里攀登珠峰》",
+        "en": "Magical Realism: The Art of Creating Everest in Your Living Room with VR (presented by NVIDIA)",
+        "category": "VR沉浸体验与环境建模"
+    },
+    "Dzx1r1z6NqY": {
+        "zh": "《Afterparty的美术：魔鬼藏在细节里》",
+        "en": "The Art of Afterparty: The Devil's in the Details",
+        "category": "独立游戏美术指导与视觉风格"
+    },
+    "xQDboND7wJY": {
+        "zh": "《或许奇迹时代已然降临：〈Sword & Sorcery EP〉的商业与开发》",
+        "en": "The Business & Development of #Sworcery",
+        "category": "独立游戏商业策略与合作开发"
+    },
+    "nDnAg7GCrKA": {
+        "zh": "社交媒体网红与非传统营销：法律陷阱与规避漏洞",
+        "en": "Social Media Influencers and Non-Traditional Marketing: Legal Pitfalls and Loopholes",
+        "category": "法律合规与网红营销"
+    },
+    "dP4Kak2-S6c": {
+        "zh": "《Killer Queen》如何以独立预算建立电竞社区",
+        "en": "How Killer Queen Built an Esports Scene on an Indie Budget",
+        "category": "独立游戏与电竞社区运营"
+    },
+    "TnLhP81r45Q": {
+        "zh": "《环境交互与动作匹配：《Madden》《FIFA》及更多》",
+        "en": "Environmental and Motion Matched Interactions; 'Madden', 'FIFA' and Beyond",
+        "category": "游戏动画与交互系统"
+    },
+    "OALHn6W234Y": {
+        "zh": "三类 VR 项目的音频复盘",
+        "en": "Three-Way VR Audio Postmortem",
+        "category": "VR 音频设计"
+    },
+    "xSxBl2BYihA": {
+        "zh": "坚韧求职：应对疑虑的深渊",
+        "en": "The Resilient Job Hunt: Addressing the 'Well of Doubts'",
+        "category": "游戏行业求职与职业发展"
+    },
+    "3hoFV6wueQ8": {
+        "zh": "GDC 与 Four Quarters 团队同玩《Loop Hero》",
+        "en": "GDC Plays Loop Hero with Four Quarters team",
+        "category": "游戏开发访谈"
+    },
+    "nTga5dhVT7E": {
+        "zh": "打造充满热情的玩家社区：应对非传统求职与社区运营挑战",
+        "en": "Unconventional Wisdom on Creating a Passionate Community",
+        "category": "游戏社区运营"
+    },
+    "63UOLVP4dYk": {
+        "zh": "执着地开发：Retro/Grade 复盘",
+        "en": "Obsessive-Compulsive Development: Retro/Grade Postmortem",
+        "category": "独立游戏开发复盘"
+    },
+    "TzovnZ_fG7M": {
+        "zh": "玩家也是人",
+        "en": "Players Are People Too",
+        "category": "玩家社区与游戏运营"
+    },
+    "J6QQg0-308M": {
+        "zh": "《EVE Online 的智能音乐》",
+        "en": "Intelligent Music For Eve Online",
+        "category": "程序化音乐与游戏音频系统"
+    },
+    "6CrX9B3HQAw": {
+        "zh": "GDC 实况游玩《天外世界》：Tim Cain 与 Leonard Boyarsky 对谈",
+        "en": "GDC Plays The Outer Worlds with Tim Cain and Leonard Boyarsky",
+        "category": "RPG 设计与游戏开发"
+    },
+    "GIxRB7yOdHE": {
+        "zh": "Jenkins 报告能力升级",
+        "en": "Level Up Your Jenkins Reporting",
+        "category": "持续集成与构建自动化"
+    },
+    "7R76lTwxjXo": {
+        "zh": "GDC 实况游玩《超阈限空间》：Albert Shih 对谈",
+        "en": "GDC Plays Superliminal with Pillow Castle Games' Albert Shih",
+        "category": "解谜游戏设计与关卡创作"
+    },
+    "G3Jg__I3VsQ": {
+        "zh": "《古墓丽影：崛起》中的叙事创作",
+        "en": "Raid on Rise: Narrative Creation on Rise of The Tomb Raider",
+        "category": "游戏叙事与创作流程"
+    },
+    "RMMofotYwAQ": {
+        "zh": "BioWare 内嵌式 QA：你的支援职业",
+        "en": "BioWare Embedded QA: Your Support Class",
+        "category": "质量保障与游戏开发流程"
+    },
+    "8NNwCbwO5XY": {
+        "zh": "拆解《Hardspace: Shipbreaker》的实境界面",
+        "en": "Cutting Apart The Diegetic Interface of 'Hardspace: Shipbreaker'",
+        "category": "游戏 UI 与叙事设计"
+    },
+    "VTDoos7MRQY": {
+        "zh": "社群驱动开发：成功之道",
+        "en": "Power of the Pack: Success via Community-Based Development",
+        "category": "独立游戏与社区建设"
+    },
+    "cMxNTsD-DaQ": {
+        "zh": "在线游戏制作中的 QA 视角",
+        "en": "A QA Perspective on Live Game Production",
+        "category": "游戏质量保障与在线运营"
+    },
+    "pLEyDS6-_3Q": {
+        "zh": "《日落过载》：跳出框框，在 A+B 时代换个角度思考",
+        "en": "Exploding the Box: Thinking Differently in the A + B Era",
+        "category": "游戏设计与创意流程"
+    },
+    "_ZX-fViVZOM": {
+        "zh": "元宇宙游戏：现状与机遇",
+        "en": "Metaverse Games: State of Play and Opportunities",
+        "category": "游戏产业与商业模式"
+    },
+    "HrFyqo989uM": {
+        "zh": "发行日：发布游戏的情感代价",
+        "en": "Launch Day: The Emotional Cost Of Releasing a Game",
+        "category": "独立游戏发行与团队管理"
+    },
+    "gPV0qmyGs-o": {
+        "zh": "让玩家在意：用叙事提升留存",
+        "en": "Getting Players to Care: Using Narrative to Drive Retention",
+        "category": "叙事设计与玩家留存"
+    },
+    "-YjeE8uq4XA": {
+        "zh": "《奇异人生》：叙事驱动游戏中的音乐",
+        "en": "Life is Strange: Music in a Narrative Driven Game",
+        "category": "游戏音频与音乐设计"
+    },
+    "yIdkFoYdeSE": {
+        "zh": "拉丁美洲游戏产业的拼劲",
+        "en": "The Resolve of the Latin American Gaming Industry",
+        "category": "拉丁美洲游戏产业与社群发展"
+    },
+    "8v6IC-0Gi3o": {
+        "zh": "《勇敢的新（虚拟）世界：XR 与元宇宙的伦理与治理》",
+        "en": "A Brave New (Virtual) World: Ethics and Governance of XR and the Metaverse",
+        "category": "XR 与元宇宙治理"
+    },
+    "q6Vs3d6CrUc": {
+        "zh": "《战斗设计中的音频编排》",
+        "en": "Audio Choreography for Battle Design",
+        "category": "游戏音频与音效设计"
+    },
+    "sdmPSjQ-OaE": {
+        "zh": "《历史如何塑造设计：不平等与玩家行为》",
+        "en": "History Shaping Design: Inequality and Player Behavior",
+        "category": "游戏设计与社会经济"
+    },
+    "4PkKB692HD8": {
+        "zh": "《让多元化与包容真正发挥作用》",
+        "en": "Making Diversity and Inclusion Work",
+        "category": "游戏行业多元化与包容"
+    },
+    "D2ChyzAIzS0": {
+        "zh": "《主题导向设计：《Phantom Doctrine》案例》",
+        "en": "Theme Oriented Design: The Case of Phantom Doctrine",
+        "category": "游戏设计与叙事"
+    },
+    "W9gGjRhogPU": {
+        "zh": "《影响：跳出游戏之外思考》",
+        "en": "Influences: Thinking Outside the Game",
+        "category": "游戏设计灵感与跨媒介创作"
+    },
+    "8lS6iUOx3fM": {
+        "zh": "《云游戏：现状与未来方向》",
+        "en": "Cloud Gaming: Where Are We Now, Where Are We Going?",
+        "category": "云游戏与技术基础设施"
+    },
+    "x9kMk1Uf0sI": {
+        "zh": "《与 Nina Freeman 一起打造极具个人风格的游戏：GDC 播客第 3 期》",
+        "en": "Making Beautifully Personal Games With Nina Freeman - GDC Podcast Ep. 3",
+        "category": "游戏设计与个人叙事"
+    },
+    "ZtzK2myNNm4": {
+        "zh": "《与 Brandon Sheffield 一起写出精彩游戏角色：GDC 播客第 4 期》",
+        "en": "Writing Great Video Game Characters With Brandon Sheffield - GDC Podcast Ep. 4",
+        "category": "游戏写作与角色塑造"
+    },
+    "jtgbprGfHVE": {
+        "zh": "《别改动任何东西！演进纸牌游戏的挑战》",
+        "en": "Don't Change a Thing! The Challenges of Evolving Solitaire",
+        "category": "游戏设计与产品演进"
+    },
+    "q7bdDUk7UBM": {
+        "zh": "《别再大喊！通过坦诚对话实现协作》",
+        "en": "Stop Shouting! Collaboration Through Candid Conversation",
+        "category": "团队协作与沟通"
+    },
+    "uDj1q_YK_hg": {
+        "zh": "GDC 与 One More Level 一起试玩《Ghostrunner》",
+        "en": "GDC Plays Ghostrunner with One More Level",
+        "category": "动作游戏开发与关卡设计"
+    },
+    "V6CyLZSIhm0": {
+        "zh": "《在内部游戏创作活动中激发创造力》",
+        "en": "Inspiring Creativity through Internal Game Jams",
+        "category": "创意流程与团队协作"
+    },
+    "SywogntMvkI": {
+        "zh": "《平台也是人：找到你的支持者》",
+        "en": "Platforms Are People Too: The Importance of Finding Your Champion",
+        "category": "独立游戏发行与平台合作"
+    },
+    "Z869HdOIPPk": {
+        "zh": "《Nowhere Prophet》开发者访谈",
+        "en": "GDC plays Nowhere Prophet with Martin Nerurkar",
+        "category": "游戏开发访谈"
+    },
+    "1BK-6uIr_tI": {
+        "zh": "《KO_OP 的经验教训：在边缘地带生存",
+        "en": "Lessons from KO_OP: Surviving on the Fringes",
+        "category": "游戏工作室管理与合作社"
+    },
+    "y-p88GMtTzM": {
+        "zh": "2011 年游戏设计挑战",
+        "en": "The 2011 Game Design Challenge",
+        "category": "游戏设计挑战"
+    },
+    "E2pYKwdo2Ww": {
+        "zh": "《使命召唤：二战》总部：社交枢纽",
+        "en": "Building Headquarters: The Social Hub in Call of Duty WWII",
+        "category": "游戏设计分析"
+    },
+    "P-FcxMKuZRE": {
+        "zh": "《Decoy Games 的旅程：从兄弟玩家到主机开发者》",
+        "en": "The Decoy Games Journey: From Gaming Brothers to Console Devs",
+        "category": "游戏开发历程"
+    },
+    "zQIC16TzVrI": {
+        "zh": "《Budget Cuts》中的空间音频：VR 潜行游戏",
+        "en": "Spatial Audio in 'Budget Cuts': A VR Stealth Game",
+        "category": "VR 音频设计"
+    },
+    "dReviFgx9bY": {
+        "zh": "《星球大战：银河英雄传》的实时运营",
+        "en": "Live Ops in Star Wars: Galaxy of Heroes",
+        "category": "游戏运营设计"
+    },
+    "bce2ZORd-EU": {
+        "zh": "《杀戮尖塔》与 Casey Yano：GDC 试玩 IGF 提名作品",
+        "en": "GDC Plays IGF Nominee Slay the Spire with Casey Yano",
+        "category": "独立游戏设计"
+    },
+    "wHvtALSitbk": {
+        "zh": "工作稳定与生活质量：《Windjammers》与 Dave Lang",
+        "en": "Job Stability, Quality Of Life, Windjammers With Dave Lang - GDC Podcast",
+        "category": "独立工作室运营与工作生活质量"
+    },
+    "AFonRKFs-VU": {
+        "zh": "GDC 与 Phoenix Labs 玩《Dauntless》",
+        "en": "GDC Plays Dauntless with Phoenix Labs",
+        "category": "游戏开发与设计"
+    },
+    "o098roxWAkA": {
+        "zh": "让《光环》大数据真正发挥作用：遥测案例研究",
+        "en": "Making \"Big Data\" Work for Halo: A Case Study",
+        "category": "游戏数据工程与遥测"
+    },
+    "uLAt840vwbM": {
+        "zh": "为《坦克世界：雇佣兵》加入回放功能",
+        "en": "Bringing Replays to World of Tanks: Mercenaries",
+        "category": "游戏回放与网络架构"
+    },
+    "KgGOWbxthfc": {
+        "zh": "以游戏公益筹款：慈善作为商业策略",
+        "en": "Gaming for Good: Philanthropy as a Business Strategy",
+        "category": "公益游戏与慈善合作"
+    },
+    "0Oj-Mi3wnqw": {
+        "zh": "《黑道圣徒 4》超级跳跃的动画设计",
+        "en": "Super Powering the Saints: Animation Direction of Saints Row IV's Super Jumping",
+        "category": "游戏动画与动作系统"
+    },
+    "sYs7JwmgC7I": {
+        "zh": "通过游戏行善：整合应对气候变化的功能",
+        "en": "Good Deeds Through Games: Integrating Features to Address Climate Change",
+        "category": "游戏公益与气候行动"
+    },
+    "Kr7hdAOeeUs": {
+        "zh": "借助游戏保护地方文化",
+        "en": "Leveraging Games in the Fight to Protect Local Cultures",
+        "category": "文化遗产保护、游戏开发与跨文化合作"
+    },
+    "KL-2W1L-JJU": {
+        "zh": "别再只剩 1HP：电竞中的健康与福祉",
+        "en": "Stop Living on 1HP: Health and Wellness in Esports",
+        "category": "电竞健康、伤害预防与玩家表现"
+    },
+    "s66363RrHJg": {
+        "zh": "ILMxLAB：开创沉浸式娱乐",
+        "en": "ILMxLAB: Pioneering Immersive Entertainment",
+        "category": "沉浸式叙事、虚拟现实与跨平台娱乐"
+    },
+    "6LghrXs-Zlw": {
+        "zh": "利用按需印刷进行原型制作与快速上市路径的游戏设计研究",
+        "en": "Using Print-on-Demand for Prototyping and Fast-to-Market Paths in Game Design Research",
+        "category": "桌游设计研究、原型制作与按需印刷"
+    },
+    "-0mKCWboi6Q": {
+        "zh": "讲故事的兄弟姐妹：游戏与主题公园之间的亲缘关系",
+        "en": "Storytelling Siblings: The Kindred Connection between Games and Theme Parks",
+        "category": "游戏设计、主题娱乐与互动体验"
+    },
+    "Xuwe9s6uM_k": {
+        "zh": "2017 GDC 微演讲：用心去玩",
+        "en": "GDC Microtalks 2017: Playing with Our Hearts",
+        "category": "游戏设计演讲与创作观点"
+    },
+    "CdmlxeJ-3gM": {
+        "zh": "拼杀乐高：战斗设计的声音编排",
+        "en": "Fighting Legos: Audio Choreography for Battle Design",
+        "category": "游戏音频、战斗设计与语音音效"
+    },
+    "I9oc_Qu_a68": {
+        "zh": "打造包容性技术实验室：方法、理由，以及你也应该这样做",
+        "en": "Building an Inclusive Tech Lab: How and Why You Should Too",
+        "category": "游戏无障碍、包容性设计与社区参与"
+    },
+    "e9J9A7EwFpc": {
+        "zh": "音乐拼布：〈小小大冒险〉的音乐",
+        "en": "Sewing a Musical Patchwork: The Music of 'Sackboy: A Big Adventure'",
+        "category": "游戏配乐、音乐关卡与音频实现"
+    },
+    "isnfdkWtHmk": {
+        "zh": "《永不独行》：故事背后的艺术与创作者",
+        "en": "Never Alone: The Art and the People of the Story",
+        "category": "游戏美术、文化叙事与社区协作"
+    },
+    "llh2OUfrLdY": {
+        "zh": "疼痛药物治疗的新思路：用虚拟现实应对慢性疼痛",
+        "en": "Pain Medication Reimagined: VR for Chronic Pain",
+        "category": "虚拟现实、疼痛管理与康复研究"
+    },
+    "yvQIOrTPMCs": {
+        "zh": "文化智能：在全球游戏行业中脱颖而出的能力",
+        "en": "Cultural Intelligence: Skills to Thrive in a Global Industry",
+        "category": "跨文化协作、团队管理与文化价值观"
+    },
+    "kh5943JFty4": {
+        "zh": "为何 Survios 为每款游戏研发新技术：《Battlewake》案例研究",
+        "en": "Why Survios Builds New Tech for Every Title: Battlewake Case Study",
+        "category": "VR 技术栈、游戏系统架构与性能优化"
+    },
+    "m2kghtzFI9Q": {
+        "zh": "有笔记本电脑就能远程办公：游戏行业的全球协作",
+        "en": "Have Laptop, Will Telecommute: Working Globally in Games",
+        "category": "远程工作、跨国协作与自由职业"
+    },
+    "TJFkYMhh4VA": {
+        "zh": "通过专家与同伴反馈改进游戏项目评议",
+        "en": "Improving Critique of Game Projects with Expert and Peer Feedback",
+        "category": "游戏设计教育、专家反馈与同伴评议"
+    },
+    "QIy6azKY3x0": {
+        "zh": "（P）Layer Character：为基于地点的 AR 图层设计沉浸式叙事",
+        "en": "(P)Layer Character: Designing Immersive Narratives for Location-Based AR Layers",
+        "category": "增强现实叙事、沉浸式体验与场所设计"
+    },
+    "ejNUyjOt25Y": {
+        "zh": "问我任何事：在瞬息变化的时代协同工作与远程办公",
+        "en": "Ask Me Anything: Working Together, Apart, In Dynamic Times. Q&A with Robin Hunicke",
+        "category": "远程工作、团队沟通与组织文化"
+    },
+    "A_MK8qTrUuc": {
+        "zh": "AAA 学术界：学术机构中的明星游戏设计师",
+        "en": "AAA Academics: Superstar Designers in Academia",
+        "category": "游戏设计教育、学术项目建设与行业经验传承"
+    },
+    "Fcydma5D7nc": {
+        "zh": "构建多重宇宙： 《死亡空间 3》中的合作设计",
+        "en": "Architecting a Multiverse - Cooperative Design in Dead Space 3",
+        "category": "合作模式设计、关卡架构与叙事系统"
+    },
+    "LOFX9ehoUEU": {
+        "zh": "剑舞华尔兹：《刺客信条：枭雄》的音乐",
+        "en": "Waltzing with Blades: The Music of Assassin's Creed Syndicate",
+        "category": "游戏配乐、动态音乐系统与音乐叙事"
+    },
+    "jNzJpISSPYs": {
+        "zh": "GDC 玩《Ashwalkers》：与 Hervé Bonin、Matteo Gaulmier 对谈",
+        "en": "GDC Plays Ashwalkers with Herve Bonin and Matteo Gaulmier",
+        "category": "独立游戏开发、生存游戏设计与叙事选择"
+    },
+    "XxtTD6QlOLc": {
+        "zh": "跨越主机世代连接玩家与系列：《龙腾世纪》Keep 的设计",
+        "en": "Connecting Players and Franchise Across Console Generations in the Dragon Age Keep",
+        "category": "跨平台游戏服务与玩家世界状态管理"
+    },
+    "0LksTaIZZCU": {
+        "zh": "《Electronauts》的视觉语言：沉浸式声音 VR 体验",
+        "en": "Visual Language of Electronauts: An Immersive Sound Based VR Experience",
+        "category": "虚拟现实音乐体验与沉浸式视觉设计"
+    },
+    "UqLm67gH6f4": {
+        "zh": "GDC 与 Adam Volker 玩《Creature in the Well》",
+        "en": "GDC Plays Creature in the Well with Adam Volker",
+        "category": "独立游戏设计、弹珠台机制与关卡开发"
+    },
+    "1-gqHVs9rTo": {
+        "zh": "《虚拟现实世界的沉浸式设计》",
+        "en": "Use Your Illusion: Creating Immersive Virtual Reality Worlds",
+        "category": "VR 体验设计"
+    },
+    "d7qZIhTrt3c": {
+        "zh": "《通过游戏开发回馈社区：案例研究》",
+        "en": "Giving Back to the Community as a Game Developer: A Case Study",
+        "category": "游戏社区与企业社会责任"
+    },
+    "Ra2sNopaLH8": {
+        "zh": "《尊重：预防虐待并建立团队信任的实用建议》",
+        "en": "R-E-S-P-E-C-T: Practical Tips to Prevent Abuse & Build Team Trust",
+        "category": "团队管理与职场文化"
+    },
+    "7Q6MkcrpXYI": {
+        "zh": "《玩家测试伦理实用指南》",
+        "en": "A Practical Guide for Doing Ethical Player Testing",
+        "category": "玩家研究与伦理"
+    },
+    "BbVDp2jcjwg": {
+        "zh": "《沉浸其中的角色：打造〈Blood & Truth〉角色阵容》",
+        "en": "Characters to Get Immersed In: Creating the Cast of 'Blood & Truth'",
+        "category": "角色美术与 VR 叙事"
+    },
+    "zzzIyjdyAN8": {
+        "zh": "《英雄传奇：LiveOps 运营增长的五条经验》",
+        "en": "Legendary: GoH 5 Lessons from 12 Months of LiveOps Growth",
+        "category": "手游运营与 LiveOps"
+    },
+    "Eor4lIA7XaU": {
+        "zh": "《GDC 试玩：与米卡埃尔·卡苏里宁和布鲁克·马格斯一起玩〈控制〉》",
+        "en": "GDC Plays GDCA Nominee Control with Mikael Kasurinen and Brooke Maggs",
+        "category": "游戏实况与开发者访谈"
+    },
+    "1wyToyTk3D0": {
+        "zh": "《可信的幻想：让玩家成为〈撕纸小邮差〉的核心》",
+        "en": "Believable Make-Believe: Putting the Player at the Heart of Tearaway",
+        "category": "互动叙事与玩家参与"
+    },
+    "0-qn-KVXd8U": {
+        "zh": "《游戏学校大改造：有无资助都能做》",
+        "en": "Extreme Makeover Game School Edition: Do It With or Without a Grant",
+        "category": "游戏教育与项目资助"
+    },
+    "t3nx0sMi-5A": {
+        "zh": "《途中改道：〈战龙〉手游用户体验改版》",
+        "en": "Changing Navigation Mid-Flight: 'War Dragons', a UX Redesign on Mobile",
+        "category": "手游用户体验设计"
+    },
+    "DYFG8t5p1TE": {
+        "zh": "《〈命运：铁旗崛起〉音频工作流程改进》",
+        "en": "Forging Audio Workflow Changes on Destiny: Rise of Iron",
+        "category": "游戏音频制作与开发工具"
+    },
+    "fOS4q3WeJr4": {
+        "zh": "《从汽车理解 VR 音频：你需要知道的一切》",
+        "en": "Everything You Need to Know About VR Audio Can Be Learned from Your Car",
+        "category": "VR/AR 音频设计"
+    },
+    "yTLNbZm1CIU": {
+        "zh": "《游戏与乐器的边界在哪里？》",
+        "en": "Where Does the Game End and the Instrument Begin?",
+        "category": "音乐游戏与互动音乐设计"
+    },
+    "8RT6msOwvfw": {
+        "zh": "《划桨还是扬帆？》",
+        "en": "Manning the Oars or Raising the Sail?",
+        "category": "在线游戏社区运营与玩家参与"
+    },
+    "BRY34dLx0d0": {
+        "zh": "《外星荒野》",
+        "en": "GDC Plays GDCA Nominee Outer Wilds with Loan Verneau and Wesley Martin",
+        "category": "游戏设计与探索类游戏"
+    },
+    "8aXYkOjNsWI": {
+        "zh": "超越移动平台：将产品管理融入 3A 游戏开发团队",
+        "en": "Beyond Mobile: Integrating Product Management into AAA Development Teams",
+        "category": "3A 游戏产品管理与开发运营"
+    },
+    "CYTVcmw-oDc": {
+        "zh": "《Line Wobbler》与《平衡兽》：定制硬件游戏的两条成功之路",
+        "en": "Line Wobbler & Beasts of Balance: Two Routes to Custom Hardware Goodness",
+        "category": "独立硬件游戏设计与商业化"
+    },
+    "XFRNaURh7fQ": {
+        "zh": "按需创新：Paradox Interactive 的战略项目部门",
+        "en": "Innovation on Demand: Paradox Interactive's Strategic Initiatives Division",
+        "category": "游戏公司创新管理与战略项目实践"
+    },
+    "W64fwW3Xg7s": {
+        "zh": "问答：游戏行业工会化与 Kevin Agwaze 访谈",
+        "en": "Ask Me Anything: Unionizing the Games Industry Q&A with Kevin Agwaze",
+        "category": "游戏行业劳动权益与工会组织"
+    },
+    "H8_yi9SJyWs": {
+        "zh": "《古墓丽影：重启之作》的音频重塑",
+        "en": "Tomb Raider Rebooted: Audio Reimagined",
+        "category": "游戏音频设计与交互式配乐"
+    },
+    "De43al1Y0B0": {
+        "zh": "GDC 现场试玩《天堂之库》：与 Jon Ingold 和 Joseph Humfrey 对谈",
+        "en": "GDC Plays Heaven's Vault with Jon Ingold and Joseph Humfrey",
+        "category": "叙事冒险游戏设计与互动叙事技术"
+    },
+    "O7H0we_XDes": {
+        "zh": "GDC 现场试玩《MechWarrior 5: Mercenaries》：与 Piranha Games 的 Russ Bullock 对谈",
+        "en": "GDC Plays MechWarrior 5: Mercenaries with Piranha Games' Russ Bullock",
+        "category": "机甲游戏开发与系统设计"
+    },
+    "qiLRuvvr9t0": {
+        "zh": "《Headlander：从 70 年代科幻中探索现代声音设计方法》",
+        "en": "Headlander: Discovering Modern Methods in Sound via 70's Sci-Fi",
+        "category": "游戏音效设计与互动配乐"
+    },
+    "YmNgREFUXh0": {
+        "zh": "《FIFA 如何快速向玩家交付实时内容》",
+        "en": "How FIFA Delivers Live Content to Users Fast",
+        "category": "体育游戏实时服务与内容交付"
+    },
+    "uRe2gH_P3HI": {
+        "zh": "《Smash Sisters：从零培养团队情谊》",
+        "en": "Smash Sisters: Fostering Camaraderie from the Ground Up",
+        "category": "电竞社群建设与女性玩家包容性活动"
+    },
+    "6ezc_4KapiM": {
+        "zh": "《快闪街机：独立街机与活动的复盘》",
+        "en": "Pop-Up Arcade: Postmortems on Indie Arcades and Events",
+        "category": "独立街机文化与游戏活动策展"
+    },
+    "Aa4U64DHpY0": {
+        "zh": "《游戏行业中的母亲身份》",
+        "en": "Motherhood in the Game Industry",
+        "category": "游戏行业中的母职经历与职场支持"
+    },
+    "ZbRVE_y1m18": {
+        "zh": "《没有独行侠，也没有殉道者：可持续的协作式制作》",
+        "en": "No Mavericks, No Martyrs: Sustainable, Collaborative Production",
+        "category": "游戏开发团队协作与可持续制作管理"
+    },
+    "FSMIinKkMA4": {
+        "zh": "《利用肢体语言设计 VR 中引人入胜的 AI 角色互动》",
+        "en": "Designing Compelling AI Character Interactions in VR Using Body Language",
+        "category": "VR 中的 AI 角色设计与非语言互动"
+    },
+    "3_0XKYNWK8A": {
+        "zh": "《如何通过设计确保用户研究的客观科学公正》",
+        "en": "How Design Can Ensure Impartial Scientific Fairness in User Research",
+        "category": "游戏用户研究设计与数据解读"
+    },
+    "HpX99HkTukQ": {
+        "zh": "《漫威银河护卫队：音频宇宙的史诗之旅》",
+        "en": "An Epic Journey through the Audio Universe that is 'Marvel's Guardians of the Galaxy'",
+        "category": "游戏音频设计、配乐制作与混音"
+    },
+    "POMq4bO2RaI": {
+        "zh": "《GDC 与 System Era 的布兰登·威尔逊一起游玩〈异星探险家〉》",
+        "en": "GDC plays Astroneer with System Era's Brendan Wilson",
+        "category": "《异星探险家》开发访谈与游戏设计"
+    },
+    "tfVNUETl2yk": {
+        "zh": "《无形密室逃脱：为 Alexa 改编〈杰克·莱恩〉》",
+        "en": "The Invisible Escape Room: Adapting Jack Ryan for Alexa",
+        "category": "语音交互叙事与 Alexa 技能设计"
+    },
+    "P0iluGzYGpY": {
+        "zh": "《As Dusk Falls》的叙事多元宇宙：分支结构",
+        "en": "A Narrative Multiverse: The Branching Structure of 'As Dusk Falls'",
+        "category": "叙事设计与写作"
+    },
+    "jhFHX3TCw6I": {
+        "zh": "《不朽》项目：打造终极互动电影",
+        "en": "An 'IMMORTALITY' Project: Creating the Ultimate Interactive Movie",
+        "category": "互动叙事与电影"
+    },
+    "lXLRd5Kah-I": {
+        "zh": "错过的好处：《赛博朋克2077》带来的非线性关卡设计启示",
+        "en": "Benefits of Missing Out: What 'Cyberpunk 2077' Taught Us About Non-Linear Level Design",
+        "category": "关卡设计与叙事"
+    },
+    "p5plb-zU5F8": {
+        "zh": "《荒野乱斗》移除战利品箱的经验",
+        "en": "Brawl Stars': Learnings from the Removal of Loot Boxes",
+        "category": "游戏经济与玩家参与"
+    },
+    "iA8tpcHwVtg": {
+        "zh": "打破障碍：〈战神：诸神黄昏〉的战斗无障碍设计",
+        "en": "Breaking Barriers: Combat Accessibility in 'God of War Ragnarök'",
+        "category": "游戏无障碍与战斗设计"
+    },
+    "8PEcUX4HA8Q": {
+        "zh": "《最后生还者》呼吸系统设计：第一部与第二部",
+        "en": "Breathing Life Into 'The Last of Us': Part I and II",
+        "category": "游戏音频设计"
+    },
+    "yQFTFS9ZO5E": {
+        "zh": "在《星球大战 绝地：幸存者》中打造活起来的酒馆",
+        "en": "Bringing a Star Wars Cantina to Life in 'Jedi: Survivor'",
+        "category": "游戏叙事设计"
+    },
+    "bVDwtA40-iY": {
+        "zh": "将认知无障碍设计融入游戏",
+        "en": "Building Cognitive Accessibility Into Your Games",
+        "category": "游戏无障碍设计"
+    },
+    "mHc2iCfDoro": {
+        "zh": "《空手道家》经典游戏开发回顾",
+        "en": "Classic Game Postmortem: 'Karateka'",
+        "category": "游戏开发回顾"
+    },
+    "TGtRAxSlgeE": {
+        "zh": "在《Temtem》中创造叙事视觉特效",
+        "en": "Creating Narrative VFX in 'Temtem'",
+        "category": "游戏视觉特效设计"
+    },
+    "QgmIs32SWdM": {
+        "zh": "《咩咩启示录》如何借助Twitch整合触达海量观众",
+        "en": "Cult of the Twitch: How 'Cult of the Lamb' Used Twitch Integration to Reach a Massive Audience",
+        "category": "直播互动与游戏营销"
+    },
+    "qf2eWQHUaUE": {
+        "zh": "在生死之间坚守：失败之后怎么办？",
+        "en": "Defiant in Life and Death: What Happens After You Fail?",
+        "category": "独立工作室管理与职业发展"
+    },
+    "h2iKIVRLv3U": {
+        "zh": "现在定义你的受众，别等以后",
+        "en": "Define Your Audience Now, Not Later",
+        "category": "游戏市场与受众分析"
+    },
+    "HjhsY2Zuo-c": {
+        "zh": "设计《漫威 Snap》",
+        "en": "Designing 'MARVEL SNAP'",
+        "category": "卡牌游戏设计与系统"
+    },
+    "UGCkVHSvjzM": {
+        "zh": "《风之旅人》的设计",
+        "en": "Designing Journey",
+        "category": "游戏设计与情感体验"
+    },
+    "pG4UxqRMNX0": {
+        "zh": "《Hi-Fi RUSH》的倒推式开发与正向玩法循环",
+        "en": "Developing 'Hi-Fi RUSH' Backwards and Finding Our Positive Gameplay Loop",
+        "category": "游戏设计与开发流程"
+    },
+    "s30pjYV8aBM": {
+        "zh": "开发《Terra Nil》：一款关于自然、而非扩张的策略游戏",
+        "en": "Developing 'Terra Nil': A Strategy Game About Nature, Not Expansion",
+        "category": "游戏设计与生态保护"
+    },
+    "m6c3y6MK-AU": {
+        "zh": "紧急会议！《Among Us VR》开发复盘",
+        "en": "Emergency Meeting! It's the 'Among Us VR' Postmortem",
+        "category": "VR游戏开发与多人游戏测试"
+    },
+    "3vtR-m0U7TY": {
+        "zh": "为声音寻找空间：《阿凡达：潘多拉边境》中的声学设计",
+        "en": "Finding Space For Sound: Acoustics in 'Avatar: Frontiers of Pandora'",
+        "category": "游戏音频与环境声学"
+    },
+    "6MWFEo2dHH4": {
+        "zh": "成功不靠爆款：如何经营一家独立游戏工作室",
+        "en": "Flopping Successfully: Running a Studio Without a Huge Hit",
+        "category": "独立游戏工作室经营与职业发展"
+    },
+    "tBXzyoK4GvE": {
+        "zh": "从战场到高尔夫球场：Frostbite 中的程序化地形工具",
+        "en": "From Battlegrounds to Fairways: Terrain Procedural Tools in Frostbite",
+        "category": "游戏引擎与程序化地形制作"
+    },
+    "ZLbvMWEAoyY": {
+        "zh": "从盒装产品到在线服务：《命运2》如何改变 Bungie",
+        "en": "From Box Products to Live Service: How 'Destiny 2' Transformed Bungie",
+        "category": "在线游戏运营与工作室转型"
+    },
+    "KSTn3ePDt50": {
+        "zh": "动作匹配：游戏动画的未来已来",
+        "en": "GDC 2016 - Motion Matching, The Future of Games Animation... Today",
+        "category": "游戏动画与动作匹配技术"
+    },
+    "OvT0lpaQhsk": {
+        "zh": "GDC 动画微演讲：在游戏动画行业中寻找新地平线",
+        "en": "GDC Animation Microtalks",
+        "category": "游戏动画行业文化与创作实践"
+    },
+    "3FGUuhfsXJI": {
+        "zh": "Gorillaz、Monkees、K/DA 与 OFK：打造虚拟身份",
+        "en": "Gorillaz, Monkees, K/DA, and OFK: Creating Virtual Identity",
+        "category": "虚拟身份与互动娱乐创作"
+    },
+    "Bp0-lfjDDFk": {
+        "zh": "打造网络邪教：《咩咩启示录》的社交策略",
+        "en": "Growing an Internet Cult: 'Cult of the Lamb's' Social Strategy",
+        "category": "游戏营销与社交媒体策略"
+    },
+    "lL9X1Z0OAbs": {
+        "zh": "《地狱之刃》：独立 AAA 实验",
+        "en": "Hellblade: An Independent AAA Experiment",
+        "category": "独立游戏开发与制作模式"
+    },
+    "BZKGFZyWeKc": {
+        "zh": "《堡垒之夜》设计师如何自制工具",
+        "en": "How 'Fortnite' Designers Made Their Own Tools",
+        "category": "游戏设计工具与工作流程"
+    },
+    "Qj6dCd8KPKc": {
+        "zh": "独立游戏峰会：自制游戏引擎的理由",
+        "en": "Independent Games Summit: A Case for Making Your Own Engine",
+        "category": "独立游戏开发与引擎技术"
+    },
+    "zFkZ0vxB51Y": {
+        "zh": "独立游戏入门：创立成功游戏公司的基础",
+        "en": "Indie Starter Kit: The Basics of Founding a Successful Games Company",
+        "category": "游戏创业与公司建设"
+    },
+    "ythxeTIGZIc": {
+        "zh": "无形的直觉：用灰盒和灯光引导玩家",
+        "en": "Invisible Intuition: Blockmesh and Lighting Tips to Guide Players",
+        "category": "关卡设计与玩家引导"
+    },
+    "D9glo1vLS-I": {
+        "zh": "最好做朋友：营销需求与游戏制作现实",
+        "en": "It's Better To Be Friends: Marketing \"Asks\" and the Reality of Game Production",
+        "category": "游戏营销与制作协作"
+    },
+    "qv_vUa7bxks": {
+        "zh": "Konsoll 2021：手工打造的变化——设计《Hades》的冥界",
+        "en": "Konsoll 2021: Eduardo Gorinstein - Hand-Crafted Variance: Designing Hades' Underworld",
+        "category": "游戏关卡与内容设计"
+    },
+    "MdmY9Mt-vz8": {
+        "zh": "拉瑞安的电影动画：自下而上的方法俯瞰",
+        "en": "Larian Cinematics: A Top-Down Look at Our Bottom-Up Approach in 'Baldur's Gate 3'",
+        "category": "电影动画与叙事制作"
+    },
+    "9fms9kUzn3Y": {
+        "zh": "从错误中吸取教训：经验如何帮助我们提升职业发展",
+        "en": "Learn from Our Mistakes: What Experience Has Taught Us About Leveling Up Our Careers",
+        "category": "职业发展与求职经验"
+    },
+    "oLjVwfUABvw": {
+        "zh": "从《天际》到《星空》的关卡与任务设计协作",
+        "en": "Level and Quest Design Collaboration from 'Skyrim' to 'Starfield'",
+        "category": "关卡与任务设计协作"
+    },
+    "F98vmldrmk4": {
+        "zh": "让混乱变得精彩：《小缇娜的奇幻之地》在前所未有的时期寻找先例",
+        "en": "Making Chaotic Great, 'Tiny Tina's Wonderlands': Finding Precedent in Unprecedented Times",
+        "category": "项目制作与团队协作"
+    },
+    "lxRgmZTEBHM": {
+        "zh": "建立联系：游戏引擎中的实时路径追踪光传输",
+        "en": "Making Connections: Real-Time Path-Traced Light Transport in Game Engines",
+        "category": "图形技术与渲染"
+    },
+    "en2QcehKJd8": {
+        "zh": "游戏开发中的数学峰会：四元数与双四元数视觉指南",
+        "en": "Math in Game Development Summit: A Visual Guide to Quaternions and Dual Quaternions",
+        "category": "数学与游戏开发"
+    },
+    "Fwh-fzhREOU": {
+        "zh": "Supercell 渲染技术现代化",
+        "en": "Modernizing Rendering at Supercell",
+        "category": "图形技术与渲染"
+    },
+    "XK-yTqYAD-c": {
+        "zh": "独立开发者的极速关卡制作：困境中的独立开发之旅",
+        "en": "Moving Mountains: Speedy Level Creation as a Desperate Indie Dev",
+        "category": "关卡设计与独立游戏开发"
+    },
+    "NO1lvc3ikXE": {
+        "zh": "《羞辱 2》演讲：整体式关卡设计",
+        "en": "My GDC talk on Dishonored 2’s holistic level design",
+        "category": "关卡设计与叙事"
+    },
+    "3pHqSJwPFWQ": {
+        "zh": "有限预算中的叙事时刻：将故事资源投入真正重要的时刻",
+        "en": "Narrative Moments on a Budget: Stretching Storytelling \"Dollars\" Across the Moments That Matter",
+        "category": "游戏叙事与制作管理"
+    },
+    "NWyZlGMysH8": {
+        "zh": "独立游戏零预算营销实战",
+        "en": "No-Budget DIY Marketing for Indie Games",
+        "category": "独立游戏营销与发行"
+    },
+    "MXLRhUw4FJk": {
+        "zh": "《核子王座》：回顾表演式游戏开发",
+        "en": "Nuclear Throne: Performative Game Development in Hindsight",
+        "category": "独立游戏开发与直播"
+    },
+    "1Z5WqC97uZQ": {
+        "zh": "哦，声音让游戏手感更好了！",
+        "en": "Oh My! That Sound Made the Game Feel Better!",
+        "category": "音效设计与游戏手感"
+    },
+    "W3aieHjyNvw": {
+        "zh": "《守望先锋》的游戏架构与网络代码",
+        "en": "Overwatch Gameplay Architecture and Netcode",
+        "category": "游戏架构与网络同步"
+    },
+    "SHinxAhv1ZE": {
+        "zh": "游戏程序员的物理学：理解约束",
+        "en": "Physics for Game Programmers: Understanding Constraints",
+        "category": "游戏物理与约束求解"
+    },
+    "G3vJMocSxuc": {
+        "zh": "玩家作为表演者：为观众搭建舞台",
+        "en": "Player as Performer: Setting the Stage for Your Audience",
+        "category": "玩家体验与关卡叙事设计"
+    },
+    "dSe7eg8Dj98": {
+        "zh": "从四元数到齐次点、直线和平面",
+        "en": "Quaternions to Homogeneous Points, Lines, and Planes",
+        "category": "几何代数与游戏数学"
+    },
+    "vfMhgSTVrNs": {
+        "zh": "《吸血鬼幸存者》的敏捷社区管理",
+        "en": "Surviving 'Vampire Survivors': Agile Community Management",
+        "category": "游戏社区运营与玩家互动"
+    },
+    "sCIK78OHrIY": {
+        "zh": "《TUNIC》的音频设计",
+        "en": "The 'TUNIC' Audio Talk",
+        "category": "游戏音频设计与实现"
+    },
+    "vyafiQG6XEU": {
+        "zh": "《心灵杀手 2》的黑暗之地：打造不断演变的噩梦维度",
+        "en": "The Dark Place of 'Alan Wake 2': Crafting an Evolving Nightmare Dimension",
+        "category": "环境美术与叙事空间设计"
+    },
+    "rdDRQ6IeyrU": {
+        "zh": "《魔兽》最初三十年：打造一个游戏宇宙",
+        "en": "The First 30 Years of 'Warcraft': The Making of a Game Universe",
+        "category": "游戏系列与社区发展"
+    },
+    "-341jEXj-iI": {
+        "zh": "游戏推广的黄金法则：没人关心你的游戏",
+        "en": "The Golden Rule of Game Promotion: No One Cares About Your Game",
+        "category": "独立游戏营销与公关"
+    },
+    "cWdt07ncRxU": {
+        "zh": "卡比的多重维度",
+        "en": "The Many Dimensions of Kirby",
+        "category": "游戏设计与玩法开发"
+    },
+    "-jM9Tx6AVIE": {
+        "zh": "营销资金怎么花：如何为独立游戏推广活动制定预算",
+        "en": "The Marketing Money Talk: How to Budget Your Indie Game's Promotion Campaign",
+        "category": "独立游戏营销与预算规划"
+    },
+    "OhRZWuuBN8w": {
+        "zh": "《Tchia》的音乐：汲取新喀里多尼亚的灵魂",
+        "en": "The Music of 'Tchia': Channeling the Soul of New Caledonia",
+        "category": "游戏音乐与文化研究"
+    },
+    "Cqr-p0-7yjo": {
+        "zh": "NPC 的隐秘生活：〈Wayward Strand〉",
+        "en": "The Secret Lives of NPCs: 'Wayward Strand'",
+        "category": "游戏叙事与角色设计"
+    },
+    "mfahAwCEFHw": {
+        "zh": "2023 年桌游的现状与未来",
+        "en": "The State and Future of Board Games 2023",
+        "category": "桌游设计与行业趋势"
+    },
+    "WMlEyfqVZLk": {
+        "zh": "《蛛丝与拥抱》：〈漫威蜘蛛侠 2〉的动画制作",
+        "en": "Thwips and Hugs: The Animation of 'Marvel's Spider-Man 2'",
+        "category": "游戏动画与动作捕捉"
+    },
+    "Q3Scw3dzxWE": {
+        "zh": "游戏中的城市规划",
+        "en": "Urban Planning in Games",
+        "category": "游戏环境与城市设计"
+    },
+    "6wkVGQ8swBg": {
+        "zh": "为什么要关注治愈系游戏？",
+        "en": "Why Care About Wholesome Games Anyway?",
+        "category": "治愈系游戏与独立游戏生态"
+    },
+    "YsCigLYxNYs": {
+        "zh": "游戏设计师究竟在做什么？",
+        "en": "You Have No Idea How Hard It Is To Run a Sweatshop",
+        "category": "游戏设计与表达"
     }
 }
